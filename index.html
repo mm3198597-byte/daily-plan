@@ -67,6 +67,8 @@ main.enter>.card,main.enter>.stage,main.enter>.log,main.enter .item{animation:up
 .goals input:checked{background:var(--brand);border-color:var(--brand)}
 .goals input:checked::after{content:'✓';color:#fff;font-size:13px;font-weight:700}
 .goals input:checked+span{color:var(--mute);text-decoration:line-through}
+details.tip{margin:0 0 8px 28px}
+details.tip summary{min-height:32px;padding:4px 0}
 .stop{font-size:13px;color:#c2410c;background:#fff4ec;border-radius:10px;padding:6px 10px;margin:8px 0 2px}
 .item{--c:#a3a8c3;position:relative;display:grid;grid-template-columns:46px 36px 1fr 44px;gap:8px;align-items:start;background:var(--card);border-radius:18px;padding:12px 8px 12px 14px;margin:8px 0;
   box-shadow:0 6px 18px -12px rgba(80,60,180,.4);overflow:hidden;transition:opacity .35s,transform .18s var(--ease),box-shadow .3s,background .18s}
@@ -1676,8 +1678,8 @@ LESSONS.push({id:'final', part:'第8部分 总复习', title:'49. 总测验', bo
 
 ;
 // 课程表、训练、饮食、跑步
-// 2026-11-24 起按新方案重排；语法课仍从 11-15 起算，不会重头再学
-const PLAN_START = '2026-11-24', PLAN_END = '2027-03-08', GRAM_FROM = '2026-11-15';
+// 每日安排从 2026-12-06 起。语法课仍按原来的日期，不会重头再学。教学周次不改：第 14 周仍是 12 月 7 日周一。
+const PLAN_START = '2026-12-06', PLAN_END = '2027-03-08', GRAM_FROM = '2026-11-15';
 const PERIOD = {3: ['10:20', '11:50'], 5: ['14:00', '15:30'], 7: ['15:50', '17:20'], 9: ['18:30', '20:00']};
 const CN = {jg: '金融工程学', xs: '形势与政策Ⅴ', jj: '投资基金管理', th: '投资银行理论与实务', wq: '网球', lc: '金融理财原理'};
 const WED = [[3, 'jj', '乐学楼103'], [5, 'th', '乐学楼304'], [7, 'wq', '网球场（广州）']];
@@ -2331,11 +2333,45 @@ function buildDay(date) {
 }
 
 
+// 第 12、13 周的具体事项。周日那条只是“补做”，具体步骤在前 6 天。12 月 6 日起从这里接着做，不回到已经过去的日期打卡。
+const CATCHUP = [];
+[12, 13].forEach(w => (BIZ[w] || []).forEach((b, i) => { if (i < 6) CATCHUP.push({ id: w + '-' + i, week: w, title: b[0], detail: b[1] }); }));
+
 // ---------- 存储 ----------
 const S = {
   get: (k, d) => { try { const v = localStorage.getItem('plan:' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set: (k, v) => localStorage.setItem('plan:' + k, JSON.stringify(v))
 };
+function scrubPastDays() {
+  const drop = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (!k) continue;
+    let date = '';
+    if (k.startsWith('plan:done:')) date = k.slice(10);
+    else if (k.startsWith('plan:log:')) date = k.slice(9);
+    if (date && date < PLAN_START) drop.push(k);
+  }
+  drop.forEach(k => localStorage.removeItem(k));
+}
+if (S.get('epoch', '') !== PLAN_START) {
+  scrubPastDays();
+  localStorage.removeItem('plan:goal:12');
+  localStorage.removeItem('plan:goal:13');
+  S.set('epoch', PLAN_START);
+}
+function catchCard(compact) {
+  const done = S.get('catch', {});
+  const left = CATCHUP.filter(x => !done[x.id]).length;
+  if (compact && !left) return '';
+  let h = '<div class="card"><h3>接着做：12月6日前的独立站</h3>' +
+    '<p class="tip">第 12、13 周的这些事如果还没做，从这里勾。不用回到 12 月 5 日以前补打卡，也不算落下。第 14 周仍从 12 月 7 日星期一开始。</p><div class="goals">';
+  CATCHUP.forEach(x => {
+    h += '<label><input type="checkbox" data-catch="' + x.id + '"' + (done[x.id] ? ' checked' : '') + '><span>第 ' + x.week + ' 周 · ' + x.title + '</span></label>' +
+      '<details class="tip"><summary>做法</summary><p>' + x.detail + '</p></details>';
+  });
+  return h + '</div></div>';
+}
 
 // ---------- 页面 ----------
 let cur = (function () {
@@ -2370,6 +2406,7 @@ function renderDay() {
     '<div class="sname">' + (st.name || '') + '</div><div class="goals">' +
     (st.goal || []).map((g, i) => '<label><input type="checkbox" data-goal="' + i + '"' + (gd[i] ? ' checked' : '') + '><span>' + g + '</span></label>').join('') + '</div>' +
     (st.stop ? '<p class="stop">止损：' + st.stop + '</p>' : '') + '</div>';
+  h += catchCard(true);
   h += '<div class="list">';
   L.forEach((x, i) => {
     const on = today && x.s <= hm && (x.e ? hm < x.e : false);
@@ -2396,8 +2433,10 @@ function renderStrip() {
   const d = parse(cur), mon = new Date(d.getTime() - ((d.getDay() + 6) % 7) * MS);
   let h = '';
   for (let i = 0; i < 7; i++) {
-    const x = new Date(mon.getTime() + i * MS), k = ymd(x), inR = k >= PLAN_START && k <= PLAN_END, p = inR ? pct(k) : 0;
-    h += '<button class="dd' + (k === cur ? ' on' : '') + (k === ymd(new Date()) ? ' td' : '') + (p === 100 ? ' full' : '') + '"' + (inR ? ' data-go="' + k + '"' : ' disabled') + '>' +
+    const x = new Date(mon.getTime() + i * MS), k = ymd(x);
+    if (k < PLAN_START || k > PLAN_END) continue;
+    const p = pct(k);
+    h += '<button class="dd' + (k === cur ? ' on' : '') + (k === ymd(new Date()) ? ' td' : '') + (p === 100 ? ' full' : '') + '" data-go="' + k + '">' +
       WD[i].slice(1) + '<b>' + x.getDate() + '</b><i style="--p:' + p + '%"></i></button>';
   }
   $('strip').innerHTML = h;
@@ -2413,7 +2452,8 @@ function renderWeek() {
     h += '<tr data-go="' + k + '"><td>' + (x.getMonth() + 1) + '/' + x.getDate() + ' ' + WD[i] + '</td><td>' + c + '</td><td>' +
       (gm ? gm.t.replace('健身房：', '') : '休息') + '</td><td>' + (bz ? bz.t.replace('独立站：', '') : '—') + '</td><td>' + pct(k) + '%</td></tr>';
   }
-  h += '</table><p class="tip">点一行跳到那一天。</p></div>';
+  h += '</table><p class="tip">点一行跳到那一天。12 月 5 日及以前不排进这张表。</p></div>';
+  h += catchCard(false);
   h += '<div class="card"><h3>这几周的安排（独立站计划书第 12 章）</h3>' +
     Object.keys(STAGE).map(w => '<p><b>第 ' + w + ' 周</b> ' + STAGE[w].name + '<br><span class="tip">止损：' + STAGE[w].stop + '</span></p>').join('') + '</div>';
   h += '<div class="card"><h3>第 6 周以后</h3><p class="tip">寒假前再一起排成每天的计划。</p>' +
@@ -2497,14 +2537,16 @@ function renderHelp() {
     '<li>每周日点下面"导出备份"，存到"文件"App 里。换手机或数据丢了，用"导入备份"恢复。</li></ul>' +
     '<p><button id="exp">导出备份</button> <label class="imp">导入备份<input type="file" id="imp" accept=".json"></label></p></div>' +
     '<div class="card"><h3>这份计划依据什么</h3><ul>' +
-    '<li>课程表：第 12～16 周（2026-11-24 至 12-27）。第 17～18 周是期末考试周（元旦前后），考试周以复习为主，独立站每天只看 10 分钟。1 月 11 日起按寒假作息，排到 2027-03-08。2 月 5～13 日春节放假，作息放轻。3 月 1～8 日是开学准备周，开学日待确认，不编造课表。</li>' +
-    '<li>独立站：《广州OPC独立站项目计划书》第 12 章前 90 天，从 11/23 这周算第 1 周。第 14 周做领照、税务报到、银行和样品。期末两周不开新任务。考完后继续阶段零、选品、自己记账和预览站，第 6～12 周的路标仍在“本周”页。同一款广告约 200 美元没人买就停。货代收尾和阿曼的任务已经删掉。</li>' +
+    '<li>每天的安排从 2026-12-06 开始。12 月 5 日及以前不用补打卡，也不算落下。教学周次不变：12 月 6 日仍是第 13 周周日，第 14 周从 12 月 7 日周一开始。</li>' +
+    '<li>课程表：第 12～16 周的课还在（能排到的从 12 月 6 日起）。第 17～18 周是期末考试周（元旦前后），考试周以复习为主，独立站每天只看 10 分钟。1 月 11 日起按寒假作息，排到 2027-03-08。2 月 5～13 日春节放假，作息放轻。3 月 1～8 日是开学准备周，开学日待确认，不编造课表。</li>' +
+    '<li>独立站：《广州OPC独立站项目计划书》第 12 章前 90 天，从 11/23 这周算第 1 周。第 12、13 周没做完的步骤在「接着做」里，从 12 月 6 日起勾。第 14 周仍是领照、税务报到、银行和样品。期末两周不开新任务。考完后继续阶段零、选品、自己记账和预览站。同一款广告约 200 美元没人买就停。货代收尾和阿曼的任务已经删掉。</li>' +
     '<li>英语和独立站是空闲时间里的两件主事。单词用 ' + WAPP.app + '（觉得难可以换' + WAPP.alt + '）：早上 20 个新词，睡前再过一遍；另外有加长的单词、语法和跟读。语法手册平日 1 课，周六 2 课，周日复习。</li>' +
     '<li>化妆：每周日 14:00～15:00 练一个部位，第 16 周整妆计时。</li></ul>' +
     '<p class="tip">期末每门课的具体日期出来后，告诉 Claude，把考前一天排成这门课的冲刺。</p></div>';
 }
 
 function render() {
+  scrubPastDays();
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
   $('daybar').style.display = tab === 'day' ? '' : 'none';
   ({day: renderDay, week: renderWeek, gym: renderGym, food: renderFood, gram: renderGram, eng: renderEng, help: renderHelp})[tab]();
@@ -2564,6 +2606,7 @@ document.addEventListener('click', e => {
 document.addEventListener('change', e => {
   const t = e.target;
   if (t.dataset.goal != null) { const k = 'goal:' + weekOf(parse(cur)), g = S.get(k, {}); g[t.dataset.goal] = t.checked; S.set(k, g); }
+  if (t.dataset.catch != null) { const c = S.get('catch', {}); c[t.dataset.catch] = t.checked; S.set('catch', c); }
   if (t.id === 'imp' && t.files[0]) {
     const r = new FileReader();
     r.onload = () => { try { const o = JSON.parse(r.result); Object.keys(o).forEach(k => k.startsWith('plan:') && localStorage.setItem(k, o[k])); alert('已恢复'); render(); } catch (x) { alert('文件不对'); } };
