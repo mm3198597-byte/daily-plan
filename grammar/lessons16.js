@@ -163,4 +163,19 @@ Tom met Lucy in the park yesterday.<br>
 <quiz q="她昨天确实看见了。" opts="She did saw it.|She did see it.|She does see it yesterday." ans="1" why="过去的加强用 did，see 用原形。yesterday 不能配 does。" en="She did see it."/>
 <quiz q="哪句是错的加强？" opts="I can really swim.|I do can swim." ans="1" why="已经有 can，不要再加 do。" en="I can really swim."/>
 
+<h3>形式宾语：find it difficult to do</h3>
+<div class="note">
+<p>有的动词后面，真正的宾语是 to do 或 that 从句，比较长。英语先用 it 占着宾语的位子，把长的放到后面。这个 it 没有「它」的意思，叫形式宾语。</p>
+<p>find it + 形容词 + to do：觉得做某事怎么样。I find it difficult to get up early. 我觉得早起很难。difficult 说明这件事，不说明 I。</p>
+<p>make it + 形容词 + to do，或 make it + 形容词 + that 从句。She made it clear that she would leave. 她把「她要走」说清楚了。clear 说明后面那句话。</p>
+<p>think、feel 也这样。I think it necessary to tell her. 我觉得有必要告诉她。不说 I think to tell her necessary.</p>
+</div>
+<p>宾语是动词后面的东西。I find the book easy. book 是宾语，easy 补上书怎么样。如果宾语不是书，而是「早起」这件事，句子会头重：I find to get up early difficult. 英语把 difficult 先说出来，用 it 占住宾语的位子，真正的 to get up early 放到后面。</p>
+<p>it 在这里不指前面的人或东西。不能问「it 是谁」。它只是一个座位牌。真正坐在座位上的，是后面的 to do 或 that 从句。</p>
+<p>形式主语是 It is difficult to get up early. 形式宾语是 I find it difficult to get up early. 两句都用 it 占位。主语那句，it 在句首。宾语那句，it 在动词后面。</p>
+<ex en="I find it difficult to get up early." zh="我觉得早起很难。"/>
+<ex en="She made it clear that she would leave." zh="她说清楚了她要离开。" tip="it 占位，that 后面才是真正的内容"/>
+<div class="warn"><p>❌ I find difficult to get up early. 动词 find 和形容词 difficult 中间少了 it。<br>✅ I find it difficult to get up early.</p></div>
+<quiz q="我觉得有必要告诉她。" opts="I think it necessary to tell her.|I think necessary to tell her.|I think to tell her it necessary." ans="0" why="think 后面先 it，再形容词，真正的 to do 放后面。" en="I think it necessary to tell her."/>
+<quiz q="这句里的 it 指什么？" opts="指前面的某个人|不指人，只是占着宾语的位子|指 that" ans="1" why="形式宾语的 it 没有具体的「它」。真正的内容在后面。" en="I find it difficult to get up early."/>
 `});

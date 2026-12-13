@@ -109,6 +109,22 @@ every 不说 every of。要说 every one of them，one 分开写。</p>
 <quiz q="二分之一怎么说？" opts="one second|a half|two first" ans="1" why="二分之一是 a half 或 one half。" en="a half"/>
 <quiz q="20% 怎么读？" opts="twenty percentage|twenty percent|percent twenty" ans="1" why="数字在前，percent 在后。" en="twenty percent"/>
 
+<h3>另一个：another、other、the other</h3>
+<div class="note">
+<p>another + 单数：又一个，不确定是哪一个。another apple 另一个苹果。Can I have another cup? 我能再要一杯吗？</p>
+<p>the other：两个里的另一个，是确定的那一个。I have two bags. One is red. The other is blue. 一个红，另一个蓝。</p>
+<p>other + 复数：别的一些，不带 the，范围没说死。other students 别的学生。the other + 复数：剩下的全部。the other students 其余那些学生。</p>
+<p>others 后面不接名词，等于 other 加已经说过的复数名词。some students ... others ... 一些学生……另一些……</p>
+</div>
+<p>another 是 an 和 other 合在一起，所以后面跟单数。一个苹果吃完了，再要一个，哪个都行，说 another apple。</p>
+<p>手里只有两个，说了一个，剩下的那个是确定的，用 the other。the 表示你我都知道是哪一个。两个里只剩一个，所以加 the。</p>
+<p>一群人里，一些这样，另一些那样，另一些不是全部剩下的，用 others。Some boys are playing. Others are reading. 有的男孩在玩，有的在看书。如果剩下的全都在看书，用 The others are reading.</p>
+<ex en="Can I have another cup?" zh="我能再来一杯吗？"/>
+<ex en="One is red. The other is blue." zh="一个是红的，另一个是蓝的。" tip="两个里的另一个"/>
+<ex en="Some are playing. Others are reading." zh="一些人在玩，另一些在看书。"/>
+<div class="warn"><p>❌ I have two pens. One is black. Another is red. 两个里的另一个不说 another。<br>✅ One is black. The other is red.</p></div>
+<quiz q="两个包，一个黑，另一个灰。" opts="One is black. The other is grey.|One is black. Another is grey.|One is black. Others is grey." ans="0" why="两个里剩下的那一个，用 the other。" en="One is black. The other is grey."/>
+<quiz q="再吃一个苹果，哪个都行。" opts="another apple|the other apple|others apple" ans="0" why="不确定的又一个，用 another 加单数。" en="Have another apple."/>
 `});
 
 LESSONS.push({id:'tag', part:'第7部分 常用小语法', title:'43. 反意疑问句：…，对吧？', body:`

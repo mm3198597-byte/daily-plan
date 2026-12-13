@@ -364,5 +364,22 @@ LESSONS.push({id:'passive', part:'第4部分 动词进阶', title:'29. 被动语
 <ex en="He is said to be rich." zh="据说他很有钱。" tip="和上一句同一个意思"/>
 <div class="warn"><p>❌ He is said that he is rich. that 和 he 叠在一起了。<br>✅ It is said that he is rich. 或 He is said to be rich.</p></div>
 <quiz q="据说她住在广州。人做主语。" opts="She is said to live in Guangzhou.|She is said that she lives in Guangzhou.|It is said to she lives in Guangzhou." ans="0" why="人做主语，用 is said to 加原形。" en="She is said to live in Guangzhou."/>
-<quiz q="东西需要被洗，哪两句都可以？" opts="The car needs washing. / The car needs to be washed.|The car needs to wash.|The car needs washed." ans="0" why="need doing 等于 need to be done。车是被洗的，不是车去洗别的东西。" en="The car needs washing."/>
+<quiz q="据说她住在广州。人做主语。" opts="She is said to live in Guangzhou.|She is said that she lives in Guangzhou.|It is said to she lives in Guangzhou." ans="0" why="人做主语，用 is said to 加原形。" en="She is said to live in Guangzhou."/>
+
+<h3>需要被做：need doing</h3>
+<div class="note">
+<p>东西作主语，need 后面可以接 doing，意思是「需要被做」。The car needs washing. 这辆车需要洗。洗的人不是车自己。</p>
+<p>同一句话也可以说 The car needs to be washed. need doing = need to be done。</p>
+<p>人作主语、人自己去做，不用这句。I need to wash the car. 我需要去洗车。不说 The car needs to wash. 那会听成车要去洗别的东西。</p>
+<p>want 和 require 也可以这样：The window wants cleaning. The window requires cleaning. 都是窗户需要被擦。</p>
+</div>
+<p>need 是需要。doing 是动词加 ing。车需要洗，洗这个动作落在车上，车是被洗的。所以 The car needs washing. 等于 The car needs to be washed. to be washed 把「被洗」写了出来。两句都对。</p>
+<p>为什么不说 The car needs to wash？to wash 是车自己去洗。车不会拿着水管。主语是东西、意思是被做，用 needs washing，或 needs to be washed。</p>
+<p>三单是 needs，不是 need。一辆车：The car needs washing. 好几辆：The cars need washing. 人要自己去做：I need to wash the car.</p>
+<ex en="The car needs washing." zh="这辆车需要洗。" tip="等于 needs to be washed"/>
+<ex en="The car needs to be washed." zh="这辆车需要被洗。"/>
+<ex en="I need to wash the car." zh="我得去把车洗了。" tip="人自己去做，用 need to do"/>
+<div class="warn"><p>❌ The car needs to wash. 听起来像车要去洗东西。<br>✅ The car needs washing. 或 The car needs to be washed.</p></div>
+<quiz q="这扇窗需要擦。" opts="The window needs cleaning.|The window needs to clean.|The window need cleaning." ans="0" why="东西需要被做，用 needs doing。一扇窗是三单，用 needs。" en="The window needs cleaning."/>
+<quiz q="needs washing 等于哪句？" opts="needs to wash|needs to be washed|needs washed" ans="1" why="need doing 等于 need to be done。" en="The car needs to be washed."/>
 `});

@@ -96,6 +96,35 @@ the girl wearing red 穿红衣服的女孩。the book written by Lu Xun 鲁迅�
 <quiz q="这句独立主格等于？" opts="If the weather permits, we will go.|Because we permit the weather" ans="0" why="weather permitting 就是如果天气允许。" en="If the weather permits, we will go."/>
 <quiz q="自己写作，更清楚的写法？" opts="必须用独立主格|用 If 或 When 的完整句子也对" ans="1" why="完整从句完全正确。独立主格是阅读里的压缩。" en="If the weather permits, we will go."/>
 
+<h3>先做完，再做下一件：Having done</h3>
+<div class="note">
+<p>Having + 过去分词，放在句首：这件事主语已经做完，然后才有主句。Having finished her homework, she went out. 做完作业，她才出去。</p>
+<p>走路的人、做完作业的人，必须和主句主语是同一个人。不说 Having finished, the door opened. 门不会写作业。</p>
+<p>自己写作用 After she finished her homework, she went out. 也完全正确。Having done 是把「先做完」写短。</p>
+</div>
+<p>分词是动词变出来的 ing 或过去分词。Having 加上过去分词，是「已经做完」的分词。finished 是 finish 的过去分词。主句是 she went out. 做作业的是 she，出去的也是 she。</p>
+<p>它和句首的 Walking to school 不一样。Walking 是两件事同时。Having finished 是一件事更早。作业先完成，然后她出去。</p>
+<p>当宾语的时候，比如 I regret having said that，写在动名词那一课。这里记句首这一句。</p>
+<ex en="Having finished her homework, she went out." zh="做完作业，她出去了。" tip="先完成，后出去，主语都是 she"/>
+<div class="warn"><p>❌ Having finished the homework, the TV was turned on. 电视不会写作业。<br>✅ Having finished the homework, she turned on the TV. 写作业和开电视的都是 she。</p></div>
+<quiz q="吃完早饭，他去上学。" opts="Having eaten breakfast, he went to school.|Having eating breakfast, he went to school.|Eaten breakfast, he went to school." ans="0" why="先吃完，用 Having 加过去分词 eaten。主语 he 既吃早饭也去上学。" en="Having eaten breakfast, he went to school."/>
+
+<h3>with 加上一个小情况</h3>
+<div class="note">
+<p>with + 人或东西 + 补语：附带一个情况。补语可以是形容词、介词短语，或分词。</p>
+<p>with the door open 门开着。open 是形容词。with a book in his hand 手里拿着书。with him standing there 他站在那里。standing 是现在分词，他在站。</p>
+<p>with the work finished 工作做完了。finished 是过去分词，工作是被做完的。</p>
+<p>拿掉 with 这一段，主句仍然完整。He sat there with the door open. 他坐在那里，是主句。</p>
+</div>
+<p>with 在这里不是「和某人一起」，是「伴随着一个情况」。门开着，是坐着的时候附带的样子。the door 是这一小段自己的东西，open 补上它怎么样。补语就是把前面的人或东西说完整。</p>
+<p>人正在做，用 ing。with him standing there 他正站着。东西被做完，用过去分词。with the windows closed 窗户关着。closed 是 close 的过去分词，窗户是被关上的。</p>
+<p>不要把 with 省掉却留下一半。不说 He sat there the door open. 要有 with，或者写成两个句子：The door was open. He sat there.</p>
+<ex en="He sat there with the door open." zh="他坐在那里，门开着。"/>
+<ex en="She left with him standing there." zh="她走了，他还站在那里。"/>
+<ex en="He slept with the windows closed." zh="他关着窗睡觉。" tip="窗户是被关上的，用 closed"/>
+<div class="warn"><p>❌ He sat there with the door opened by him standing. 乱叠。<br>✅ He sat there with the door open. 门的状态用 open。他正站着，另说 with him standing there。</p></div>
+<quiz q="她笑着走开，眼睛是亮的。眼睛用 bright。" opts="She walked away with her eyes bright.|She walked away her eyes bright.|She walked away with her eyes brightly." ans="0" why="with 加上眼睛，再加上形容词 bright。brightly 是副词，不说明眼睛怎么样。" en="She walked away with her eyes bright."/>
+<quiz q="他站在那儿，我们走了。" opts="We left with him standing there.|We left with him stood there.|We left with him to stand there." ans="0" why="他正在站，用 standing。with 后面是 him 加分词。" en="We left with him standing there."/>
 `});
 
 LESSONS.push({id:'patterns', part:'第5部分 句子结构', title:'34. 五种基本句型', body:`
@@ -199,6 +228,22 @@ to 一组常见：give，send，show，tell，lend，pass。for 一组常见：b
 <quiz q="一个好看的小黑包，较自然的是？" opts="a black small nice bag|a nice small black bag" ans="1" why="观点在大小前，大小在颜色前。" en="a nice small black bag"/>
 <quiz q="材料 leather 通常放在？" opts="颜色前面|颜色后面、名词前面" ans="1" why="材料靠近名词。" en="a black leather bag"/>
 
+<h3>名词修饰名词，和连字符形容词</h3>
+<div class="note">
+<p>名词可以直接放在另一个名词前面，说明种类。a school bag 书包。school 说明包是上学用的，不是「学校」当主语。a coffee cup 咖啡杯。apple juice 苹果汁。</p>
+<p>这种名词通常用单数。a shoe shop 鞋店，不说 a shoes shop。man teacher 不这么说。女老师的复数是 women teachers，man 和 woman 要一起变：a woman teacher，two women teachers。</p>
+<p>数字加名词，再加另一个名词，中间用连字符，名词用单数：a ten-year-old boy 一个十岁的男孩。不说 a ten-years-old boy，也不说 a ten-year-olds boy。</p>
+<p>没有连字符、名词在后：The boy is ten years old. years 用复数。变成形容词贴在名词前，才改成单数加连字符。</p>
+</div>
+<p>school bag 里，school 不是句子的主语。主语是后面你要说的那个人或东西。This is a school bag. bag 是东西，school 只告诉你哪一种包。英语把种类放在名词前面，中文有时也这样说：书包。</p>
+<p>十岁的男孩，十、年、岁，要合成一个形容词，贴在 boy 前面。year 用单数，因为连字符把它收成一个词。单独说年纪：He is ten years old. 这里 years 是名词，多于一年，用复数，也不加连字符。</p>
+<p>a five-minute walk 五分钟的路。minute 用单数。The walk takes five minutes. 这里 minutes 用复数。</p>
+<ex en="This is a school bag." zh="这是一个书包。" tip="school 说明包的种类"/>
+<ex en="He is a ten-year-old boy." zh="他是一个十岁的男孩。"/>
+<ex en="The boy is ten years old." zh="这个男孩十岁。" tip="不放在名词前面，years 用复数"/>
+<div class="warn"><p>❌ a ten-years-old boy. 连字符形容词里，year 要用单数。<br>✅ a ten-year-old boy. 单独说年纪才是 ten years old。</p></div>
+<quiz q="一个八岁的女孩。" opts="an eight-year-old girl|an eight-years-old girl|an eight-year-olds girl" ans="0" why="数字和名词合成形容词，名词用单数，中间加连字符。" en="She is an eight-year-old girl."/>
+<quiz q="鞋店怎么说？" opts="a shoes shop|a shoe shop|a shop shoe" ans="1" why="名词修饰名词，通常用单数 shoe。" en="a shoe shop"/>
 `});
 
 LESSONS.push({id:'agree', part:'第5部分 句子结构', title:'35. 主谓一致：用 is 还是 are', body:`

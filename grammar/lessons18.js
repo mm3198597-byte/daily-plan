@@ -321,6 +321,20 @@ look forward to 的 to 是介词，后面接名词或 ing。</p>
 <ex en="The roofs are red." zh="屋顶是红的。" tip="roof 的复数是 roofs"/>
 <div class="warn"><p>❌ two rooves<br>✅ two roofs. roof 不按 knife 变成 ves。</p></div>
 <quiz q="roof 的复数？" opts="rooves|roofs|roofes" ans="1" why="roof、chief、belief 只加 s。" en="roofs"/>
+
+<h3>except 和 besides</h3>
+<div class="note">
+<p>except：除了……以外，把这个排除掉。Everyone is here except Tom. 除了汤姆，大家都在。汤姆不在。</p>
+<p>besides：除了……以外，还加上。Everyone is here besides Tom. 除了汤姆，大家也都在。汤姆在，别人也在。</p>
+<p>except 是减掉。besides 是加上。beside 没有 s，是「在旁边」，不是「除了」。</p>
+</div>
+<p>班上点名。except Tom，名单里划掉汤姆。besides Tom，汤姆已经在了，再把别人也算进去。</p>
+<p>I like all fruit except bananas. 水果我都喜欢，香蕉除外。I like apples besides bananas. 我喜欢香蕉，也喜欢苹果。两句的香蕉不一样：第一句香蕉不在喜欢里，第二句香蕉在喜欢里。</p>
+<ex en="Everyone is here except Tom." zh="除了汤姆，大家都在。" tip="汤姆不在"/>
+<ex en="What else do you study besides English?" zh="除了英语，你还学什么？" tip="英语也学"/>
+<div class="warn"><p>❌ Everyone passed except Tom. 想说汤姆也及格了，用错了词。except 把汤姆排除了。<br>✅ Everyone passed besides Tom. 汤姆及格了，别人也及格了。</p></div>
+<quiz q="别人都去了，只有他没去。" opts="Everyone went except him.|Everyone went besides him." ans="0" why="把他排除，用 except。" en="Everyone went except him."/>
+<quiz q="除了茶，我还喝咖啡。茶也喝。" opts="I drink coffee besides tea.|I drink coffee except tea." ans="0" why="茶也算进去，再加咖啡，用 besides。" en="I drink coffee besides tea."/>
 `});
 
 LESSONS.push({id:'final', part:'第8部分 总复习', title:'49. 总测验', body:`

@@ -151,6 +151,34 @@ LESSONS.push({id:'todo', part:'第4部分 动词进阶', title:'31. 动词不定
 <quiz q="够高，能够到。" opts="tall enough to reach|enough tall to reach|too tall to reach" ans="0" why="enough 在形容词后面。too...to 是不能。" en="tall enough to reach"/>
 <quiz q="too heavy to carry 等于哪句？" opts="so heavy that I can carry it|so heavy that I cannot carry it" ans="1" why="too...to 等于 so...that 加上不能。" en="so heavy that I cannot carry it"/>
 
+<h3>更早的事：to have done</h3>
+<div class="note">
+<p>to have + 过去分词：不定式里的动作，比句子里的主要动词更早。She seems to have left. 她似乎已经走了。走，发生在「似乎」之前。</p>
+<p>高兴、后悔、声称，也常用它。I am glad to have met you. 见到你我真高兴，见面已经发生了。He claimed to have finished. 他声称已经做完了。</p>
+<p>to have done 不是 have to do。have to do 是不得不。to have done 是「已经做了」放进 to 里面。</p>
+</div>
+<p>不定式是 to 加动词。普通的 to do，两件事时间差不多。I hope to see you. 希望和见面都在将来，或还没发生。如果见面已经过去，to 里面要用完成的样子：to have seen。</p>
+<p>过去分词是动词的完成样子。leave 的过去分词是 left。She seems to have left. seem 是现在看来。left 是已经离开。所以是：现在看起来，她已经走了。</p>
+<p>抱歉和高兴也一样。I am sorry to have kept you waiting. 对不起，让你久等了。久等发生在道歉之前。</p>
+<ex en="She seems to have left." zh="她似乎已经离开了。" tip="离开比 seem 更早"/>
+<ex en="I am glad to have met you." zh="见到你我真高兴。"/>
+<div class="warn"><p>❌ She seems to left. to 后面不能直接贴过去式。<br>✅ She seems to have left. 更早的动作用 to have 加过去分词。</p></div>
+<quiz q="他好像已经吃过了。" opts="He seems to have eaten.|He seems to ate.|He seems to eaten." ans="0" why="更早的事：to have 加过去分词 eaten。" en="He seems to have eaten."/>
+<quiz q="to have done 是什么意思？" opts="不得不做|已经做了，比主要动词更早|正要做" ans="1" why="have to do 才是不得不。to have done 是已经发生的不定式。" en="She seems to have left."/>
+
+<h3>被做：to be done</h3>
+<div class="note">
+<p>to be + 过去分词：不定式是被动的。主语是被做的一方。She hopes to be invited. 她希望被邀请。邀请的人不是她自己。</p>
+<p>to do 是自己做。to be done 是被别人做。I want to tell the story. 我想讲这个故事。I want to be told the story. 我想听别人讲。</p>
+<p>to 后面先是 be，再是过去分词。不说 to invited，也不说 to be invite。</p>
+</div>
+<p>希望、想、期待，后面常接 to。如果这件事落在自己身上，是别人做给你的，就用 to be done。invite 的过去分词是 invited。She hopes to be invited. 她希望得到邀请。</p>
+<p>和 to have done 可以叠在一起，表示更早并且是被做的。He is said to have been hurt. 据说他受伤了。受伤在「据说」之前，而且他是被伤到的。这一句先认识。日常先把 to be done 说熟。</p>
+<ex en="She hopes to be invited." zh="她希望被邀请。"/>
+<ex en="The work needs to be finished today." zh="这工作需要今天做完。" tip="工作是被做完的"/>
+<div class="warn"><p>❌ She hopes to invite. 这句是她去邀请别人。<br>✅ She hopes to be invited. 她希望别人邀请她。</p></div>
+<quiz q="他想被选上。" opts="He wants to choose.|He wants to be chosen.|He wants to be choose." ans="1" why="被选上，用 to be 加过去分词 chosen。" en="He wants to be chosen."/>
+<quiz q="to be done 里，done 是什么？" opts="原形|过去分词|ing" ans="1" why="be 后面是过去分词，表示被做。" en="to be invited"/>
 `});
 
 LESSONS.push({id:'doing', part:'第4部分 动词进阶', title:'32. 动名词：动词-ing 当名词用', body:`
@@ -331,4 +359,33 @@ I got my phone repaired. 我把手机拿去修了。<br>
 <quiz q="我看见他正在跑。" opts="I saw him running.|I saw him to run.|I saw him ran." ans="0" why="正在进行的一段用 ing。" en="I saw him running."/>
 <quiz q="被动：有人听见他唱歌。" opts="He was heard sing.|He was heard to sing.|He was heard sang." ans="1" why="被动要把 to 请回来。" en="He was heard to sing."/>
 
+<h3>已经做过：having done</h3>
+<div class="note">
+<p>having + 过去分词，当动名词用：这件事已经做完，再拿去当宾语或当介词后面的名词。I regret having said that. 我后悔说了那句话。说，发生在后悔之前。</p>
+<p>常接它的动词：regret 后悔，admit 承认，deny 否认，remember 记得做过。He admitted having taken the money. 他承认拿了钱。</p>
+<p>having done 不是 having to do。having to do 是不得不。having done 是已经做了。</p>
+</div>
+<p>动名词是动词加 ing，在句子里当名词用。普通的 doing，时间和主要动词差不多。I enjoy reading. 喜欢和读在一起。如果做的事更早，用 having 加过去分词。said 是 say 的过去分词。I regret having said that. 话已经出口，现在后悔。</p>
+<p>介词后面也一样。after 是在……之后，后面本来就要接名词或 ing。After having finished, she went home. 做完以后她回家了。口语里 After finishing 也常见。考试里 having finished 把「先做完」写得更清楚。</p>
+<p>分词放在句首的 Having finished, she went home. 在分词那一课。这里记的是它当宾语：regret having done，admit having done。</p>
+<ex en="I regret having said that." zh="我后悔说了那句话。" tip="说在后悔之前"/>
+<ex en="He admitted having taken the money." zh="他承认拿了钱。"/>
+<div class="warn"><p>❌ I regret to have said that. 后悔已经说出口，学校语法用 having said。<br>✅ I regret having said that. regret to do 是遗憾地要去通知一件还没说完的事，比如 I regret to tell you。</p></div>
+<quiz q="她承认打破了杯子。" opts="She admitted having broken the cup.|She admitted to broken the cup.|She admitted having break the cup." ans="0" why="承认已经做了：having 加过去分词 broken。" en="She admitted having broken the cup."/>
+<quiz q="having done 表示？" opts="正要做|已经做了|不得不做" ans="1" why="having 加过去分词，是更早已经完成的动名词。" en="I regret having said that."/>
+
+<h3>被做：being done</h3>
+<div class="note">
+<p>being + 过去分词：动名词是被动的。主语是被做的一方。I enjoy being praised. 我喜欢被表扬。表扬我的人不是我自己。</p>
+<p>它常放在动词后面当宾语，也放在介词后面。She is afraid of being laughed at. 她怕被笑话。without being told 没有被告诉。</p>
+<p>doing 是自己做。being done 是被做。He likes telling stories. 他喜欢讲故事。He likes being told stories. 他喜欢听别人讲。</p>
+</div>
+<p>being 在这里不是「正在」那一个 be 的 ing。I enjoy being praised. 整块是「被表扬」这件事，拿来当 enjoy 的宾语。宾语是动词后面的东西。这里的东西是一件事：被表扬。</p>
+<p>介词后面不能放一个光杆的过去分词。不说 without told。要说 without being told. without 是介词，后面用 being done。</p>
+<p>和 to be done 的差别：want、hope 后面常用 to be done。enjoy、介词后面常用 being done。She hopes to be invited. 她希望被邀请。She enjoys being invited. 她喜欢被邀请这件事。</p>
+<ex en="I enjoy being praised." zh="我喜欢被表扬。"/>
+<ex en="She left without being told." zh="没人告诉她，她就走了。" tip="介词 without 后面用 being done"/>
+<div class="warn"><p>❌ I enjoy to be praised. enjoy 后面不接 to。<br>✅ I enjoy being praised. 被表扬用 being 加过去分词。</p></div>
+<quiz q="他怕被看见。" opts="He is afraid of being seen.|He is afraid of seen.|He is afraid of to be seen." ans="0" why="介词 of 后面，被动的动名词是 being 加过去分词。" en="He is afraid of being seen."/>
+<quiz q="喜欢被邀请，enjoy 后面用？" opts="to be invited|being invited|invited" ans="1" why="enjoy 接 doing。被邀请是 being invited。" en="She enjoys being invited."/>
 `});

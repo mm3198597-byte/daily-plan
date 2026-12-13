@@ -154,6 +154,54 @@ The + 比较级，the + 比较级。前半句常像从句，时态用一般现�
 <quiz q="最有用的方法之一？" opts="one of the most useful methods|one of the most useful method|the most useful methods one" ans="0" why="one of 后面名词用复数。" en="one of the most useful methods"/>
 <quiz q="修饰比较级，表示「得多」？" opts="more taller|much taller|very taller" ans="1" why="much + 比较级。very 修饰原级。" en="much taller"/>
 
+<h3>不超过，和仅仅</h3>
+<div class="note">
+<p>not more than + 数字：不超过，至多。He has not more than ten books. 他的书不超过十本，也许更少。</p>
+<p>no more than + 数字：仅仅，强调少。He has no more than ten books. 他只有十本，很少。</p>
+<p>not less than：不少于，至少。no less than：多达，强调多。She has no less than ten pens. 她的笔多达十支。</p>
+<p>more than 本身是「多于」。not 和 no 一加，意思差在语气：not more than 是上限，no more than 是嫌少。</p>
+</div>
+<p>more than 是多于。ten 是十。He has more than ten books. 他的书多于十本。</p>
+<p>前面加 not，是把「多于」否定掉：不超过十本。这是一个上限，没有情绪。考试问「至多」，用 not more than。</p>
+<p>前面加 no，不是冷静的上限。no more than 让人感觉「才这么点」。妈妈打开他的书包，说 He has no more than two pencils. 他只有两支铅笔。</p>
+<p>less than 是少于。not less than 是不少于，至少有。no less than 是「居然有这么多」。同样的十，not less than ten 是至少十，no less than ten 是多达十。</p>
+<ex en="He has not more than ten books." zh="他的书不超过十本。"/>
+<ex en="He has no more than ten books." zh="他只有十本书。" tip="强调少"/>
+<div class="warn"><p>❌ He has no more than ten books. 想说「最多十本」，语气用错了。no more than 是嫌少。<br>✅ He has not more than ten books. 至多十本，用 not。</p></div>
+<quiz q="至多二十个学生。" opts="not more than twenty students|no more than twenty students|more than not twenty students" ans="0" why="至多、不超过，用 not more than。" en="There are not more than twenty students."/>
+<quiz q="他只有一块钱，强调少。" opts="He has not more than one yuan.|He has no more than one yuan." ans="1" why="仅仅、嫌少，用 no more than。" en="He has no more than one yuan."/>
+
+<h3>无论谁、无论什么</h3>
+<div class="note">
+<p>whoever 无论谁，也等于 anyone who。Whoever comes is welcome. 谁来都欢迎。</p>
+<p>whatever 无论什么，也等于 anything that。Take whatever you like. 你喜欢什么就拿什么。</p>
+<p>whichever 无论哪一个，范围比 whatever 小，是已给出的几个里挑。Take whichever you like. 这些里你喜欢哪个就拿哪个。</p>
+<p>whenever 无论什么时候。wherever 无论什么地方。Come whenever you can. Sit wherever you like.</p>
+<p>让步的时候，它们等于 no matter who / what / which / when / where。Whoever you are, you must wait. = No matter who you are, you must wait. 不管你是谁，都得等。</p>
+</div>
+<p>who 是谁。在 who 后面加上 ever，变成「无论哪一个谁」。whatever 是 what 加上 ever。ever 在这里不是「曾经」，是「无论」。五个词是一家：人、东西、哪一个、时间、地点。</p>
+<p>它们有两种工作。第一种，在句子里当名词。Whoever comes 是主语，等于「来的任何人」。第二种，放在句首表示让步，等于「不管」。让步就是退一步说，条件再变，结果不变。</p>
+<p>whatever 的范围大，什么都行。whichever 要先有一组东西。桌上有三支笔，说 whichever。整个商店，说 whatever。</p>
+<p>whenever 和 wherever 多半是状语，说明时间和地点。状语是修饰动作的那一块。Come whenever you can. 你什么时候能来就什么时候来。</p>
+<ex en="Whoever comes is welcome." zh="谁来都欢迎。" tip="whoever 当主语，动词用单数 is"/>
+<ex en="Take whatever you like." zh="你喜欢什么就拿什么。"/>
+<ex en="Sit wherever you like." zh="你喜欢坐哪儿就坐哪儿。"/>
+<div class="warn"><p>❌ Who comes is welcome. who 在这里不像「无论谁」，句子也不稳。<br>✅ Whoever comes is welcome. 谁来都欢迎，用 whoever。</p></div>
+<quiz q="谁最后走，谁关灯。" opts="Whoever leaves last turns off the light.|Who leaves last turn off the light.|Whatever leaves last turns off the light." ans="0" why="人用 whoever。whoever 当主语，动词用 turns，三单。" en="Whoever leaves last turns off the light."/>
+<quiz q="不管你去哪，我都跟着。让步。" opts="Wherever you go, I will follow.|Whoever you go, I will follow.|Where you go, I will follow." ans="0" why="地点用 wherever。whoever 是人。" en="Wherever you go, I will follow."/>
+
+<h3>以防万一：in case</h3>
+<div class="note">
+<p>in case + 一个小句子：以防，万一。Take an umbrella in case it rains. 带把伞，万一下雨。</p>
+<p>小句子里说将来的事，用一般现在，不用 will。和 if、when 一样。不说 in case it will rain。</p>
+<p>in case of + 名词：万一发生某事。In case of fire, leave the building. 万一着火，离开大楼。of 后面不是句子。</p>
+</div>
+<p>case 在这里不是「盒子」，是「情况」。in case 是以防那种情况。伞还没确定用不用，先带着。雨是可能，不是已经在下。</p>
+<p>为什么不用 will？in case 后面这一小句，和时间、条件从句一样，将来用现在时。it rains，不说 it will rain。</p>
+<ex en="Take an umbrella in case it rains." zh="带把伞，万一下雨。"/>
+<ex en="In case of fire, use the stairs." zh="万一着火，走楼梯。" tip="of 后面是名词 fire"/>
+<div class="warn"><p>❌ Take a coat in case it will be cold.<br>✅ Take a coat in case it is cold. in case 后面不用 will。</p></div>
+<quiz q="带上钥匙，以防我晚回。" opts="Take the key in case I am late.|Take the key in case I will be late.|Take the key in case of I am late." ans="0" why="后面是句子，用 in case，动词用现在时 am。in case of 后面接名词。" en="Take the key in case I am late."/>
 `});
 
 LESSONS.push({id:'cond', part:'第6部分 从句', title:'40. 虚拟语气：如果我是你……', body:`

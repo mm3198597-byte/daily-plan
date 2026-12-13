@@ -166,6 +166,23 @@ I was going to call you, but I forgot. 我本来要打给你，可是忘了。</
 <quiz q="He said, I will help. 转述？" opts="He said he will help.|He said he would help." ans="1" why="said 是过去，will 退成 would。" en="He said he would help."/>
 <quiz q="本来要，但没做成，很自然的是？" opts="I was going to call, but I forgot.|I will going to call you." ans="0" why="过去的计划用 was going to。" en="I was going to call, but I forgot."/>
 
+<h3>正要，和安排好的将来</h3>
+<div class="note">
+<p>be about to + 原形：正要做，马上就要发生。I am about to leave. 我正要走。通常不说具体的钟点。不说 I am about to leave at six.</p>
+<p>正要做的时候，另一件事打断了：I was about to leave when the phone rang. 我正要走，电话响了。when 这里是「这时」。</p>
+<p>be to + 原形：已经安排好、约定好的将来。The train is to arrive at noon. 火车定于中午到。You are to finish it today. 你得今天做完，这是安排或要求。</p>
+<p>be about to 是眼前这一刻。be going to 是已经有打算。be to 是日程或别人定好的安排。</p>
+</div>
+<p>about 在这里不是「大约」，也不是「关于」。be about to 是一整块，意思是正要、即将。妈妈拿起包，手已经在门上，她说 I am about to leave. 走这件事就在眼前。</p>
+<p>为什么不跟具体钟点？正要，是这一秒。at six 是一个钟点，和「马上」打架。要说六点走，用 I am leaving at six，或 I am going to leave at six。</p>
+<p>was about to 是当时正要。后面常接 when，表示就在这时。I was about to sit down when the teacher came in. 我正要坐下，老师进来了。坐下没坐成，或刚要坐。</p>
+<p>be to 是另一句将来。火车时刻表上写着到站时间，用 The train is to arrive at noon. 老师布置今天必须交，用 You are to hand it in today. 这不是你自己突然想的，是安排或命令。</p>
+<ex en="I am about to leave." zh="我正要走。" tip="马上，不说 at six"/>
+<ex en="I was about to leave when the phone rang." zh="我正要走，电话响了。"/>
+<ex en="The train is to arrive at noon." zh="火车定于中午到达。" tip="安排好的将来"/>
+<div class="warn"><p>❌ I am about to leave at six. about to 不配钟点。<br>✅ I am going to leave at six. 六点是计划。正要走、手已经在门上，才说 I am about to leave.</p></div>
+<quiz q="手已经放在门上，正要出去。" opts="I am about to go out.|I am about to go out at seven.|I am to going out." ans="0" why="正要、马上，用 be about to，后面是原形，不加钟点。" en="I am about to go out."/>
+<quiz q="火车定于九点到。" opts="The train is to arrive at nine.|The train is about to arrive at nine.|The train is to arriving at nine." ans="0" why="时刻表上的安排用 be to + 原形。about to 不跟具体钟点。" en="The train is to arrive at nine."/>
 `});
 
 LESSONS.push({id:'perfect', part:'第3部分 时态（动词的时间）', title:'25. 现在完成时', body:`
