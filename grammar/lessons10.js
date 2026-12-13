@@ -271,8 +271,98 @@ You didn't need to bring a gift. 当时不需要带，重点不在「你已经�
 `});
 
 LESSONS.push({id:'passive', part:'第4部分 动词进阶', title:'29. 被动语态：「被」做', body:`
+<p>主动是「谁做了什么」。I broke the cup. 我打破了杯子。被动是「东西被怎么样」。The cup was broken. 杯子被打破了。新闻、说明、不知道是谁做的，英语常用被动。</p>
+<div class="note">
+<p>被动的核心：<b>be + 过去分词</b>。过去分词是动词的完成样子。clean 变成 cleaned。break 变成 broken。原来的宾语变成主语。原来的主语可以放在 by 后面，也可以不说。</p>
+<p>Tom cleans the room. → The room is cleaned by Tom.</p>
+<table>
+<tr><th>时态</th><th>被动</th><th>例子</th></tr>
+<tr><td>一般现在</td><td>am / is / are done</td><td>It is made in China.</td></tr>
+<tr><td>一般过去</td><td>was / were done</td><td>It was made in 2020.</td></tr>
+<tr><td>一般将来</td><td>will be done</td><td>It will be sent tomorrow.</td></tr>
+<tr><td>现在进行</td><td>am / is / are being done</td><td>The road is being repaired.</td></tr>
+<tr><td>过去进行</td><td>was / were being done</td><td>The road was being repaired.</td></tr>
+<tr><td>现在完成</td><td>have / has been done</td><td>It has been sent.</td></tr>
+<tr><td>过去完成</td><td>had been done</td><td>It had been sent.</td></tr>
+<tr><td>情态动词</td><td>can / must / should be done</td><td>It must be finished today.</td></tr>
+</table>
+<p>否定加在第一个助手上。助手是 is、was、has、will、can 这种帮忙的词。isn't made，wasn't sent，won't be sent，hasn't been sent，can't be finished。</p>
+<p>中文常常不说「被」，英语该用仍要用：English is spoken here. 这里说英语。</p>
+</div>
+<pair y="The room is cleaned every day." n="The room isn't cleaned every day." q="Is the room cleaned every day?" zh="房间每天被打扫。"/>
+<pair y="The letter was sent." n="The letter wasn't sent." q="Was the letter sent?" zh="信寄出了。"/>
+<pair y="The goods have been shipped." n="The goods haven't been shipped." q="Have the goods been shipped?" zh="货已经发出。"/>
+<ex en="English is spoken in many countries." zh="许多国家说英语。"/>
+<ex en="The window was broken by the boy." zh="窗户被那个男孩打破了。"/>
+<ex en="The road is being repaired." zh="路正在修。" tip="正在被做：is being 加过去分词"/>
+<h3>慢慢讲</h3>
+<p>主动句先说做事的人。I broke the cup. 我是主语，杯子是宾语。宾语是动作落到的东西。被动把杯子放到前面，因为大家更关心杯子。</p>
+<p>做法就一句：be 加上过去分词。变的是 be 的样子，过去分词留在最后。现在的习惯用 is done。昨天的事用 was done。已经做完用 has been done。正在被做用 is being done。将来用 will be done。可以、必须、应该，用 can be done、must be done、should be done。</p>
+<p>being 是「正在」。been 是「已经」。The road is being repaired. 路正在修。The letter has been sent. 信已经寄出。不要把 been 写成 being。</p>
+<p>谁做的，用 by。The cup was broken by Tom. 不想说、不知道、或不重要，就把 by 省掉。The cup was broken. 杯子破了，这就够了。</p>
+<p>否定和疑问，动第一个助手。It is made here. 变成 It isn't made here. 疑问是 Is it made here? 不要写成 It doesn't made.</p>
+<h3>跟着做一遍</h3>
+<p>主动句：Tom cleans the room every day. 每天，是一般现在。房间变成主语。be 用 is。clean 的过去分词是 cleaned。要说是谁，再加 by Tom。</p>
+<ex en="The room is cleaned by Tom every day." zh="房间每天由汤姆打扫。" tip="不强调是谁时，by Tom 可以省掉"/>
+<div class="warn"><p>❌ The room cleaned every day. 少了 be。<br>✅ The room is cleaned every day. 被动要有 be，再加上过去分词。</p></div>
+<quiz q="路正在被修。" opts="The road is being repaired.|The road is been repaired.|The road is repairing." ans="0" why="此刻正在被做，用 is being 加过去分词。been 是已经，不是正在。" en="The road is being repaired."/>
+<quiz q="信已经寄出了。" opts="The letter has been sent.|The letter has being sent.|The letter has sent." ans="0" why="已经完成的被动，用 has been 加过去分词。" en="The letter has been sent."/>
+<quiz q="窗户必须今天修好。不说是谁修。" opts="The window must be repaired today.|The window must repaired today.|The window must be repair today." ans="0" why="must 后面先加 be，再加过去分词。" en="The window must be repaired today."/>
+<quiz q="明天会把包裹寄出。" opts="The parcel will be sent tomorrow.|The parcel will sent tomorrow.|The parcel will be send tomorrow." ans="0" why="将来被动是 will be 加过去分词。" en="The parcel will be sent tomorrow."/>
+<quiz q="It is made here. 变否定。" opts="It doesn't made here.|It isn't made here." ans="1" why="有 be，否定加在 is 上。" en="It isn't made here."/>
 
 <h3>get 被动，by 和 with</h3>
+<div class="note">
+<p>get + 过去分词也是被动，更口语，常表示变化或意外：get hurt 受伤，get lost 迷路，get married 结婚，get paid 领到工资，get stuck 卡住。</p>
+<p>I got hurt. 否定：I didn't get hurt. 疑问：Did you get hurt? get 是普通动词，用 do / does / did，不像 be 那样把 be 提前。</p>
+<p>by 是谁做的。with 是用什么工具。The door was opened by Mom with a key. 门是妈妈用钥匙打开的。谁不重要，by 可以省。工具不能改成 by：不说 opened by a key。</p>
+</div>
+<pair y="I got paid." n="I didn't get paid." q="Did you get paid?" zh="我领到工资了。"/>
+<ex en="They got married in May." zh="他们五月结了婚。"/>
+<ex en="We got lost in the old town." zh="我们在老城区迷路了。"/>
+<ex en="The cake was cut with a knife." zh="蛋糕是用刀切的。" tip="刀是工具，用 with"/>
+<p>get 加上过去分词，也是「被」。它更像口语，常说状态变了，或者出了意外。get hurt 是受伤了。get lost 是迷路了。get married 是结婚了。</p>
+<p>这里的 get 是普通动词。说「没」和提问，要请 didn't 和 did。I didn't get hurt. Did you get hurt? 不说 Got you hurt? 也不说 I wasn't get hurt.</p>
+<p>by 回答「谁做的」。with 回答「用什么」。人用 by，工具用 with。The cake was cut by Mom with a knife. 妈妈是人，刀是工具。</p>
+<ex en="I didn't get lost." zh="我没迷路。" tip="get 的否定用 didn't"/>
+<div class="warn"><p>❌ The door was opened by a key. 钥匙不是人。<br>✅ The door was opened with a key. 工具用 with。by 留给做事的人。</p></div>
+<quiz q="你受伤了吗？" opts="Did you get hurt?|Got you hurt?|Were you get hurt?" ans="0" why="get 是普通动词，疑问用 Did you get。" en="Did you get hurt?"/>
+<quiz q="蛋糕是用刀切的。" opts="The cake was cut with a knife.|The cake was cut by a knife." ans="0" why="刀是工具，用 with。" en="The cake was cut with a knife."/>
 
+<h3>给了谁什么</h3>
+<div class="note">
+<p>有的动词后面有两个宾语：人，和东西。give、send、show、tell、lend、teach 都这样。He gave me a book. me 是人，a book 是东西。</p>
+<p>两个都可以变成被动的主语。人做主语更常见：I was given a book. 东西做主语时，人用 to：A book was given to me.</p>
+<p>buy、make、cook 是「为某人做」。东西做主语时用 for：A cake was made for me.</p>
+</div>
+<p>双宾语是一个动词后面跟了两样东西。He gave me a book. 给我，又给一本书。被动时，通常把人放到前面，因为人更重要。I was given a book. 我被给了一本书。</p>
+<p>也可以让书当主语。A book was given to me. to 要留下。give、send、show 用 to。buy、make、cook 用 for：A cake was made for me. 有人给我做了蛋糕。</p>
+<ex en="I was given a book." zh="有人给了我一本书。" tip="人做被动的主语"/>
+<ex en="A book was given to me." zh="一本书被给了我。" tip="东西做主语时，人前面加 to"/>
+<div class="warn"><p>❌ A book was given me. 东西当主语时，人前面少了 to。<br>✅ A book was given to me. 也可以说 I was given a book.</p></div>
+<quiz q="有人给了我一支笔。人做主语。" opts="I was given a pen.|A pen was given me.|I was gave a pen." ans="0" why="人做主语：I was given。give 的过去分词是 given。" en="I was given a pen."/>
+<quiz q="蛋糕是为我做的。" opts="A cake was made to me.|A cake was made for me." ans="1" why="make、buy、cook 用 for，不用 to。" en="A cake was made for me."/>
 
+<h3>让别人替你做</h3>
+<div class="note">
+<p>have something done，或 get something done：让别人把这件事做了，自己不一定动手。something 是东西，done 是过去分词。</p>
+<p>I had my hair cut. 我理发了，是别人剪的。I got my phone repaired. 我把手机拿去修了。不说 I had my hair cutted，也不说 I had my hair to cut.</p>
+</div>
+<p>这句话也是被动的意思。头发是被剪的，所以用过去分词 cut。cut 的过去分词还是 cut。repair 的过去分词是 repaired。</p>
+<ex en="I had my hair cut." zh="我理了发。" tip="have something done"/>
+<div class="warn"><p>❌ I had my car repair. repair 还是原形，听起来像车自己去修。<br>✅ I had my car repaired. 车是被修的，用过去分词。</p></div>
+<quiz q="请人把车修好了。" opts="I had my car repaired.|I had my car repair.|I had my car to repair." ans="0" why="have something done，用过去分词 repaired。" en="I had my car repaired."/>
+
+<h3>据说</h3>
+<div class="note">
+<p>It is said that ... 据说……。that 后面是一整句。It is said that he is rich. 据说他很有钱。</p>
+<p>也可以把人放到前面：He is said to be rich. to 后面用原形。be rich 是「有钱」。</p>
+<p>同样的说法还有 It is reported that 据报道，It is believed that 人们相信，It is thought that 人们认为。人做主语时都是 is said / reported / believed / thought to do。</p>
+</div>
+<p>据说，英语不说 People say he is rich 才算对。考试里两种被动都要会。It is said that 后面是普通句子。He is said to 后面是 to 加原形。</p>
+<ex en="It is said that he is rich." zh="据说他很有钱。"/>
+<ex en="He is said to be rich." zh="据说他很有钱。" tip="和上一句同一个意思"/>
+<div class="warn"><p>❌ He is said that he is rich. that 和 he 叠在一起了。<br>✅ It is said that he is rich. 或 He is said to be rich.</p></div>
+<quiz q="据说她住在广州。人做主语。" opts="She is said to live in Guangzhou.|She is said that she lives in Guangzhou.|It is said to she lives in Guangzhou." ans="0" why="人做主语，用 is said to 加原形。" en="She is said to live in Guangzhou."/>
+<quiz q="东西需要被洗，哪两句都可以？" opts="The car needs washing. / The car needs to be washed.|The car needs to wash.|The car needs washed." ans="0" why="need doing 等于 need to be done。车是被洗的，不是车去洗别的东西。" en="The car needs washing."/>
 `});

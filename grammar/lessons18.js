@@ -312,6 +312,15 @@ look forward to 的 to 是介词，后面接名词或 ing。</p>
 <quiz q="look for 能拆开吗？" opts="look it for|look for it" ans="1" why="for 是介词，不拆。" en="look for it"/>
 <quiz q="put up with 后面接动词？" opts="put up with wait|put up with waiting" ans="1" why="介词 with 后面用 ing。" en="put up with waiting"/>
 
+<h3>以 f 结尾，不是都变 ves</h3>
+<div class="note">
+<p>旧版名词课写「以 f 或 fe 结尾都变成 ves」。这一句要改：不是全部。leaf → leaves，knife → knives，wife → wives，这些仍变 ves。</p>
+<p>只加 s 的常见词：roof → roofs，chief → chiefs，belief → beliefs。不说 rooves。</p>
+</div>
+<p>第 3 课的复数表里，leaf 和 knife 的规则没有错。错在「全部」。屋顶 roof，首领 chief，信念 belief，只加 s。抄笔记本时，在旧的那一行旁边补上这三个词。</p>
+<ex en="The roofs are red." zh="屋顶是红的。" tip="roof 的复数是 roofs"/>
+<div class="warn"><p>❌ two rooves<br>✅ two roofs. roof 不按 knife 变成 ves。</p></div>
+<quiz q="roof 的复数？" opts="rooves|roofs|roofes" ans="1" why="roof、chief、belief 只加 s。" en="roofs"/>
 `});
 
 LESSONS.push({id:'final', part:'第8部分 总复习', title:'49. 总测验', body:`
