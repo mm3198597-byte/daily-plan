@@ -318,4 +318,18 @@ cattle 牛群，也用复数。</p>
 <quiz q="The police ___ coming." opts="is|are" ans="1" why="police 用复数。" en="The police are coming."/>
 <quiz q="集合名词两种动词都见到时，该怎么做？" opts="一段里随便换|选定整体或成员，保持一致" ans="1" why="两种都存在，但同一处说明里要一致。" en="The team is strong."/>
 
+<h3>a number of 和 the number of</h3>
+<div class="note">
+<p>a number of + 复数名词：一些，好些。动词用复数。A number of students are absent. 一些学生缺席。are 跟着 students。</p>
+<p>the number of + 复数名词：……的数目、数量。动词用单数。The number of students is 40. 学生人数是 40。is 跟着 number，不跟着 students。</p>
+<p>a 是「一拨、一些」。the number 是「那个数字」。数字本身是一个东西，所以用 is。</p>
+</div>
+<p>number 是数字、数目。前面加 a，a number of 变成「好些、一些」，真正的主语是后面的复数名词。学生们缺席，人是复数，动词用 are。</p>
+<p>前面加 the，the number of 是在问「有多少」。主语是 number 这个数字。数字用单数。The number of students is 40. 不说 are 40。students 只是说明这个数字是学生的人数。</p>
+<p>怎么记？看见 a number of，把眼睛放到 of 后面的人。看见 the number of，把眼睛放在 number 上。人用复数动词。数字用单数动词。</p>
+<ex en="A number of students are absent." zh="一些学生缺席。" tip="动词用 are"/>
+<ex en="The number of students is 40." zh="学生人数是 40。" tip="动词用 is"/>
+<div class="warn"><p>❌ The number of students are 40. 数目是一个数字，不能用 are。<br>✅ The number of students is 40. 一些学生才说 A number of students are late.</p></div>
+<quiz q="一些老师在开会。" opts="A number of teachers are in a meeting.|A number of teachers is in a meeting.|The number of teachers are in a meeting." ans="0" why="a number of 等于一些，动词跟 teachers，用 are。" en="A number of teachers are in a meeting."/>
+<quiz q="书的数量是 200。" opts="The number of books is 200.|The number of books are 200.|A number of books is 200." ans="0" why="the number of 的主语是 number，用 is。" en="The number of books is 200."/>
 `});

@@ -388,4 +388,52 @@ I got my phone repaired. 我把手机拿去修了。<br>
 <div class="warn"><p>❌ I enjoy to be praised. enjoy 后面不接 to。<br>✅ I enjoy being praised. 被表扬用 being 加过去分词。</p></div>
 <quiz q="他怕被看见。" opts="He is afraid of being seen.|He is afraid of seen.|He is afraid of to be seen." ans="0" why="介词 of 后面，被动的动名词是 being 加过去分词。" en="He is afraid of being seen."/>
 <quiz q="喜欢被邀请，enjoy 后面用？" opts="to be invited|being invited|invited" ans="1" why="enjoy 接 doing。被邀请是 being invited。" en="She enjoys being invited."/>
+
+<h3>更喜欢：prefer</h3>
+<div class="note">
+<p>prefer 是更喜欢。两件东西：prefer A to B。I prefer tea to coffee. 茶和咖啡比，我更喜欢茶。to 在这里是「比起」，不是 to do 的 to。</p>
+<p>更喜欢做某事，两件都还没做，或说一般习惯：prefer to do，也可以 prefer doing。I prefer to walk. I prefer walking. 两句都是我更喜欢走路。</p>
+<p>两件事放在一起比：prefer to do rather than do。rather than 后面用原形。I prefer to walk rather than wait. 我宁愿走路，也不等。</p>
+<p>prefer doing to doing：两件都用 ing。I prefer walking to waiting.</p>
+<p>would prefer 是这一次更想要，比 prefer 更具体。I would prefer to stay home tonight. 今晚我更想待在家里。缩写 I'd prefer。后面常用 to do，不说 I'd prefer staying 当作这一次的选择。</p>
+</div>
+<p>prefer 的意思是两个里面更偏向一个。妈妈问喝茶还是喝咖啡。你说 I prefer tea to coffee. tea 在前，是你要的。coffee 在 to 后面，是被比下去的那个。</p>
+<p>说「更喜欢做」，to do 和 doing 都可以，表示习惯。I prefer to get up early. 和 I prefer getting up early. 都对。</p>
+<p>这一次、今晚、现在，用 would prefer，后面接 to do。I'd prefer to eat at home. 我这回更想在家吃。would rather 是宁愿，后面直接加原形，没有 to。prefer 这一家要留神 to 的位置。</p>
+<ex en="I prefer tea to coffee." zh="茶和咖啡比，我更喜欢茶。"/>
+<ex en="I prefer to walk rather than wait." zh="我宁愿走路，也不等。" tip="rather than 后面是原形 wait"/>
+<ex en="I would prefer to stay home tonight." zh="今晚我更想待在家里。"/>
+<div class="warn"><p>❌ I prefer tea than coffee. prefer 不跟 than。<br>✅ I prefer tea to coffee. 比东西，用 to。</p></div>
+<quiz q="苹果和梨，我更喜欢苹果。" opts="I prefer apples to pears.|I prefer apples than pears.|I prefer apples from pears." ans="0" why="prefer A to B。to 是比起。" en="I prefer apples to pears."/>
+<quiz q="今晚更想早睡。这一次。" opts="I would prefer to sleep early tonight.|I would prefer sleeping early tonight.|I prefer sleep early tonight." ans="0" why="这一次用 would prefer to do。" en="I would prefer to sleep early tonight."/>
+
+<h3>打算，和意味着：mean</h3>
+<div class="note">
+<p>mean to do：打算、有意去做，还没做成，或没做成。I meant to call you. 我本来打算打给你。</p>
+<p>mean doing：意味着，意思是这件事。This means waiting. 这意味着要等。Missing the bus means walking home. 错过公交，就意味着走路回家。</p>
+<p>mean 的过去式是 meant。I didn't mean to hurt you. 我不是有意伤害你。to 后面是原形 hurt。</p>
+</div>
+<p>mean 有两个工作。一个是你心里打算。I mean to finish it today. 我打算今天做完。还没做完，用 to do。</p>
+<p>另一个是「这么做会带来什么」。红灯 means stopping. 红灯意味着要停。stopping 是这件事本身，用 doing。不要说 The red light means to stop 来表示「意味着停车」。那一句会听成「红灯打算去停」。</p>
+<p>道歉时常用 I didn't mean to。我不是故意的。后面仍是 to do。</p>
+<ex en="I meant to call you." zh="我本来打算打给你。"/>
+<ex en="Missing the bus means walking home." zh="错过公交就得走路回家。" tip="意味着，用 doing"/>
+<div class="warn"><p>❌ I meant calling you, but I forgot. 忘了没打成，是打算，不是意味着。<br>✅ I meant to call you, but I forgot.</p></div>
+<quiz q="我不是有意迟到。" opts="I didn't mean to be late.|I didn't mean being late.|I didn't mean be late." ans="0" why="有意去做，用 mean to do。" en="I didn't mean to be late."/>
+<quiz q="成功意味着每天练习。" opts="Success means practicing every day.|Success means to practice every day.|Success means practice every day." ans="0" why="意味着一件事，用 mean doing。" en="Success means practicing every day."/>
+
+<h3>继续做，和接着去做另一件：go on</h3>
+<div class="note">
+<p>go on doing：同一件事继续做下去，没有换。Go on reading. 继续读下去。</p>
+<p>go on to do：一件事停了，接着做下一件不同的事。After the song, she went on to tell a story. 唱完歌，她接着讲故事。</p>
+<p>on 在这里是「继续」，不是「在上面」。doing 是手头这件事。to do 是下一件。</p>
+</div>
+<p>go on 是接着。后面接 doing，是不要停，同一件事。老师说 Go on reading. 你正在读的那页继续读。</p>
+<p>后面接 to do，是换一件。作业写完了，He went on to wash the dishes. 他接着去洗碗。写作业和洗碗不是同一件。</p>
+<p>怎么选？先问：还是刚才那件事吗？是，用 doing。不是，换了，用 to do。</p>
+<ex en="Go on reading." zh="继续读。" tip="同一件事"/>
+<ex en="She went on to tell a story." zh="她接着讲了一个故事。" tip="换了一件新的事"/>
+<div class="warn"><p>❌ After finishing the book, he went on reading a new one. 书已经读完，下一本是另一件，不该只用 reading 表示换书。若是同一本继续，才用 reading。<br>✅ After finishing one book, he went on to read another. 一本读完，接着读另一本。</p></div>
+<quiz q="不要停，把这封信读完。" opts="Go on reading the letter.|Go on to read the letter.|Go on read the letter." ans="0" why="同一封信继续读，用 go on doing。" en="Go on reading the letter."/>
+<quiz q="讲完语法，老师接着发卷子。发卷子是下一件。" opts="The teacher went on to hand out the papers.|The teacher went on handing out the same sentence.|The teacher went on hand out the papers." ans="0" why="换一件事，用 go on to do。hand 用原形。" en="The teacher went on to hand out the papers."/>
 `});

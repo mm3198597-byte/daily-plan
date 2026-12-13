@@ -125,6 +125,24 @@ every 不说 every of。要说 every one of them，one 分开写。</p>
 <div class="warn"><p>❌ I have two pens. One is black. Another is red. 两个里的另一个不说 another。<br>✅ One is black. The other is red.</p></div>
 <quiz q="两个包，一个黑，另一个灰。" opts="One is black. The other is grey.|One is black. Another is grey.|One is black. Others is grey." ans="0" why="两个里剩下的那一个，用 the other。" en="One is black. The other is grey."/>
 <quiz q="再吃一个苹果，哪个都行。" opts="another apple|the other apple|others apple" ans="0" why="不确定的又一个，用 another 加单数。" en="Have another apple."/>
+
+<h3>互相：each other 和 one another</h3>
+<div class="note">
+<p>each other：互相，两者或大家之间。We help each other. 我们互相帮助。不说 We help each others. other 不加 s。</p>
+<p>one another 意思差不多，也是互相。书面里有时指三个或更多的人。日常用 each other 就够。They know one another.</p>
+<p>所有格是 each other's，one another's。后面接名词。We listened to each other's stories. 我们听彼此的故事。</p>
+<p>互相不是反身代词。反身代词是自己对自己：I hurt myself. 我伤到自己。each other 是我和你，你和我。We hurt each other. 我们互相伤到了对方。</p>
+</div>
+<p>两个人，或者一群人，动作是对着对方的，用 each other。汤姆帮我，我帮汤姆，合起来是 We help each other. each 是每一个，other 是另外那个。合在一起就是你对我、我对你。</p>
+<p>为什么不加 s？each other 已经表示双方。others 是「另一些人」，是别的人，不是互相。不说 each others，也不说 We help ourselves 来表示互相帮忙。ourselves 是我们自己这个整体，不是彼此。</p>
+<p>one another 可以换成 each other，考试里两句都认。三个人互相认识：They know one another. 也可以 They know each other.</p>
+<p>谁的，用 each other's。听彼此的名字：We asked each other's names. names 用复数，因为不止一个名字。</p>
+<ex en="We help each other." zh="我们互相帮助。"/>
+<ex en="They know one another." zh="他们互相认识。"/>
+<ex en="We listened to each other's stories." zh="我们听了彼此的故事。" tip="each other's 后面接名词"/>
+<div class="warn"><p>❌ We help ourselves. 想说互相帮忙。ourselves 是我们自己，不是对方。<br>✅ We help each other.</p></div>
+<quiz q="他们互相看着对方。" opts="They looked at each other.|They looked at each others.|They looked at themselves." ans="0" why="互相用 each other，other 不加 s。themselves 是他们自己。" en="They looked at each other."/>
+<quiz q="我们听了彼此的想法。想法用 ideas。" opts="We heard each other's ideas.|We heard each other ideas.|We heard each others' idea." ans="0" why="所有格是 each other's，后面接名词 ideas。" en="We heard each other's ideas."/>
 `});
 
 LESSONS.push({id:'tag', part:'第7部分 常用小语法', title:'43. 反意疑问句：…，对吧？', body:`
