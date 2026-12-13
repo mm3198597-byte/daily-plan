@@ -5,6 +5,7 @@ var voices = [];
 var current = 0;
 
 // 旧版 50 课的顺序。只存了 lastLesson 序号时，用它找回原来的那一课。
+// 下标 13 是 neg，也就是旧版「否定句」。
 var ORIGINAL_ORDER = ['start','sentence','pos','noun','article','pronoun','be','verb','adj','compare','num','prep','conj','neg','ynq','whq','imper','exclam','there','tense','pres','prog','past','pastprog','future','perfect','pastperf','perfprog','modal','passive','irregular','todo','doing','participle','patterns','agree','compound','nounclause','relclause','advclause','cond','possess','quant','tag','reported','it','soneither','punct','mistakes','final'];
 
 function loadVoices() {
@@ -249,15 +250,34 @@ function closeNav() {
   document.getElementById('backdrop').classList.remove('show');
 }
 
+function lessonLabel(l) {
+  var t = l.title;
+  if (l.oldNo != null) t += ' · 旧版第' + l.oldNo + '课';
+  else if (l.addedAfter != null) t += ' · 新增';
+  if (l.resume) t += ' · 接着抄';
+  return t;
+}
+
+function lessonChips(l) {
+  var h = '';
+  if (l.oldNo != null) h += '<p class="oldchip">旧版第' + l.oldNo + '课</p>';
+  else if (l.addedAfter != null) h += '<p class="oldchip">新增 · 接在旧版第' + l.addedAfter + '课后面</p>';
+  if (l.resume) h += '<p class="oldchip go">接着抄</p>';
+  return h;
+}
+
 function buildNav(cur) {
   var d = done(), last = '', h = '';
   var q = (document.getElementById('navFilter').value || '').trim().toLowerCase();
   LESSONS.forEach(function (l, i) {
     if (l.part !== last) { h += '<div class="part">' + l.part + '</div>'; last = l.part; }
-    var text = (d.indexOf(l.id) >= 0 ? '✔ ' : '') + l.title;
+    var text = (d.indexOf(l.id) >= 0 ? '✔ ' : '') + lessonLabel(l);
     var hide = q && text.toLowerCase().indexOf(q) < 0;
-    h += '<a data-i="' + i + '"' + (i === cur ? ' class="on"' : '') + (hide ? ' style="display:none"' : '') + '>' +
-      (d.indexOf(l.id) >= 0 ? '<span class="ok">✔ </span>' : '') + l.title + '</a>';
+    var cls = [];
+    if (i === cur) cls.push('on');
+    if (l.resume) cls.push('resume-link');
+    h += '<a data-i="' + i + '"' + (cls.length ? ' class="' + cls.join(' ') + '"' : '') + (hide ? ' style="display:none"' : '') + '>' +
+      (d.indexOf(l.id) >= 0 ? '<span class="ok">✔ </span>' : '') + lessonLabel(l) + '</a>';
   });
   document.getElementById('navList').innerHTML = h;
   if (q) {
@@ -283,7 +303,7 @@ function show(i) {
   var l = LESSONS[i];
   var isDone = done().indexOf(l.id) >= 0;
   var main = document.getElementById('main');
-  main.innerHTML = '<h2>' + esc(l.title) + '</h2>' + render(l.body);
+  main.innerHTML = '<h2>' + esc(l.title) + '</h2>' + lessonChips(l) + render(l.body);
   groupXforms(main);
   enhanceSpeak(main);
   localStorage.setItem('lastLesson', String(i));

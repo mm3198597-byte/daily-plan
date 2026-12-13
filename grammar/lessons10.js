@@ -1,127 +1,238 @@
-LESSONS.push({id:'future', part:'第5部分 时态', title:'40. will 将来', body:`
+LESSONS.push({id:'modal', oldNo:28, part:'第4部分 动词进阶', title:'55. 情态动词总图', body:`
+<p>情态动词放在动词前面，表示能、可以、应该、必须、愿意。</p>
 <div class="note">
-<p>will + 动词原形。所有人称一样。I'll = I will。won't = will not。</p>
-<p>常用在：临时决定、预测、承诺。The phone is ringing. I'll get it. 电话响了，我去接。这是说话当下才决定的。</p>
-<p>否定 won't + 原形。疑问 Will you…?<br>
-信号：tomorrow，next week，soon，in two days，tonight。</p>
-<p>时刻表上的将来可以用一般现在：The flight leaves at nine.<br>
-已经约好的近期安排也可以用现在进行：I'm meeting him tomorrow.</p>
+<p>三条铁规则：<br>
+① 后面是动词原形：can swim，不说 can swims，也不说 can to swim。<br>
+② 没有三单：He can，不说 He cans。<br>
+③ 否定在它后面加 not，疑问把它提前。</p>
+<table>
+<tr><th>词</th><th>常见意思</th></tr>
+<tr><td>can / could</td><td>能；可以；could 更客气，也是 can 的过去</td></tr>
+<tr><td>may / might</td><td>许可；可能。might 往往更没把握</td></tr>
+<tr><td>must</td><td>必须；或很有把握的推测「一定」</td></tr>
+<tr><td>have to</td><td>不得不。它有人称变化：she has to</td></tr>
+<tr><td>should / ought to</td><td>应该。ought 后面有 to</td></tr>
+<tr><td>will / would</td><td>将要；愿意。would 更客气，也用于过去</td></tr>
+<tr><td>shall</td><td>Shall we…? 我们…好吗。也见于规章</td></tr>
+<tr><td>need / dare</td><td>需要；敢。它们有时是情态动词，有时是普通动词</td></tr>
+</table>
+<p>半情态，要按普通动词变位：have to，be able to，be going to，used to，had better，would rather。</p>
 </div>
-<pair y="I will call you." n="I won't call you." q="Will you call me?" zh="我会给你打电话。"/>
-<pair y="She will help us." n="She won't help us." q="Will she help us?" zh="她会帮我们。"/>
-<ex en="It will be sunny tomorrow." zh="明天会晴。"/>
-<ex en="Don't worry. I won't tell anyone." zh="别担心。我不会告诉别人。"/>
-<quiz q="She will ___ us next week." opts="visit|visits|visited" ans="0" why="will 后面永远原形。" en="She will visit us next week."/>
-<quiz q="I will go. 变否定。" opts="I don't will go.|I won't go.|I willn't go." ans="1" why="will not 的缩写是 won't。" en="I won't go."/>
+<pair y="She can swim." n="She can't swim." q="Can she swim?" zh="她会游泳。"/>
+<ex en="Could you help me?" zh="你能帮我吗？" tip="比 Can you 更客气"/>
+<ex en="Would you like some tea?" zh="你想喝点茶吗？"/>
+<ex en="I'd like a glass of water." zh="我想要一杯水。" tip="I'd = I would"/>
+<h3>慢慢讲</h3>
+<p>情态动词放在动词前面，给动作加上能、可以、应该、必须、愿意、可能。常见的有 can、could、may、might、must、should、will、would、shall。它们自己就是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。can、must、should 也是这一类。</p>
+<p>三条要记住。第一，后面永远是原形。原形是字典里的样子，比如 swim、play、go。She can swim. 她会游泳。第二，没有三单。He can swim. 他会游泳。can 不加 s。第三，否定在情态动词后面加 not，不要再请 don't。She can't swim. 她不会游泳。疑问把情态动词放到主语前面。Can she swim? 她会游泳吗？</p>
+<p>公式：主语 + 情态动词 + 原形。主语就是谁在做。肯定、否定、疑问都动这个情态动词。动词的原形一直留着。不要写成 can to swim，也不要写成 can swims。</p>
+<p>意思先分清。can 是能，或可以。could 更客气，也是 can 的过去。may、might 是可能，might 更没把握。must 有两个意思：必须，或者很有把握地说一定。should 是应该。will 除了将来，还有愿意。I will help you. 我愿意帮你。won't 可以是不肯。He won't listen. 他不肯听。would 是 will 的过去，也更客气。Would you open the window? 请你开窗好吗？shall 常用来提议。Shall we start? 我们开始好吗？</p>
+<p>推测就是根据眼前的情况猜。must 是一定。灯亮着，She must be at home. 她一定在家。can't 是不可能。He can't be serious. 他不可能是认真的。学校语法里，否定的「一定不」用 can't。mustn't 是不准，留给禁止。may 和 might 是可能。She may be on the bus. 她可能在公交车上。</p>
+<p>对过去的事，在情态动词后面加「助手 have + 动词的完成形」。完成形就是过去分词。过去分词是完成时和被动里用的那一列。She must have left. 她一定已经走了。have 加上 left 这种完成形。It can't have rained. 不可能下过雨。She may have missed the bus. 她可能错过了公交。这里的 have 不随人称变成 has。</p>
+<p>常见的错是再请 don't：She doesn't can swim. 情态动词自己加 not 就够了。另一个错是过去推测丢掉 have，说成 must left。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 She can swim. 她会游泳。swim 是原形。</p>
+<p>变否定：She can't swim. not 加在 can 后面。变疑问：Can she swim? 再看推测。灯亮着：She must be at home. 她一定在家。灯是黑的：She can't be at home. 她不可能在家。如果只是没把握：She may be at home. 她可能在家。</p>
+<ex en="She can't be at home." zh="她不可能在家。" tip="否定推测用 can't，后面是原形 be"/>
+<div class="warn">
+<p>❌ She doesn't can swim.<br>
+✅ She can't swim. 否定在 can 后面加 not。不要再请 doesn't。swim 用原形。</p>
+</div>
+<quiz q="He can ___ the guitar." opts="plays|play|to play" ans="1" why="can 后面用原形 play。不加 s，不加 to。" en="He can play the guitar."/>
+<quiz q="地上是湿的。一定下过雨。" opts="It must rained.|It must have rained.|It must has rained." ans="1" why="对过去的推测，用 must have + 过去分词 rained。have 不变成 has。" en="It must have rained."/>
+<quiz q="他不可能已经到了。" opts="He mustn't have arrived.|He can't have arrived.|He can't arrived." ans="1" why="否定推测用 can't have + 过去分词。mustn't 是不准。" en="He can't have arrived."/>
+<quiz q="She can ___ the piano." opts="play|plays|to play" ans="0" why="情态动词后用原形，不加 to。" en="She can play the piano."/>
+<quiz q="He ___ swim. 三单要不要加 s 到 can 上？" opts="He cans swim.|He can swim." ans="1" why="情态动词没有三单。" en="He can swim."/>
 `});
 
-LESSONS.push({id:'goingto', part:'第5部分 时态', title:'41. be going to', body:`
+LESSONS.push({id:'modalcan', addedAfter:28, part:'第4部分 动词进阶', title:'56. can、could、be able to', body:`
 <div class="note">
-<p>be going to + 原形。be 要跟着主语变：I am，she is，they are。</p>
-<p>两处最合适：<br>
-① 早就打算好的计划：I'm going to visit my aunt this weekend.<br>
-② 眼前有迹象：Look at those clouds. It's going to rain.</p>
-<p>对比 will：门响了你说 I'll open it. 这是临时决定，用 will 更自然。周末的旅行上周就定了，用 be going to。</p>
-<p>否定：be + not + going to。I'm not going to tell her.<br>
-疑问：Are you going to leave? 不要说 Do you going to.</p>
+<p>can 表示现在的能力或许可：I can drive. Can I sit here?<br>
+could 是 can 的过去：I could swim when I was six. 也用于更礼貌的请求：Could you say that again?</p>
+<p>be able to 强调「做成了」或用于 can 不好用的时态。<br>
+She was able to open the door. 她设法打开了。<br>
+I will be able to leave tomorrow. 将来的能力常用 be able to，因为 will can 不说。</p>
+<p>否定 can't 可以是「不能」，也可以是很有把握的「不可能」。推测放在后面的专课。</p>
+<p>许可上，can 最口语，may 更正式：May I come in?</p>
 </div>
-<pair y="I am going to study tonight." n="I'm not going to study tonight." q="Are you going to study tonight?" zh="我打算今晚学习。"/>
-<pair y="She is going to move." n="She isn't going to move." q="Is she going to move?" zh="她打算搬家。"/>
-<ex en="Look at the sky. It is going to rain." zh="看天，要下雨了。"/>
-<quiz q="We ___ going to have a meeting." opts="is|are|will" ans="1" why="be 跟 we，用 are。" en="We are going to have a meeting."/>
-<quiz q="临时决定「我来帮你」更自然的是？" opts="I'll help you.|I'm going to help you." ans="0" why="说话时才决定，用 will。" en="I'll help you."/>
-<quiz q="Are you going to come? 的否定句？" opts="I don't going to come.|I'm not going to come." ans="1" why="否定 be。" en="I'm not going to come."/>
+<pair y="I can drive." n="I can't drive." q="Can you drive?" zh="我会开车。"/>
+<pair y="She could read at five." n="She couldn't read at five." q="Could she read at five?" zh="她五岁就会读书。"/>
+<ex en="I will be able to see you tomorrow." zh="我明天就能见你。"/>
+<ex en="May I open the window?" zh="我可以开窗吗？"/>
+<h3>慢慢讲</h3>
+<p>can 用来讲现在的能力，或请求许可。I can drive. 我会开车。Can I sit here? 我可以坐这儿吗？could 有两个常用意思。一是 can 的过去：I could swim when I was six. 我六岁就会游泳。二是更客气的请求：Could you say that again? 请你再说一遍好吗？</p>
+<p>公式：主语 + can 或 could + 原形。原形是字典里的样子，比如 drive、swim、open。can 和 could 自己就是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。can、could 也算这一类。它们没有三单。肯定：I can drive. 否定：在 can 后面加 not，缩写 can't。I can't drive. 我不会开车。不要写成 I don't can drive. 疑问：Can you drive? Could you help me? 后面仍是原形，不加 to。</p>
+<p>be able to 也是「能够」。它用来强调做成了，也可以说将来的能力。She was able to open the door. 她设法把门打开了，做成了。将来说 I will be able to leave tomorrow. 我明天就能离开。will 后面不能直接再加 can。I will can leave 不说。</p>
+<p>can't 除了「不能」，还可以表示很有把握的「不可能」。那是推测。He can't be at school. 他不可能在学校。对过去的事，用 can't have + 动词的完成形。完成形就是过去分词。过去分词是完成时和被动里用的那一列。He can't have forgotten. 他不可能忘了。助手 have 加上 forgotten 这种完成形。</p>
+<p>和另外两个推测词放在一起记。must 是一定。can't 是不可能。may 或 might 是可能。把握从小到大，可以想成：might、may，然后才是 must。否定的确定，用 can't，不用 mustn't。mustn't 是不准。</p>
+<p>许可上，can 最口语。May I come in? 我可以进来吗？这句更正式，像敲门。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 I can drive. 我会开车。</p>
+<p>变否定：I can't drive. 变疑问：Can you drive? 你会开车吗？过去的能力：She could read at five. 她五岁就会读书。否定是 She couldn't read at five. 疑问是 Could she read at five? 将来的能力：I will be able to see you tomorrow. able to 后面仍是原形 see。</p>
+<ex en="Could you open the door?" zh="请你开门好吗？" tip="could 后面直接加原形，更客气"/>
+<div class="warn">
+<p>❌ Could you to open the window?<br>
+✅ Could you open the window? could 后面直接加原形 open。不要加 to，也不要加 s。</p>
+</div>
+<quiz q="她六岁时不会骑自行车。" opts="She couldn't ride a bike at six.|She doesn't could ride a bike.|She couldn't to ride a bike." ans="0" why="过去的能力用 couldn't + 原形。不要再请 does，也不要加 to。" en="She couldn't ride a bike at six."/>
+<quiz q="钥匙在我口袋里。他不可能带走了钥匙。" opts="He can't have taken the key.|He can't took the key.|He mustn't to take the key." ans="0" why="对过去的否定推测，用 can't have + 过去分词 taken。" en="He can't have taken the key."/>
+<quiz q="明天我就能走。哪句对？" opts="I will can leave tomorrow.|I will be able to leave tomorrow." ans="1" why="将来的能力用 will be able to + 原形。will 后面不直接加 can。" en="I will be able to leave tomorrow."/>
+<quiz q="将来「能」怎么说？" opts="I will can go.|I will be able to go." ans="1" why="will 后面不直接接 can。" en="I will be able to go."/>
+<quiz q="礼貌请求？" opts="Could you repeat that?|Could you to repeat that?" ans="0" why="could 后面直接加原形。" en="Could you repeat that?"/>
 `});
 
-LESSONS.push({id:'futprog', part:'第5部分 时态', title:'42. 将来进行时', body:`
+LESSONS.push({id:'modalmust', addedAfter:28, part:'第4部分 动词进阶', title:'57. must、have to、need', body:`
 <div class="note">
-<p>will be + 动词-ing。将来某一时刻正在做。</p>
-<p>This time tomorrow, I will be flying to Beijing.<br>
-明天这时候，我正在飞往北京。</p>
-<p>也可以很礼貌地问对方的安排：Will you be using the car tonight?</p>
-<p>否定 won't be doing。疑问 Will you be doing?<br>
-be 不能省，ing 不能变回原形。</p>
+<p>must：说话人认为必须。I must go now.<br>
+have to：外面的规定、客观需要。She has to work on Sunday. 注意 has。</p>
+<p>mustn't = 不准，禁止。You mustn't smoke here.<br>
+don't have to / needn't = 不必，可以不做。You don't have to come.</p>
+<p>Must I finish it today? 否定回答用 No, you needn't. 或 No, you don't have to. 不用 No, you mustn't. 那句会变成「你不准做完」。</p>
+<p>need 有两种：<br>
+普通动词：need to do。He needs to rest. He doesn't need to go. Do I need to bring it?<br>
+情态动词：needn't do，后面没有 to，没有三单。You needn't worry. Need I say more? 这种问句比较正式。</p>
+<p>dare 也类似。普通动词 dare to do。情态动词 I daren't ask. How dare you?</p>
 </div>
-<pair y="I will be working." n="I won't be working." q="Will you be working?" zh="我将会正在工作。"/>
-<ex en="This time next week, I will be lying on the beach." zh="下周这个时候我会正躺在海滩上。"/>
-<ex en="Don't call at eight. I'll be having class." zh="八点别打来。我那时在上课。"/>
-<quiz q="Tomorrow at noon she ___ lunch." opts="will have|will be having|is having" ans="1" why="明天中午那个时刻正在吃，用将来进行。" en="She will be having lunch."/>
-<quiz q="won't be 后面？" opts="work|working|worked" ans="1" why="will be doing 的 doing 仍是 ing。" en="I won't be working."/>
+<pair y="You must stop." n="You mustn't stop." q="Must I stop?" zh="你必须停下。mustn't 是不准停，和不必不是一回事。"/>
+<pair y="She has to leave." n="She doesn't have to leave." q="Does she have to leave?" zh="她不得不走。不必走，用 doesn't have to。"/>
+<ex en="You mustn't park here." zh="你不准在这儿停车。"/>
+<ex en="You don't have to pay." zh="你不必付钱。"/>
+<ex en="He needs to sleep." zh="他需要睡觉。" tip="普通动词，三单 needs，后面有 to"/>
+<ex en="You needn't shout." zh="你不必喊。" tip="情态动词，后面没有 to"/>
+<h3>慢慢讲</h3>
+<p>must 和 have to 都有「得做」的意思，来源不一样。must 多是说话人自己觉得必须。I must go now. 我必须现在走，是我这么认为。have to 多是外面的规定。She has to work on Sunday. 她周日得上班。have to 会变：she 用 has to，I 用 have to。must 不变。</p>
+<p>must 是情态动词，后面永远是原形。原形是字典里的样子，比如 stop、smoke、come。否定在 must 后面加 not，缩写 mustn't。不要写成 don't must。公式是：主语 + must + 原形。疑问把 Must 放到主语前面。Must I go now?</p>
+<p>must 表示「必须」时，否定要分清两句。mustn't 是不准、禁止。You mustn't smoke here. 你不准在这儿抽烟。不必，是可以不做，常用 don't have to，也可以用 needn't。You don't have to come. 你不必来。两句不要换。不必来，和不准来，是两件生活里完全不同的事。</p>
+<p>Must I finish it today? 我必须今天做完吗？如果不必今天做完，回答 No, you needn't. 或 No, you don't have to. 不要回答 No, you mustn't. 那句会变成「你不准做完」。</p>
+<p>have to 按普通动词变，所以才可以请 don't、doesn't、did。She doesn't have to leave. 她不必走。疑问是 Does she have to leave? have to 后面仍是原形。need 也有两种。当普通动词：He needs to rest. 三单是 needs，后面有 to。当情态动词：You needn't worry. 后面没有 to。</p>
+<p>must 还可以表示推测，意思是一定。She must be tired. 她一定累了。这时的否定用 can't：She can't be tired. 她不可能累。对过去的事，用 must have + 动词的完成形。完成形就是过去分词。过去分词是完成时和被动里用的那一列。助手 have 加上 done 这种完成形。She must have left early. 她一定早就走了。have 不要变成 has。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 You must stop. 你必须停下。stop 是原形。</p>
+<p>如果是禁止停下，说 You mustn't stop. 你不准停。如果是不必停，说 You don't have to stop. 你不必停。再看规定：She has to leave. 她不得不走。不必走，是 She doesn't have to leave. 疑问是 Does she have to leave?</p>
+<ex en="You don't have to come today." zh="你今天不必来。" tip="不必用 don't have to"/>
+<div class="warn">
+<p>❌ You mustn't come if you are busy. 这句是「你不准来」。<br>
+✅ You don't have to come if you are busy. 忙的话你不必来。must 表示必须时，否定的「不必」常用 don't have to。mustn't 是不准。</p>
+</div>
+<quiz q="图书馆里不准吃东西。" opts="You don't have to eat here.|You mustn't eat here.|You mustn't to eat here." ans="1" why="禁止用 mustn't + 原形 eat。" en="You mustn't eat here."/>
+<quiz q="明天是假日。你不必早起。" opts="You mustn't get up early.|You don't have to get up early.|You don't must get up early." ans="1" why="不必用 don't have to。don't must 不说。mustn't 是不准。" en="You don't have to get up early."/>
+<quiz q="作业写满了。他一定写完了。" opts="He must finished it.|He must have finished it.|He must has finished it." ans="1" why="对过去的推测，用 must have + 过去分词 finished。have 不要变成 has。" en="He must have finished it."/>
+<quiz q="Must I come? 不必来。" opts="No, you mustn't.|No, you needn't." ans="1" why="不必是 needn't 或 don't have to。mustn't 是禁止。" en="No, you needn't."/>
+<quiz q="她周六得上班。" opts="She have to work.|She has to work." ans="1" why="have to 有人称变化。" en="She has to work on Saturday."/>
+<quiz q="禁止吸烟？" opts="You don't have to smoke.|You mustn't smoke here." ans="1" why="禁止用 mustn't。" en="You mustn't smoke here."/>
+<quiz q="He needs ___ a rest. 当普通动词" opts="take|to take|taking only" ans="1" why="need to do。" en="He needs to take a rest."/>
 `});
 
-LESSONS.push({id:'futperf', part:'第5部分 时态', title:'43. 将来完成时', body:`
+LESSONS.push({id:'modalshould', addedAfter:28, part:'第4部分 动词进阶', title:'58. should、ought to、had better', body:`
 <div class="note">
-<p>will have + 过去分词。站在将来的一个点回头看：到那时候已经做完。</p>
-<p>By next June, I will have graduated. 到明年六月，我就已经毕业了。<br>
-信号：by + 将来时间，by the time。</p>
-<p>否定 won't have done。疑问 Will you have finished?</p>
-<p>将来完成进行 will have been doing，表示到将来某时已经持续了一段时间：<br>
-By 2030, I will have been living here for ten years.<br>
-这一行日常较少，认识结构即可。否定 won't have been doing。</p>
+<p>should + 原形：建议、按理应该。You should see a doctor.<br>
+否定 shouldn't。疑问 Should I tell her?</p>
+<p>ought to + 原形，意思接近 should。否定 ought not to。日常 should 更常见。</p>
+<p>had better + 原形：最好…，带一点警告。You had better leave now.<br>
+缩写 You'd better。否定 had better not：You'd better not be late. 不说 hadn't better。</p>
+<p>should have + 过去分词：本该做却没做。You should have called me.<br>
+shouldn't have + 过去分词：本不该做却做了。I shouldn't have said that.</p>
 </div>
-<pair y="I will have finished." n="I won't have finished." q="Will you have finished?" zh="我将已经完成。"/>
-<ex en="By Friday we will have shipped the goods." zh="到星期五我们就已经把货发出去了。"/>
-<ex en="By June she will have been teaching for twenty years." zh="到六月她教书就满二十年了。"/>
-<quiz q="By 8 p.m. I ___ the report." opts="will finish only if not yet a deadline view|will have finished|have finished yesterday" ans="1" why="by + 将来时间，用将来完成。" en="I will have finished the report."/>
-<quiz q="will have 后面用？" opts="原形 finish|过去分词 finished" ans="1" why="have + 过去分词。" en="will have finished"/>
+<pair y="You should rest." n="You shouldn't rest." q="Should I rest?" zh="你应该休息。"/>
+<pair y="You had better go." n="You had better not go." zh="你最好去。"/>
+<ex en="You ought to apologize." zh="你应该道歉。"/>
+<ex en="I should have told you earlier." zh="我本该早点告诉你。"/>
+<ex en="You shouldn't have lied." zh="你本不该撒谎。"/>
+<h3>慢慢讲</h3>
+<p>should 用来给建议，或说按理应该。You should see a doctor. 你应该去看医生。头疼还硬扛着，妈妈就会说这句话。should 是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。should 也算这一类。</p>
+<p>后面永远是原形。原形是字典里的样子，比如 rest、go、tell。公式：主语 + should + 原形。肯定：You should rest. 你应该休息。否定：在 should 后面加 not，缩写 shouldn't。You shouldn't shout. 你不该喊。不要写成 You don't should rest. 疑问：Should I tell her? 我该告诉她吗？把 should 放到主语前面。</p>
+<p>ought to 的意思接近 should，后面有 to。You ought to apologize. 你应该道歉。否定是 ought not to。日常 should 更常见，先把 should 用熟。should 本身不加 to。</p>
+<p>had better 是「最好……」，带一点警告，像不这样做会麻烦。公式：had better + 原形，没有 to。You had better leave now. 你最好现在走。缩写 You'd better leave now. 否定是 had better not，not 放在 better 后面。You'd better not be late. 你最好别迟到。不说 hadn't better。</p>
+<p>事情已经过去，用 should have + 动词的完成形。完成形就是过去分词。过去分词是完成时和被动里用的那一列。助手 have 加上 called 这种完成形。You should have called me. 你本该给我打电话，可是没打。shouldn't have 是本不该做，却做了。I shouldn't have said that. 我本不该说那句话。have 不要写成 has，后面不要用原形。</p>
+<p>生病的时候最容易用到。你咳嗽，妈妈说 You should drink warm water. 你不该吃那么多冰，是 You shouldn't eat so much ice. 如果昨天没喝水，现在后悔，说 I should have drunk more water. drunk 是 drink 的完成形。助手 have 加上这个完成形，表示本该做却没做。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 You should rest. 你应该休息。rest 是原形。</p>
+<p>变否定：You shouldn't rest. 变疑问：Should I rest? 我该休息吗？如果是最好现在走：You had better go. go 是原形。最好别迟到：You'd better not be late. 如果后悔没早说：I should have told you earlier. told 是 tell 的过去分词。</p>
+<ex en="You shouldn't eat too fast." zh="你不该吃太快。" tip="shouldn't 后面用原形 eat"/>
+<div class="warn">
+<p>❌ You should to see a doctor.<br>
+✅ You should see a doctor. should 后面直接加原形 see。不要加 to。ought to 才带 to。</p>
+</div>
+<quiz q="我该现在告诉她吗？" opts="Should I tell her?|Do I should tell her?|Should I to tell her?" ans="0" why="疑问把 should 放前面。后面是原形 tell。不要再请 do。" en="Should I tell her?"/>
+<quiz q="你最好别跑。" opts="You'd better not run.|You'd not better run.|You hadn't better run." ans="0" why="not 放在 better 后面。run 用原形。" en="You'd better not run."/>
+<quiz q="我本该带伞，可是没带。" opts="I should take an umbrella.|I should have taken an umbrella.|I should have take an umbrella." ans="1" why="过去没做的后悔，用 should have + 过去分词 taken。" en="I should have taken an umbrella."/>
+<quiz q="had better 后面？" opts="to go|go|going" ans="1" why="had better + 原形，没有 to。" en="You had better go."/>
+<quiz q="本不该说那句话？" opts="I shouldn't say that now only|I shouldn't have said that." ans="1" why="过去的后悔用 shouldn't have + 过去分词。" en="I shouldn't have said that."/>
+<quiz q="你最好别迟到。" opts="You'd better not be late.|You'd not better be late." ans="0" why="not 放在 better 后面。" en="You'd better not be late."/>
 `});
 
-LESSONS.push({id:'futpast', part:'第5部分 时态', title:'44. 过去将来时', body:`
+LESSONS.push({id:'modalwould', addedAfter:28, part:'第4部分 动词进阶', title:'59. will、would、shall', body:`
 <div class="note">
-<p>站在过去说「当时看来将要发生」。两种常见形式：would + 原形，或 was / were going to + 原形。</p>
-<p>He said he would come. 他说他会来。<br>
-I was going to call you, but I forgot. 我本来要打给你，可是忘了。</p>
-<p>否定 wouldn't + 原形，或 wasn't / weren't going to。</p>
-<p>间接引语里，will 通常变成 would。这是过去将来最常见的入口。</p>
+<p>will 除了将来，还有愿意：I will help you. 否定 won't 可以是「不肯」：He won't listen.</p>
+<p>would 是 will 的过去，也用来礼貌：Would you open the window? Would you like some tea?<br>
+I'd rather stay home. 我宁愿留下。would rather + 原形。would rather do than do：I'd rather walk than wait.</p>
+<p>过去的习惯也可以用 would，但通常不是「现在已经不是」那种对比。used to 可以讲状态：I used to live here. would 多讲重复动作：Every summer we would visit my grandmother. 状态不用 would live 来代替 used to live。</p>
+<p>Shall I / Shall we 用来提议：Shall we begin?</p>
 </div>
-<pair y="He said he would come." n="He said he wouldn't come." q="Did he say he would come?" zh="他说他会来。"/>
-<pair y="I was going to leave." n="I wasn't going to leave." zh="我当时打算离开。"/>
-<ex en="She told me she would send the file." zh="她告诉我她会把文件发来。"/>
-<ex en="We were going to take a walk, but it rained." zh="我们本来要去散步，可是下雨了。"/>
-<quiz q="He said, I will help. 转述？" opts="He said he will help.|He said he would help." ans="1" why="said 是过去，will 退成 would。" en="He said he would help."/>
-<quiz q="本来要，但没做成，很自然的是？" opts="I was going to call, but I forgot.|I will going to call you." ans="0" why="过去的计划用 was going to。" en="I was going to call, but I forgot."/>
+<pair y="I will help." n="I won't help." q="Will you help?" zh="我会帮忙。"/>
+<ex en="Would you like a cup of tea?" zh="你想喝杯茶吗？"/>
+<ex en="I'd rather stay at home." zh="我宁愿待在家里。"/>
+<ex en="Shall we start?" zh="我们开始好吗？"/>
+<ex en="On Sundays we would go to the park." zh="以前星期天我们总会去公园。"/>
+
+<h3>慢慢讲</h3>
+<p>will 这个词，你已经会用它说「将要」。I will go. 我将会去。它还有一个生活里的意思：愿意。妈妈说 I will help you. 就是她答应：我来帮你。</p>
+<p>不肯，用 won't。won't 是 will not 缩在一起。He won't listen. 他不肯听。这里不是在说将来，是他现在就不愿意听。</p>
+<p>would 可以看成 will 的过去。昨天他愿意帮忙，就说 He said he would help. 他当时说他愿意帮。</p>
+<p>would 还有两个更常听见的用法。第一，把请求说得客气一点。Would you open the window? 请你开一下窗好吗？比 Will you 软。请客时说 Would you like some tea? 你想喝杯茶吗？</p>
+<p>第二，说以前一遍又一遍做的事。Every summer we would visit my grandmother. 以前每个夏天，我们都会去看奶奶。这是重复的动作。</p>
+<p>如果是一种状态，比如「以前住在这里」，要用 used to。I used to live here. 我以前住在这里。不要用 I would live here 来表示住过。would 多讲反复做的动作。used to 既能讲动作，也能讲状态。状态就是「是什么样」，不是「做了一次又一次」。</p>
+<p>I'd rather 就是 I would rather。意思是我宁愿。rather 后面跟动词原形。原形就是不加 s、不加 ed、不加 ing 的样子，比如 stay、walk。I'd rather stay home. 我宁愿待在家里。</p>
+<p>两件事放一起比：I'd rather walk than wait. 我宁愿走路，也不干等。than 后面也用原形，不要写成 waiting。</p>
+<p>Shall we 用来提议，像问大家：我们这样做好吗？Shall we start? 我们开始好吗？Shall I open the door? 我去开门，好不好？提议的时候，主语一般是 I 或者 we。</p>
+<h3>跟着做一遍</h3>
+<p>我们做一句：我宁愿喝茶，也不喝咖啡。宁愿，用 would rather。喝茶是 drink tea。也不，用 than。后面仍是原形 drink coffee。连起来读。</p>
+<ex en="I'd rather drink tea than drink coffee." zh="我宁愿喝茶，也不喝咖啡。" tip="rather 和 than 后面都是动词原形"/>
+<div class="warn">❌ I'd rather to drink tea than drinking coffee.<br>✅ I'd rather drink tea than drink coffee.<br>rather 后面不要加 to。than 后面不要用 ing。两边都用动词原形。</div>
+<quiz q="他不肯开门。" opts="He won't open the door.|He will not to open the door.|He wouldn't to open the door." ans="0" why="不肯用 won't。后面直接加动词原形，不要 to。" en="He won't open the door."/>
+<quiz q="以前住在上海。这是状态，怎么说？" opts="I used to live in Shanghai.|I would live in Shanghai.|I will lived in Shanghai." ans="0" why="住过是状态，用 used to。would 多说以前反复做的动作。" en="I used to live in Shanghai."/>
+<quiz q="提议：我们走好吗？" opts="Shall we go?|Shall you go?|Will we to go?" ans="0" why="提议用 Shall I 或 Shall we，后面是动词原形。" en="Shall we go?"/>
+<quiz q="宁愿走路也不等。" opts="I'd rather walk than wait.|I'd rather to walk than waiting." ans="0" why="would rather + 原形，than 后面也是原形。" en="I'd rather walk than wait."/>
+<quiz q="提议「我们走吧」？" opts="Shall we go?|Shall you go?" ans="0" why="提议用 Shall I / Shall we。" en="Shall we go?"/>
 `});
 
-LESSONS.push({id:'usedto', part:'第5部分 时态', title:'45. used to 和 be used to', body:`
+LESSONS.push({id:'modaldeduce', addedAfter:28, part:'第4部分 动词进阶', title:'60. 推测：一定、可能、不可能', body:`
 <div class="note">
-<p><b>used to + 原形</b>：过去常常，现在不是了。I used to live here. 我以前住这儿（现在不住了）。</p>
-<p>否定：didn't use to。疑问：Did you use to…?<br>
-use 在 did 后面用原形，没有 d。肯定句才是 used to。<br>
-也可以说 never used to：I never used to like coffee.</p>
-<p><b>be used to + 名词或 ing</b>：习惯了。I am used to getting up early. 我习惯早起。<br>
-这里的 to 是介词，后面不是原形。</p>
-<p><b>get used to + ing</b>：渐渐习惯。You will get used to the weather.</p>
-<p>三句不要混：<br>
-I used to get up early. 过去常早起。<br>
-I am used to getting up early. 现在习惯早起。<br>
-I am used to get up early. 这句是错的。</p>
+<p>对现在的把握，从强到弱：</p>
+<p>must be 一定是。She must be tired.<br>
+may / might be 可能是。might 更弱。<br>
+can't be 不可能是。学校语法里，否定的「一定不」用 can't，不用 mustn't。mustn't 留给「不准」。</p>
+<p>对过去：must have done 一定做过。can't have done 不可能做过。may / might have done 也许做过。</p>
+<p>should have done 本该做。needn't have done 做了，但其实不必。didn't need to 当时没必要，常常也就没做。</p>
+<p>例子：You needn't have brought a gift. 你带了礼物，但其实不必带。<br>
+You didn't need to bring a gift. 当时不需要带，重点不在「你已经带了」。</p>
 </div>
-<pair y="I used to smoke." n="I didn't use to smoke." q="Did you use to smoke?" zh="我以前抽烟。"/>
-<pair y="I am used to the heat." n="I'm not used to the heat." q="Are you used to the heat?" zh="我习惯这种热。"/>
-<ex en="She is used to working at night." zh="她习惯晚上工作。"/>
-<ex en="He got used to living alone." zh="他渐渐习惯了一个人住。"/>
-<quiz q="过去常常、现在不了？" opts="I am used to live here.|I used to live here." ans="1" why="used to + 原形。" en="I used to live here."/>
-<quiz q="Did you use to… 里的 use？" opts="used|use" ans="1" why="did 后面动词原形，不加 d。" en="Did you use to"/>
-<quiz q="习惯早起？" opts="I am used to get up early.|I am used to getting up early." ans="1" why="be used to 后面接 ing。" en="I am used to getting up early."/>
-`});
+<ex en="The lights are on. She must be at home." zh="灯亮着。她一定在家。"/>
+<ex en="He can't be serious." zh="他不可能是认真的。"/>
+<ex en="She may be on the bus." zh="她可能在公交车上。"/>
+<ex en="The ground is dry. It can't have rained." zh="地面是干的。不可能下过雨。"/>
+<ex en="You needn't have waited. I sent a message." zh="你本不必等。我发过消息了。"/>
 
-LESSONS.push({id:'tensechoice', part:'第5部分 时态', title:'46. 时态怎么选', body:`
-<p>看到一道题，按黄框里的顺序问自己。</p>
-<div class="note">
-<h3>选时态的顺序</h3>
-<ol class="steps">
-<li data-read="yesterday last night ago"><b>有没有死掉的过去时间？</b><br>yesterday，last，ago，in 2019。有，就用一般过去，不要用现在完成。</li>
-<li data-read="since for already yet"><b>有没有和现在连着？</b><br>since，for，already，yet，ever，never，so far。多半是现在完成。如果强调一直在做，用完成进行。</li>
-<li data-read="now look listen"><b>是不是这一刻？</b><br>now，Look，Listen。现在进行。</li>
-<li data-read="every day always"><b>是不是习惯或事实？</b><br>every day，always。一般现在，注意三单。</li>
-<li data-read="tomorrow next will"><b>是不是将来？</b><br>临时决定、承诺用 will。早就的计划、有迹象用 be going to。</li>
-<li data-read="when I arrived the train had left"><b>过去里还有更早的一件事吗？</b><br>有，更早的用 had done。</li>
-</ol>
-<p>选完时态再做变形：有 be / have / will 就动它。没有就用 do / does / did，动词回原形。过去分词和 ing 留在原处。</p>
-</div>
-<quiz q="I ___ him yesterday." opts="have seen|saw|had seen" ans="1" why="yesterday 用一般过去。" en="I saw him yesterday."/>
-<quiz q="She ___ here since 2020." opts="lived|has lived|lives" ans="1" why="since 连接现在。" en="She has lived here since 2020."/>
-<quiz q="Look! The bus ___." opts="comes|is coming|has come" ans="1" why="Look 指此刻。" en="Look! The bus is coming."/>
-<quiz q="By the time we arrived, the film ___." opts="started|had started|has started" ans="1" why="到达之前已经开始。" en="The film had started."/>
-<quiz q="I ___ to call you, but my phone died." opts="was going|will going|am used" ans="0" why="过去没完成的打算：was going to。完整句子是 I was going to call you." en="I was going to call you."/>
+<h3>慢慢讲</h3>
+<p>推测就是你没看见，可是根据线索来猜。灯亮着，你猜人在家。把握有大有小，用的词不一样。</p>
+<p>把握很大，觉得「一定是」，用 must。She must be tired. 她一定累了。must 后面用动词原形。说「是什么样」时，常用 must be。</p>
+<p>只有几分把握，觉得「可能是」，用 may 或 might。might 更没底。She may be on the bus. 她可能在公交车上。She might be asleep. 她也许睡着了。</p>
+<p>觉得「不可能」，用 can't。He can't be at home. 他不可能在家。学校考试里，否定的推测用 can't，不用 mustn't。mustn't 是「不准」，是禁止，不是「不可能」。</p>
+<p>猜的是过去的事，就在中间加 have，再加过去分词。过去分词是动词的完成样子。规则动词加 ed，不规则的要背，比如 go 的过去分词是 gone。</p>
+<p>must have done：过去一定做过。The ground is wet. It must have rained. 地是湿的，一定下过雨。</p>
+<p>can't have done：过去不可能做过。The ground is dry. It can't have rained. 地是干的，不可能下过雨。</p>
+<p>may have done 或 might have done：过去也许做过。He may have missed the bus. 他也许没赶上车。</p>
+<p>再分清三句容易混的话。should have done：本该做，可是没做。You should have called me. 你本该给我打电话。</p>
+<p>needn't have done：做都做了，可是其实不必做。You needn't have brought a gift. 你带了礼物，其实不用带。</p>
+<p>didn't need to：当时没有必要。这句话的重点不是「你已经做了」。You didn't need to bring a gift. 当时不用带礼物。</p>
+<h3>跟着做一遍</h3>
+<p>灯是黑的。我们猜：他不可能在家。不可能，用 can't。在家，用 be at home。合起来。</p>
+<ex en="The lights are off. He can't be at home." zh="灯是黑的。他不可能在家。" tip="否定的推测用 can't，不用 mustn't"/>
+<div class="warn">❌ He mustn't be at home. 灯黑了，想说不可能。<br>✅ He can't be at home.<br>mustn't 是不准。不可能，用 can't be。</div>
+<quiz q="地是湿的。一定下过雨。" opts="It must have rained.|It must rain.|It can have rained." ans="0" why="猜过去的事，而且很有把握，用 must have 加过去分词。" en="It must have rained."/>
+<quiz q="你已经买了票，其实不用买。" opts="You needn't have bought a ticket.|You didn't need to bought a ticket.|You mustn't have bought a ticket." ans="0" why="做了但不必，用 needn't have 加过去分词。" en="You needn't have bought a ticket."/>
+<quiz q="本该早点说。" opts="You should have told me earlier.|You should told me earlier.|You must have told me earlier." ans="0" why="本该做却没做，用 should have 加过去分词。must have 是猜他一定做过。" en="You should have told me earlier."/>
+<quiz q="灯黑着，他不可能在家。" opts="He mustn't be at home.|He can't be at home." ans="1" why="否定推测用 can't。" en="He can't be at home."/>
+<quiz q="门还锁着。她一定还没到。" opts="She must have arrived.|She can't have arrived.|She must arrive." ans="1" why="过去的否定推测：can't have + 过去分词。" en="She can't have arrived."/>
+<quiz q="你已经买了票，但其实不用买。更贴的是？" opts="You needn't have bought a ticket.|You didn't need to bought." ans="0" why="做了但不必，用 needn't have done。" en="You needn't have bought a ticket."/>
 `});

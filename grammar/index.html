@@ -67,6 +67,26 @@ p { margin: 8px 0; }
   background: var(--gold); color: #fff;
   font-size: 13px; line-height: 1.7; padding: 0 10px; border-radius: 999px;
 }
+.note.same::before { content: "✍️ 抄到笔记本 · 与旧版相同"; }
+.note.add::before { content: "✍️ 抄到笔记本 · 只抄新增"; }
+.note.fresh::before { content: "✍️ 抄到笔记本 · 接着抄"; }
+.later {
+  background: #f7f1e4; border-radius: 10px; padding: 8px 12px; margin: 12px 0;
+  color: #5c5348; font-size: 15px;
+}
+.resume {
+  background: #fff4cc; border: 2px solid #e0b84c; border-radius: 14px;
+  padding: 12px 14px; margin: 16px 0;
+}
+.resume b { color: #8a4b08; }
+.oldchip {
+  display: inline-block; margin: 0 8px 8px 0;
+  background: #e7f0fb; color: #1d4e89;
+  font-size: 13px; font-weight: 700; border-radius: 999px;
+  padding: 0 10px; line-height: 1.7;
+}
+.oldchip.go { background: #ffd166; color: #3d2e04; }
+nav a.resume-link { box-shadow: inset 3px 0 #e0b84c; }
 .note b { color: #c0392b; }
 .note table, table { width: 100%; border-collapse: collapse; margin: 8px 0; background: #fff; }
 .note td, .note th, td, th { border: 1px solid #eadfbe; padding: 6px 8px; text-align: left; vertical-align: top; }
