@@ -251,19 +251,12 @@ function closeNav() {
 }
 
 function lessonLabel(l) {
-  var t = l.title;
-  if (l.oldNo != null) t += ' · 旧版第' + l.oldNo + '课';
-  else if (l.addedAfter != null) t += ' · 新增';
-  if (l.resume) t += ' · 接着抄';
-  return t;
+  return l.title;
 }
 
 function lessonChips(l) {
-  var h = '';
-  if (l.oldNo != null) h += '<p class="oldchip">旧版第' + l.oldNo + '课</p>';
-  else if (l.addedAfter != null) h += '<p class="oldchip">新增 · 接在旧版第' + l.addedAfter + '课后面</p>';
-  if (l.resume) h += '<p class="oldchip go">接着抄</p>';
-  return h;
+  if (!l.resume) return '';
+  return '<p class="oldchip go">接着抄</p>';
 }
 
 function buildNav(cur) {

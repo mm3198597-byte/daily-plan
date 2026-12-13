@@ -1,4 +1,42 @@
-LESSONS.push({id:'modal', oldNo:28, part:'第4部分 动词进阶', title:'55. 情态动词总图', body:`
+LESSONS.push({id:'perfprog', part:'第3部分 时态（动词的时间）', title:'27. 完成进行时和其他时态', body:`
+<div class="note">
+<p>have / has been + 动词-ing。<br>
+从过去一直做到现在，而且还在做，或刚刚还在做，强调「一直」。</p>
+<p>I have been waiting for two hours. 等了两小时，还在等。<br>
+对比：I have waited. 更强调等过这件事，不强调过程还在继续。</p>
+<p>否定：haven't / hasn't been doing。疑问：Have you been doing?<br>
+been 不要丢掉，ing 也不要变回原形。</p>
+<p>状态动词仍通常不用：I have known her for years. 不说 I have been knowing her.</p>
+<p>信号：for，since，all day，all morning，lately。</p>
+</div>
+<pair y="I have been learning English." n="I haven't been learning English." q="Have you been learning English?" zh="我一直在学英语。"/>
+<pair y="It has been raining." n="It hasn't been raining." q="Has it been raining?" zh="雨一直在下。"/>
+<ex en="She has been writing since eight o'clock." zh="她从八点起一直在写。"/>
+<ex en="How long have you been waiting?" zh="你等了多久了？"/>
+<h3>慢慢讲</h3>
+<p>现在完成进行时用来讲：从过去一直做到现在，而且还在做，或刚刚还在做。时态就是动词说明动作在什么时候。这里强调「一直」。</p>
+<p>什么时候用？for two hours、since eight、all day、all morning。I have been waiting for two hours. 我等了两个小时，人还在等。问多久了，常说 How long have you been waiting? 你等了多久了？对比 I have waited，那句更像「等过了」，不强调过程还在继续。</p>
+<p>公式：主语 + have/has been + 动词 ing。have、has、been 是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。I、you、we、they 用 have。he、she、it 用 has。原形是字典里的样子，比如 learn。learn 变成 learning。肯定：I have been learning English. 我一直在学英语。</p>
+<p>否定：只动 have 或 has。I haven't been learning English. been learning 留着。疑问：Have you been learning English? Has it been raining? 不要再请 do。Do you have been learning 多了一个助手。been 不能丢，ing 不能变回原形。</p>
+<p>心里的状态通常不用进行。认识一个人很多年，说 I have known her for years. know 的完成形是过去分词 known。过去分词是完成时和被动里用的那一列。真正手里在做的动作，才用 been + ing。</p>
+<p>常见的错是 I have been wait，或者 I haven't sleeping，been 丢了，或者 I don't have been sleeping，多请了 don't。</p>
+<p>作业可以这样说。你从七点开始写，现在还在写。I have been doing my homework since seven. 妈妈问你写了多久，你人还坐在桌前。如果中间去玩了，没有一直写，就说 I haven't been doing my homework. been doing 留着，not 加在 have 后面。人还在做，才用这个时态。已经停了很久，就改用现在完成，不再强调一直。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 It has been raining. 雨一直在下。it 用 has。</p>
+<p>变否定：It hasn't been raining. 雨没有一直在下。变疑问：Has it been raining? 雨一直在下吗？回答 Yes, it has. 或 No, it hasn't. 她从八点起一直在写：She has been writing since eight o'clock. since 后面是起点，八点。</p>
+<ex en="I haven't been sleeping." zh="我没有一直在睡。" tip="not 加在 have 后面"/>
+<div class="warn">
+<p>❌ I have been wait for you.<br>
+✅ I have been waiting for you. been 后面是 waiting，不是原形 wait。</p>
+</div>
+<quiz q="她从早上一直在画画，现在还在画。" opts="She paints all morning.|She has been painting all morning.|She has been paint all morning." ans="1" why="一直做到现在，用 has been + painting。" en="She has been painting all morning."/>
+<quiz q="我没有一直在哭。哪句对？" opts="I don't have been crying.|I haven't been crying.|I haven't crying." ans="1" why="not 加在 have 后面。been crying 留着。不要再请 do。" en="I haven't been crying."/>
+<quiz q="认识她很多年，哪句对？" opts="I have been knowing her for years.|I have known her for years." ans="1" why="know 是心里的状态。用 have + 过去分词 known。" en="I have known her for years."/>
+<quiz q="He ___ for you since 9.（一直在等）" opts="waits|has been waiting|has waited for a habit only" ans="1" why="从 9 点持续到现在还在等，用完成进行。" en="He has been waiting for you since 9."/>
+<quiz q="否定 I have been sleeping.？" opts="I haven't been sleeping.|I haven't sleeping.|I don't have been sleeping." ans="0" why="not 加在 have 后面，been sleeping 保留。" en="I haven't been sleeping."/>
+`});
+
+LESSONS.push({id:'modal', part:'第4部分 动词进阶', title:'28. 情态动词：能、可以、必须', body:`
 <p>情态动词放在动词前面，表示能、可以、应该、必须、愿意。</p>
 <div class="note">
 <p>三条铁规则：<br>
@@ -43,9 +81,7 @@ LESSONS.push({id:'modal', oldNo:28, part:'第4部分 动词进阶', title:'55. �
 <quiz q="他不可能已经到了。" opts="He mustn't have arrived.|He can't have arrived.|He can't arrived." ans="1" why="否定推测用 can't have + 过去分词。mustn't 是不准。" en="He can't have arrived."/>
 <quiz q="She can ___ the piano." opts="play|plays|to play" ans="0" why="情态动词后用原形，不加 to。" en="She can play the piano."/>
 <quiz q="He ___ swim. 三单要不要加 s 到 can 上？" opts="He cans swim.|He can swim." ans="1" why="情态动词没有三单。" en="He can swim."/>
-`});
-
-LESSONS.push({id:'modalcan', addedAfter:28, part:'第4部分 动词进阶', title:'56. can、could、be able to', body:`
+<h3>can、could、be able to</h3>
 <div class="note">
 <p>can 表示现在的能力或许可：I can drive. Can I sit here?<br>
 could 是 can 的过去：I could swim when I was six. 也用于更礼貌的请求：Could you say that again?</p>
@@ -79,9 +115,8 @@ I will be able to leave tomorrow. 将来的能力常用 be able to，因为 will
 <quiz q="明天我就能走。哪句对？" opts="I will can leave tomorrow.|I will be able to leave tomorrow." ans="1" why="将来的能力用 will be able to + 原形。will 后面不直接加 can。" en="I will be able to leave tomorrow."/>
 <quiz q="将来「能」怎么说？" opts="I will can go.|I will be able to go." ans="1" why="will 后面不直接接 can。" en="I will be able to go."/>
 <quiz q="礼貌请求？" opts="Could you repeat that?|Could you to repeat that?" ans="0" why="could 后面直接加原形。" en="Could you repeat that?"/>
-`});
 
-LESSONS.push({id:'modalmust', addedAfter:28, part:'第4部分 动词进阶', title:'57. must、have to、need', body:`
+<h3>must、have to、need</h3>
 <div class="note">
 <p>must：说话人认为必须。I must go now.<br>
 have to：外面的规定、客观需要。She has to work on Sunday. 注意 has。</p>
@@ -121,9 +156,8 @@ don't have to / needn't = 不必，可以不做。You don't have to come.</p>
 <quiz q="她周六得上班。" opts="She have to work.|She has to work." ans="1" why="have to 有人称变化。" en="She has to work on Saturday."/>
 <quiz q="禁止吸烟？" opts="You don't have to smoke.|You mustn't smoke here." ans="1" why="禁止用 mustn't。" en="You mustn't smoke here."/>
 <quiz q="He needs ___ a rest. 当普通动词" opts="take|to take|taking only" ans="1" why="need to do。" en="He needs to take a rest."/>
-`});
 
-LESSONS.push({id:'modalshould', addedAfter:28, part:'第4部分 动词进阶', title:'58. should、ought to、had better', body:`
+<h3>should、ought to、had better</h3>
 <div class="note">
 <p>should + 原形：建议、按理应该。You should see a doctor.<br>
 否定 shouldn't。疑问 Should I tell her?</p>
@@ -159,9 +193,8 @@ shouldn't have + 过去分词：本不该做却做了。I shouldn't have said th
 <quiz q="had better 后面？" opts="to go|go|going" ans="1" why="had better + 原形，没有 to。" en="You had better go."/>
 <quiz q="本不该说那句话？" opts="I shouldn't say that now only|I shouldn't have said that." ans="1" why="过去的后悔用 shouldn't have + 过去分词。" en="I shouldn't have said that."/>
 <quiz q="你最好别迟到。" opts="You'd better not be late.|You'd not better be late." ans="0" why="not 放在 better 后面。" en="You'd better not be late."/>
-`});
 
-LESSONS.push({id:'modalwould', addedAfter:28, part:'第4部分 动词进阶', title:'59. will、would、shall', body:`
+<h3>will、would、shall</h3>
 <div class="note">
 <p>will 除了将来，还有愿意：I will help you. 否定 won't 可以是「不肯」：He won't listen.</p>
 <p>would 是 will 的过去，也用来礼貌：Would you open the window? Would you like some tea?<br>
@@ -194,9 +227,8 @@ I'd rather stay home. 我宁愿留下。would rather + 原形。would rather do 
 <quiz q="提议：我们走好吗？" opts="Shall we go?|Shall you go?|Will we to go?" ans="0" why="提议用 Shall I 或 Shall we，后面是动词原形。" en="Shall we go?"/>
 <quiz q="宁愿走路也不等。" opts="I'd rather walk than wait.|I'd rather to walk than waiting." ans="0" why="would rather + 原形，than 后面也是原形。" en="I'd rather walk than wait."/>
 <quiz q="提议「我们走吧」？" opts="Shall we go?|Shall you go?" ans="0" why="提议用 Shall I / Shall we。" en="Shall we go?"/>
-`});
 
-LESSONS.push({id:'modaldeduce', addedAfter:28, part:'第4部分 动词进阶', title:'60. 推测：一定、可能、不可能', body:`
+<h3>推测：一定、可能、不可能</h3>
 <div class="note">
 <p>对现在的把握，从强到弱：</p>
 <p>must be 一定是。She must be tired.<br>
@@ -235,4 +267,12 @@ You didn't need to bring a gift. 当时不需要带，重点不在「你已经�
 <quiz q="灯黑着，他不可能在家。" opts="He mustn't be at home.|He can't be at home." ans="1" why="否定推测用 can't。" en="He can't be at home."/>
 <quiz q="门还锁着。她一定还没到。" opts="She must have arrived.|She can't have arrived.|She must arrive." ans="1" why="过去的否定推测：can't have + 过去分词。" en="She can't have arrived."/>
 <quiz q="你已经买了票，但其实不用买。更贴的是？" opts="You needn't have bought a ticket.|You didn't need to bought." ans="0" why="做了但不必，用 needn't have done。" en="You needn't have bought a ticket."/>
+
+`});
+
+LESSONS.push({id:'passive', part:'第4部分 动词进阶', title:'29. 被动语态：「被」做', body:`
+
+<h3>get 被动，by 和 with</h3>
+
+
 `});

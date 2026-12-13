@@ -1,68 +1,41 @@
-LESSONS.push({id:'pairconj', addedAfter:12, part:'第1部分 认识单词', title:'25. 成对出现的连词', body:`
-
-<p class="later">这是加在旧版第12课后面的新课。已经抄到旧版第13课的，先去目录里搜「接着抄」，这一课以后再补。</p>
+LESSONS.push({id:'conj', part:'第1部分 认识单词', title:'12. 连词：把句子连起来', body:`
 <div class="note">
-<p>both A and B：A 和 B 两个都。动词用复数：Both Tom and Ann are here.</p>
-<p>either A or B：要么 A，要么 B，二选一。neither A nor B：既不是 A，也不是 B。neither 已经否定，不要再加 don’t。</p>
-<p>not only A but also B：不但 A，而且 B。</p>
-<p>either...or 和 neither...nor 的动词，跟靠近动词的那个主语。Neither he nor I am ready. 主谓一致那一课再练这一条。</p>
+<h3>① 并列连词（左右两边地位一样）</h3>
+<table>
+<tr><th>连词</th><th>意思</th><th>例子</th></tr>
+<tr><td>and</td><td>和、而且</td><td>you and me</td></tr>
+<tr><td>but</td><td>但是</td><td>small but nice</td></tr>
+<tr><td>or</td><td>或者；（否定句里）也不</td><td>tea or coffee</td></tr>
+<tr><td>so</td><td>所以</td><td>I was tired, so I slept.</td></tr>
+</table>
+<h3>② 从属连词（连接一个「主句」和一个「从句」）</h3>
+<table>
+<tr><th>连词</th><th>意思</th></tr>
+<tr><td>because</td><td>因为</td></tr>
+<tr><td>if</td><td>如果</td></tr>
+<tr><td>when</td><td>当…的时候</td></tr>
+<tr><td>before / after</td><td>在…之前 / 之后</td></tr>
+<tr><td>although / though</td><td>虽然</td></tr>
+<tr><td>until</td><td>直到</td></tr>
+</table>
+<p>⚠️ <b>中英文大不同</b>：中文说「因为…所以…」「虽然…但是…」，英语<b>只能用一个</b>！<br>
+❌ Because it rained, so I stayed home.<br>
+✅ Because it rained, I stayed home. 或 ✅ It rained, so I stayed home.<br>
+❌ Although he is rich, but he is not happy.<br>
+✅ Although he is rich, he is not happy.</p>
 </div>
-<h3>慢慢讲</h3>
-<p>连词是把词或句子连起来的小词。and、but、or 是单个的。还有一些连词成对出现，前后各管一个。成对就是两个词一起用，不能拆开配错。</p>
-<p>both...and 是「两个都」。Both my father and my mother are teachers. 爸爸和妈妈都是老师。both 已经说了两个，动词用 are，不用 is。</p>
-<p>either...or 是「要么……要么……」。You can either stay or go. 你可以留下，也可以走。either 是两者里的一个。or 是或者。</p>
-<p>neither...nor 是「两个都不」。neither 的意思是两者都不。nor 接第二个。I like neither tea nor coffee. 茶和咖啡我都不喜欢。neither 自己就是否定。不要再写 don’t。不说 I don’t like neither tea nor coffee. 两个否定叠在一起，学校语法不收。</p>
-<p>not only...but also 是「不但……而且……」。She not only sings but also dances. 她不但唱歌，而且跳舞。also 有时可以省，考试里 but also 写全更稳。</p>
-<p>为什么 either...or 的动词要看近的那个？因为句子走到动词时，耳朵里最后听见的主语是靠近的那个。Neither he nor I am ready. 靠近 am 的是 I，所以用 am。这一条现在先认识，主谓一致那一课会再练。</p>
-<h3>跟着做一遍</h3>
-<p>我们拆 Neither he nor I am ready.</p>
-<p>Neither：两者都不，已经否定。</p>
-<p>he nor I：不是他，也不是我。nor 接第二个。</p>
-<p>am：靠近的主语是 I，I 用 am。</p>
-<p>ready：准备好。</p>
-<p>整句：他和我都还没准备好。不要写成 Neither he nor I are ready. 也不要再加一个 not。</p>
-<ex en="Neither he nor I am ready." zh="他和我都还没准备好。" tip="动词跟靠近的 I"/>
-<ex en="She not only sings but also dances." zh="她不但唱歌，而且跳舞。"/>
-<div class="warn"><p>❌ Both Tom or Ann is here. both 必须配 and，两个都在，动词用 are。<br>✅ Both Tom and Ann are here.</p></div>
-<quiz q="茶和咖啡我都不喜欢。" opts="I like both tea or coffee.|I like neither tea nor coffee.|I do not like neither tea nor coffee." ans="1" why="两个都不，用 neither...nor。不要再加 do not。" en="I like neither tea nor coffee."/>
-<quiz q="爸爸和妈妈都在家。" opts="Both Dad and Mom is home.|Both Dad and Mom are home.|Both Dad or Mom are home." ans="1" why="both...and 管两个，动词用 are。" en="Both Dad and Mom are home."/>
-<quiz q="either 要配哪个？" opts="and|or|nor" ans="1" why="either...or 是二选一。neither 才配 nor。" en="either stay or go"/>
+<ex en="I like tea and coffee." zh="我喜欢茶和咖啡。"/>
+<ex en="The room is small but clean." zh="房间很小但很干净。"/>
+<ex en="Do you want tea or coffee?" zh="你想要茶还是咖啡？"/>
+<ex en="I didn't go out because it was raining." zh="我没出去，因为在下雨。"/>
+<ex en="Although she is young, she is very wise." zh="虽然她很年轻，但她很有智慧。" tip="有 although 就不能再加 but"/>
+<quiz q="It was late, ___ I went to bed." opts="because|so|but" ans="1" why="前面是原因，后面是结果，用 so（所以）。" en="It was late, so I went to bed."/>
+<quiz q="哪句对？" opts="Because I was sick, so I didn't go.|Because I was sick, I didn't go." ans="1" why="because 和 so 不能同时用。" en="Because I was sick, I didn't go."/>
 `});
 
-LESSONS.push({id:'asword', addedAfter:12, part:'第1部分 认识单词', title:'26. as 的几种常见工作', body:`
-
-<p class="later">这是加在旧版第12课后面的新课。已经抄到旧版第13课的，先去目录里搜「接着抄」，这一课以后再补。</p>
-<div class="note">
-<p>as + 职业或身份：作为。He works as a teacher. 他的工作就是老师。</p>
-<p>as + 一个小句子：当……的时候，或因为。As I came in, she smiled. As it was late, we left.</p>
-<p>the same as：和……一样。such as：例如。</p>
-<p>like 是「像」，不一定真是。He works like a teacher. 他做事的样子像老师，他可能不是老师。as 是「作为」，他就是老师。</p>
-</div>
-<h3>慢慢讲</h3>
-<p>as 是一个很忙的小词。它在不同句子里干不同的活。第一次见到，先看它后面接的是一个身份，还是一整件小事。</p>
-<p>后面是身份、职业，as 是「作为」。She works as a doctor. 她当医生。as a doctor 说明她的身份就是医生。</p>
-<p>后面是一件小事，有主语有动词，as 常常是「当……的时候」。As I walked in, Mom smiled. 我走进去的时候，妈妈笑了。这件事和主句同时发生。</p>
-<p>同样是接小句子，as 有时是「因为」，语气比 because 轻。As it was raining, we stayed in. 因为下雨，我们待在里面。because 那一课说过，因为和所以不要两个都用。as 也一样，不要再加 so。</p>
-<p>the same as 是「和……同一个样」。My bag is the same as yours. 我的包和你的一样。such as 是「例如」。I like fruit such as apples. 我喜欢水果，例如苹果。</p>
-<p>as...as 是「和……一样……」，比较那一课已经抄过和讲过。这里只要认出来：as tall as 和……一样高。</p>
-<p>like 和 as 不要混。like 是像，是打比方。He runs like a horse. 他跑起来像马，他不是马。as 接职业时，是真的身份。</p>
-<h3>跟着做一遍</h3>
-<p>我们拆 He works as a teacher.</p>
-<p>He works：他工作。</p>
-<p>as a teacher：作为一名老师。as 后面是身份。</p>
-<p>整句：他的工作是当老师。他就是老师。</p>
-<p>如果换成 He works like a teacher. 只是说他干活的样子像老师，他可能是学生在模仿。</p>
-<ex en="He works as a teacher." zh="他当老师。" tip="as 后面是真实身份"/>
-<ex en="My bag is the same as yours." zh="我的包和你的一样。"/>
-<div class="warn"><p>❌ As it was late, so we went home. as 已经是因为，不要再加 so。<br>✅ As it was late, we went home.</p></div>
-<quiz q="他当医生，哪句是真的身份？" opts="He works like a doctor.|He works as a doctor." ans="1" why="as 加职业，是作为医生。like 只是像。" en="He works as a doctor."/>
-<quiz q="例如苹果，用哪个？" opts="the same as apples|such as apples|as if apples" ans="1" why="举例用 such as。the same as 是和……一样。" en="such as apples"/>
-<quiz q="As it was cold 后面还能加 so 吗？" opts="能，因为所以要一起用|不能，as 已经表示因为" ans="1" why="英语里原因和结果的连词只用一个。" en="As it was cold, we stayed in."/>
-`});
-
-LESSONS.push({id:'neg', oldNo:13, part:'第2部分 基本句子', title:'27. 否定句：「不」怎么说', body:`
-<p>英语说「不」，要看句子里是什么动词。</p>
-<p class="later">下面这一框和旧版黄框相同。已经抄过的，对照一下即可，不用再抄。</p>
+LESSONS.push({id:'neg', resume:true, part:'第2部分 基本句子', title:'13. 否定句：「不」怎么说', body:`
+<p>英语说「不」，要看句子里已经有什么动词。第一框和旧版第13课一样。已经抄过的，对照一下即可，不用再抄。</p>
+<p class="later">下面这一框和旧版黄框相同。</p>
 <div class="note same">
 <h3>情况1：有 be 动词（am/is/are/was/were）→ 在后面加 not</h3>
 <p>I am happy. → I am <b>not</b> happy.<br>
@@ -83,76 +56,14 @@ She went. → She didn't <b>go</b>.（❌ didn't went）</p>
 <h3>缩写对照</h3>
 <p>is not = isn't，are not = aren't，was not = wasn't，were not = weren't，do not = don't，does not = doesn't，did not = didn't，can not = can't，will not = won't</p>
 </div>
-<pair y="I am happy." n="I am not happy." q="Am I happy?" zh="我很高兴。"/>
-<pair y="He will come." n="He won't come." q="Will he come?" zh="他会来。"/>
-<pair y="She likes tea." n="She doesn't like tea." q="Does she like tea?" zh="她喜欢茶。"/>
-<div class="warn">
-<p>She isn't a teacher. 有 be，用 isn't。<br>
-She doesn't like the teacher. 有实义动词 like，用 doesn't。<br>
-不要写成 She doesn't a teacher. 也不要写成 She isn't like the teacher.</p>
-</div>
-
-<ex en="I am not hungry." zh="我不饿。"/>
-<ex en="I don't know." zh="我不知道。"/>
-<ex en="She doesn't eat meat." zh="她不吃肉。" tip="三单用 doesn't，后面 eat 用原形"/>
-<ex en="We didn't watch the movie." zh="我们没看那部电影。"/>
-<ex en="He can't drive." zh="他不会开车。"/>
-<h3>慢慢讲</h3>
-<p>否定句就是说「不」的句子。英语里的「不」常常写成 not。not 不能随便扔在动词前面。你要先看句子里已经有谁。</p>
-<p>be 就是 am、is、are、was、were。中文说「是」或「在」的时候，英语常用这些词。I am hungry. 我饿了。这里的 am 就是 be。</p>
-<p>情态动词是 can、will、should、must 这种帮忙的词。它们自己不是一个具体动作。can 表示能，will 表示将要，should 表示应该，must 表示必须。它们后面的动词用原形。原形就是字典里的样子，不加 s，也不变成过去的拼法。swim 是原形。swims 和 swam 都不是。</p>
-<p>实义动词是真正表示动作的词，比如 like 喜欢、go 去、eat 吃、watch 看。</p>
-<p>规则是：先找 be，再找情态动词。有其中一种，就在它后面加 not，不要再请 do。两种都没有，才请助手 do、does 或 did。助手就是请来帮忙表示「不」和时间的词。请了助手以后，实义动词回到原形。</p>
-<p>为什么已经有 be 就不能再加 do？因为 be 自己就能带上 not。再请 do，句子里就有了两个帮忙的词。I am hungry. 改成 I am not hungry. 我不饿。不要说 I don't am hungry.</p>
-<p>已经有情态动词，也是在它后面加 not。I can swim. 我会游泳。改成 I cannot swim. 也可以缩短成 I can't swim. 缩短就是把两个词写成短的一个，中间用撇号占着省掉的字母。swim 本来就是原形，继续留着。不要说 I don't can swim.</p>
-<p>只有实义动词时，才看三件事，用来选助手。第一，时间是现在还是过去。第二，主语是谁。主语就是句子在说的那个人。第三，动词要回到原形。</p>
-<p>现在，主语是 I、you、we、they，用 do，缩短成 don't。现在，主语是 he、she、it，或者 Tom 这种一个人的名字，用 does，缩短成 doesn't。他、她、它这样的一个别人，叫第三人称单数。过去，不管是谁，都用 did，缩短成 didn't。</p>
-<p>我们把 She likes tea. 她喜欢茶，改成她不喜欢茶。你按这个顺序做。</p>
-<p>第一步，读原句。She likes tea.</p>
-<p>第二步，找 be。有 am、is、are、was、were 吗？没有。</p>
-<p>第三步，找情态动词。有 can、will、should、must 吗？没有。</p>
-<p>第四步，只剩下 likes。它是实义动词。</p>
-<p>第五步，看主语和时间。主语是 She，她，一个人。likes 带 s，是现在。所以助手用 does。</p>
-<p>第六步，does 后面加 not，写成 does not，或缩短成 doesn't。</p>
-<p>第七步，likes 回到字典里的 like。s 已经交给 does，不能两边都留。不说 doesn't likes。</p>
-<p>第八步，别的词不动。tea 还在最后。新句是 She doesn't like tea.</p>
-<p>为什么 s 必须拿掉？因为 does 已经表示「她，现在」。动词再留着 s，就表示了两次。</p>
-<p>再分清两句很容易混的话。「她不是老师」里面有 is，is 是 be。直接加 not：She isn't a teacher. isn't 是 is not 的缩短。「她不喜欢老师」里面的 like 是实义动词。请 doesn't：She doesn't like the teacher. 不要写成 She doesn't a teacher. doesn't 后面必须有动词，a teacher 只是一个名字，句子就断了。也不要写成 She isn't like the teacher. 那会变成「她不像那位老师」，意思变了。</p>
-<h3>跟着做一遍</h3>
-<p>我们从左到右拆改好的这句：She doesn't like tea.</p>
-<p>She：她。主语。</p>
-<p>doesn't：does not 缩短成的词。does 是助手，接过「她，现在」。not 是不。</p>
-<p>like：原形。原来的 likes 把 s 交还给了 does。</p>
-<p>tea：茶。宾语，就是喜欢的那个东西。宾语是动作落到的对象。</p>
-<p>从左到右连起来：她不喜欢茶。原句是 She likes tea. 句子里没有 be，也没有 can 这种词，所以请 doesn't，like 用原形。</p>
-<ex en="She doesn't like tea." zh="她不喜欢茶。" tip="doesn't 后面的 like 用原形"/>
-<div class="warn"><p>❌ She doesn't likes tea. 错在 like 后面又留着 s。does 已经表示她，动词要用原形 like。<br>✅ She doesn't like tea.</p></div>
-<quiz q="I watched TV. 改成否定，哪句对？" opts="I didn't watched TV.|I didn't watch TV.|I wasn't watch TV." ans="1" why="没有 be，也没有情态动词。过去请 didn't，watched 回到原形 watch。" en="I didn't watch TV."/>
-<quiz q="I can swim. 怎么变成否定？" opts="I don't can swim.|I can't swim.|I can don't swim." ans="1" why="句子里已经有 can。not 加在 can 后面，swim 保持原形。" en="I can't swim."/>
-<quiz q="Tom ___ like fish." opts="don't|doesn't|isn't" ans="1" why="Tom 是三单，实义动词 like 用 doesn't。" en="Tom doesn't like fish."/>
-<quiz q="I didn't ___ him yesterday." opts="see|saw|seeing" ans="0" why="didn't 后面用动词原形。" en="I didn't see him yesterday."/>
-<quiz q="「她不是老师」怎么说？" opts="She doesn't a teacher.|She isn't a teacher." ans="1" why="句子里有 be 动词 is，直接加 not。" en="She isn't a teacher."/>
-
 <div class="resume" id="continue-here">
 <p><b>接着抄</b></p>
-<p>旧版第13课的黄框到这里就抄完了。从第 28 课起是旧版没有的内容，请抄这些黄框：</p>
-<ol>
-<li>第 28 课　否定变形，一步一步做</li>
-<li>第 29 课　have、never、no 和 not</li>
-<li>第 30 课　动词还原专项</li>
-<li>第 31 课　变形总图</li>
-<li>第 32 课　部分否定。抄完再进第 33 课，那是旧版第14课「一般疑问句」。</li>
-</ol>
-<p>形容词、比较级、介词、连词仍排在这一课前面，和笔记本里的旧版顺序一样。</p>
+<p>旧版这一框到这里就抄完了。下面还是第13课，是旧版没写细的内容：怎么一步一步改，have / never / no，动词怎么还原，以及「不是全部」。黄框标了「只抄新增」。抄完这一课，下一课就是第14课「一般疑问句」。</p>
 </div>
 
-`});
-
-LESSONS.push({id:'negsteps', addedAfter:13, resume:true, part:'第2部分 基本句子', title:'28. 否定变形，一步一步做', body:`
-<div class="resume"><p><b>从这里接着抄。</b>上一课是旧版第13课，黄框已经抄过。这一课是第 28 课，请抄下面的黄框。后面还有第 29 课、第 30 课、第 31 课和第 32 课，抄完再进第 33 课（旧版第14课「一般疑问句」）。</p></div>
-
+<h3>一步一步把肯定句改成否定句</h3>
 <p>先判断句子属于哪一种，再按步骤改。这三个黄框是旧版没有拆开写的，请抄。</p>
-<div class="note fresh">
+<div class="note add">
 <h3>第一种：句中有 be</h3>
 <ol class="steps">
 <li data-read="I am happy."><b>找到 be</b>：am，is，are，was，were。例：I am happy.</li>
@@ -165,7 +76,7 @@ LESSONS.push({id:'negsteps', addedAfter:13, resume:true, part:'第2部分 基本
 <pair y="We are ready." n="We aren't ready." q="Are we ready?" zh="我们准备好了。"/>
 <pair y="She was at home." n="She wasn't at home." q="Was she at home?" zh="她当时在家。"/>
 <pair y="They were late." n="They weren't late." q="Were they late?" zh="他们迟到了。"/>
-<div class="note fresh">
+<div class="note add">
 <h3>第二种：句中有情态动词</h3>
 <p>can，could，will，would，shall，should，may，might，must。后面已经是动词原形。</p>
 <ol class="steps">
@@ -178,7 +89,7 @@ LESSONS.push({id:'negsteps', addedAfter:13, resume:true, part:'第2部分 基本
 <pair y="He will come." n="He won't come." q="Will he come?" zh="他会来。"/>
 <pair y="You should go." n="You shouldn't go." q="Should I go?" zh="你应该去。"/>
 <pair y="She must leave." n="She mustn't leave." q="Must she leave?" zh="她必须离开。这里的 mustn't 是「不准」。"/>
-<div class="note fresh">
+<div class="note add">
 <h3>第三种：只有实义动词</h3>
 <p>没有 be，也没有情态动词。请 do / does / did。动词回到原形。</p>
 <ol class="steps">
@@ -241,13 +152,10 @@ She doesn't like the teacher. 有实义动词 like，用 doesn't。<br>
 <quiz q="He goes to school. 的否定？" opts="He doesn't goes to school.|He doesn't go to school.|He don't go to school." ans="1" why="does 负责三单，go 回到原形。" en="He doesn't go to school."/>
 <quiz q="We were tired. 的否定？" opts="We didn't were tired.|We weren't tired.|We don't be tired." ans="1" why="were 是 be，后面加 not。" en="We weren't tired."/>
 <quiz q="She can drives. 这句话本身？" opts="对|错，应是 can drive" ans="1" why="情态动词后面永远是原形，否定也是 can't drive。" en="She can drive."/>
-`});
 
-LESSONS.push({id:'neg2', addedAfter:13, resume:true, part:'第2部分 基本句子', title:'29. have、never、no 和 not', body:`
-<div class="resume"><p><b>接着抄。</b>这一课的黄框是旧版没有的。</p></div>
-
+<h3>have、never、no 和 not</h3>
 <p>上一课的三条够处理大多数句子。这一课专门对付「有」、以及已经带否定意思的词。</p>
-<div class="note fresh">
+<div class="note add">
 <h3>have：有时候是普通动词，有时候是助手</h3>
 <p><b>表示「拥有」</b>，按实义动词处理（尤其美式）：I have a pen. → I don't have a pen. → Do you have a pen?<br>
 三单：She has a pen. → She doesn't have a pen. has 回到 have。</p>
@@ -260,7 +168,7 @@ I've got a pen. → I haven't got a pen. → Have you got a pen?<br>
 <pair y="She has a bike." n="She doesn't have a bike." q="Does she have a bike?" zh="她有一辆自行车。"/>
 <pair y="I've got a cold." n="I haven't got a cold." q="Have you got a cold?" zh="我感冒了。"/>
 <pair y="He has finished." n="He hasn't finished." q="Has he finished?" zh="他做完了。"/>
-<div class="note fresh">
+<div class="note add">
 <h3>never 和 not</h3>
 <p>not 否定这一次或这个动词：I do not eat meat today. 我今天不吃肉。<br>
 never = 从来没有，次数是零。它已经是否定，<b>不要再加 not</b>。</p>
@@ -269,7 +177,7 @@ never = 从来没有，次数是零。它已经是否定，<b>不要再加 not</
 <pair y="I eat meat." n="I never eat meat." zh="我从不吃肉。不是 I don't never eat meat."/>
 <pair y="She is late." n="She is never late." zh="她从不迟到。"/>
 <pair y="I have tried it." n="I have never tried it." zh="我从没试过。"/>
-<div class="note fresh">
+<div class="note add">
 <h3>no 和 not</h3>
 <p>not 否定动词、形容词：is not，do not，not happy。<br>
 no 直接放在名词前，而且这个名词前不再加 a / any：no money，no friends，no time。</p>
@@ -311,13 +219,10 @@ There isn't any milk. = There is no milk.</p>
 <quiz q="「她从不喝咖啡」？" opts="She doesn't never drink coffee.|She never drinks coffee.|She is never drink coffee." ans="1" why="never 放在实义动词前；三单仍是 drinks。不要再加 doesn't。" en="She never drinks coffee."/>
 <quiz q="no 和 not 哪句对？" opts="I have no a car.|I have no car.|I have not car." ans="1" why="no 后面直接接名词，不加 a。" en="I have no car."/>
 <quiz q="哪句是学校语法接受的？" opts="I don't know nothing.|I don't know anything." ans="1" why="一个否定就够。don't 配 anything，或单独用 nothing。" en="I don't know anything."/>
-`});
 
-LESSONS.push({id:'negdrill', addedAfter:13, resume:true, part:'第2部分 基本句子', title:'30. 动词还原专项', body:`
-<div class="resume"><p><b>接着抄。</b>这一课的黄框是旧版没有的。抄完再抄变形总图，然后是旧版第14课。</p></div>
-
+<h3>动词还原：助手出来以后</h3>
 <p>这一课几乎全是练习。每题都先问：句子里是 be、情态动词，还是实义动词？助手出场以后，动词回到原形。</p>
-<div class="note fresh">
+<div class="note add">
 <h3>抄这四句对照</h3>
 <p>likes → doesn't <b>like</b><br>
 went → didn't <b>go</b><br>
@@ -363,4 +268,167 @@ has done（完成时）→ hasn't <b>done</b>。分词留着，不要改回原�
 <quiz q="She is never late. 再加 doesn't 吗？" opts="要，She doesn't never is late.|不要，never 已经否定" ans="1" why="never 自己就是否定。" en="She is never late."/>
 <quiz q="There is some milk. 用 no 怎么说？" opts="There is no milk.|There is not milk.|There no is milk." ans="0" why="no 放在名词前；be 仍在。" en="There is no milk."/>
 <quiz q="Don't be late. 为什么这里有 Don't 又有 be？" opts="be 的句子永远加 don't|这是祈使句，否定用 Don't + 原形" ans="1" why="命令句没有主语，否定一律 Don't 开头，be 用原形。陈述句 I am late 仍是 I'm not late。" en="Don't be late."/>
+
+<h3>部分否定：不是全部</h3>
+<div class="note add">
+<p>not 和 all、every、both、always 在一起，常常只否定一部分。Not all the students are here. 不是所有学生都在，还有一些在。</p>
+<p>要说「一个都不」，用完全否定：none，no one，nothing，never，neither。None of the students are here. 一个学生都不在。</p>
+<p>both 的部分否定：Both of them are not here. 常是「不是两个都在」。两个都不：Neither of them is here.</p>
+</div>
+<h3>慢慢讲</h3>
+<p>否定就是说「不」。前面几课学的是把整句变成不。这一课学另一种：只否定一部分。部分否定的意思是「不是全部」，还留下一些。</p>
+<p>all 是全部。every 是每一个。both 是两个都。always 是总是。这些词和 not 碰到一起，英语常常不是「全部都不」，而是「并非全部」。</p>
+<p>Not all the apples are sweet. 不是所有苹果都甜。有的甜，有的不甜。All the apples are not sweet. 这句也常常是同一个意思：并非都甜。中文如果想说「一个甜的都没有」，不要用这句。</p>
+<p>一个都没有，用 none。none 是完全否定，一个也不剩。None of the apples are sweet. 这些苹果一个都不甜。no one 是没有人。nothing 是没有东西。never 是从来没有。neither 是两个都不。</p>
+<p>为什么要分开？因为中文「大家都不在」和「不是大家都在」差很多。英语用 none 和 not all 把这两句分开。考试就考这个差别。</p>
+<p>both 也一样。Both answers are not right. 常常是「两个答案不都对」，也许有一个对。两个都不对：Neither answer is right.</p>
+<h3>跟着做一遍</h3>
+<p>我们拆 Not all the students are here.</p>
+<p>Not all：不是全部。not 否定的是 all，不是把每一个人都否定掉。</p>
+<p>the students：这些学生。</p>
+<p>are here：在这里。</p>
+<p>整句：不是所有学生都在这里。还有人在，或者有的还没到。</p>
+<p>如果教室是空的，要说 None of the students are here.</p>
+<ex en="Not all the students are here." zh="不是所有学生都在这里。" tip="还可能有一些在"/>
+<ex en="None of the milk is left." zh="牛奶一点都没剩。" tip="none 是完全否定"/>
+<div class="warn"><p>❌ All of them are not here. 想表达「他们一个都不在」。这句常被理解成「不是都在」。<br>✅ None of them are here. 一个都不在。</p></div>
+<quiz q="不是所有男孩都喜欢球。" opts="All boys don’t like balls, meaning none.|Not all boys like balls.|None boys like balls." ans="1" why="不是全部，用 not all。none 才是一个都不。" en="Not all boys like balls."/>
+<quiz q="两个答案都不对。" opts="Both answers are not right.|Neither answer is right." ans="1" why="两个都不，用 neither。both...not 常常是部分否定。" en="Neither answer is right."/>
+<quiz q="他并非总是迟到。" opts="He never is late always.|He is not always late.|He is never not late." ans="1" why="not always 是并非总是。never 是从来没有。" en="He is not always late."/>
+
+<h3>一张总图：否定和疑问用同一个帮手</h3>
+<p>同一句话，可以是陈述、否定或提问。先找对那个帮忙的词，再改句子。</p>
+<div class="note add">
+<h3>三步，先抄下来</h3>
+<ol class="steps">
+<li data-read="She is a student. She is not a student. Is she a student?"><b>有 be</b>：否定在 be 后面加 not，疑问把 be 放到主语前。<br>She is a student. → She is not a student. → Is she a student?</li>
+<li data-read="She can swim. She cannot swim. Can she swim?"><b>有情态动词</b>（can，will，should，must…）：同样加 not，或把它提前。后面的动词保持原形。<br>She can swim. → She can't swim. → Can she swim?</li>
+<li data-read="She likes tea. She does not like tea. Does she like tea?"><b>只有实义动词</b>：现在不是三单用 do，三单用 does，过去一律 did。动词<b>回到原形</b>。<br>She likes tea. → She does not like tea. → Does she like tea?</li>
+</ol>
+<p>后面每一课时态，都用这同一张图。</p>
+</div>
+<pair y="They are ready." n="They are not ready." q="Are they ready?" zh="他们准备好了。"/>
+<pair y="I can drive." n="I can't drive." q="Can you drive?" zh="我会开车。"/>
+<pair y="He likes tea." n="He doesn't like tea." q="Does he like tea?" zh="他喜欢茶。"/>
+<div class="warn">最常见的错，是助手和原来的词尾叠在一起：doesn't likes，didn't went。助手负责「时间」和「否定」，动词回到光杆原形。</div>
+<p>上面三课已经把否定一步一步做完，也包括 have、never、no 和动词还原。这一页把肯定、否定、疑问收成一张图。抄完这页，下一课就是旧版第14课「一般疑问句」。</p>
+<h3>慢慢讲</h3>
+<p>同一句话可以有三种样子。肯定句说事实。否定句说不。疑问句用来提问。三种样子先找同一个帮忙的词。这个词叫助手。</p>
+<p>规则是：有 be，否定就在 be 后面加 not，疑问就把 be 拿到主语前面。有情态动词，也是加 not，或把它拿到主语前面。只有实义动词，才请 do、does 或 did。请了以后，动词回到原形。</p>
+<p>主语是句子里「谁」的那个词。原形是字典里的样子，不加 s，也不用过去的拼法。</p>
+<p>be 就是 am、is、are、was、were。She is a student. 她是学生。is 就是 be。否定，在 is 后面加 not：She is not a student. 疑问，把 is 拿到 She 前面：Is she a student? 别的词先别动。不要加 do，因为 be 自己就是助手。</p>
+<p>情态动词是 can、will、should、must 这种词。can 表示能，will 表示将要。它们后面本来就是原形。She can swim. 她会游泳。否定：She can't swim. can't 是 cannot 的缩短。疑问：Can she swim? swim 一直是原形。</p>
+<p>只有实义动词时，现在不是他、她、它，用 do。是他、她、它，用 does。过去一律用 did。否定是助手加 not，再加原形。疑问是把同一个助手拿到句首。句首就是句子最前面。</p>
+<p>为什么疑问和否定用同一个助手？因为两件事都要有一个词来承担「提问」或「不」。句子里已经有 be 或情态动词，就用它。没有，才新请 do、does、did。</p>
+<p>用 She likes tea. 把三条路走完。她喜欢茶。</p>
+<p>第一步，找 be。没有。找情态动词。没有。likes 是实义动词，主语是她，时间是现在。请 does。</p>
+<p>肯定句保持原样：She likes tea.</p>
+<p>否定句：She does not like tea. 缩短成 She doesn't like tea. like 用原形。</p>
+<p>疑问句：不换新词，把 does 拿到 She 前面。Does she like tea? like 仍然是原形。</p>
+<p>最常见的错，是助手和原来的尾巴叠在一起。doesn't likes，尾巴 s 还在。didn't went，过去式还在。助手负责时间和否定，动词回到原形。</p>
+<h3>跟着做一遍</h3>
+<p>我们从左到右拆否定这句：She does not like tea.</p>
+<p>She：她。主语。</p>
+<p>does：助手。接过「她，现在」。</p>
+<p>not：不。</p>
+<p>like：原形。原来 likes 的 s 已经去掉。</p>
+<p>tea：茶。</p>
+<p>从左到右连起来：她不喜欢茶。如果要提问，还是这些词，只把 does 拿到最前面：Does she like tea?</p>
+<ex en="She does not like tea." zh="她不喜欢茶。" tip="does 负责她和现在，like 用原形"/>
+<div class="warn"><p>❌ She doesn't likes tea. 错在 likes 的 s 还留着。助手和词尾叠在一起了。<br>✅ She doesn't like tea.</p></div>
+<quiz q="She can swim. 变成疑问，哪句对？" opts="Does she can swim?|Can she swim?|Can she swims?" ans="1" why="已经有情态动词 can。疑问把它拿到主语前面，swim 保持原形。" en="Can she swim?"/>
+<quiz q="He plays basketball. 否定哪句对？" opts="He doesn't plays basketball.|He doesn't play basketball.|He isn't play basketball." ans="1" why="plays 是实义动词。请 doesn't 以后，play 回到原形。" en="He doesn't play basketball."/>
+<quiz q="She is busy. 该动哪个词？" opts="在 is 后面加 not|加 doesn't|加 don't is" ans="0" why="已经有 be，直接在 is 后加 not。" en="She isn't busy."/>
+<quiz q="He plays basketball. 变否定，动词怎么处理？" opts="保留 plays，再加 not|改成 doesn't play|改成 doesn't plays" ans="1" why="does 出来以后，play 回到原形。" en="He doesn't play basketball."/>
+<quiz q="哪一条路用 did？" opts="过去的实义动词|有 be 的句子|有 can 的句子" ans="0" why="过去、又没有 be 或情态动词，用 did，动词回原形。" en="I didn't go."/>
+
+<p class="later">疑问句的细讲在下一课。第14课是一般疑问句。</p>
+`});
+
+LESSONS.push({id:'ynq', part:'第2部分 基本句子', title:'14. 一般疑问句：回答 Yes / No', body:`
+<p>一般疑问句可以用 yes 或 no 回答。做法和否定句是同一条路，只是把那个帮忙的词放到句首。</p>
+<div class="note">
+<p>有 be：Are you a student? Yes, I am. / No, I'm not.<br>
+有情态动词：Can she swim? Yes, she can. / No, she can't.<br>
+只有实义动词：Do you like it? Does he like it? Did they go?<br>
+回答里的助手要和问句一致：Does he…? Yes, he does. / No, he doesn't.</p>
+<p>问 you，常常答 I。句尾用问号，语调往往往上扬。</p>
+</div>
+<pair y="You are OK." n="You aren't OK." q="Are you OK?" zh="你还好。"/>
+<pair y="She lives here." n="She doesn't live here." q="Does she live here?" zh="她住在这里。"/>
+<pair y="You had breakfast." n="You didn't have breakfast." q="Did you have breakfast?" zh="你吃过早饭。"/>
+<ex en="Do you speak English? Yes, a little." zh="你会说英语吗？会一点。"/>
+<ex en="Can you help me?" zh="你能帮我吗？"/>
+<h3>慢慢讲</h3>
+<p>一般疑问句是可以用 yes 或 no 回答的问句。yes 表示是，no 表示不。它不要你先说名字、时间或地点，只要你回答是不是。</p>
+<p>它和否定句用同一个助手。助手就是帮忙表示提问或表示「不」的词。否定的时候，助手留在主语后面，再加上 not。提问的时候，把助手拿到句首。句首就是句子最前面。主语是句子在说的那个人。</p>
+<p>规则是：有 be，就把 be 拿到主语前面。有情态动词，就把情态动词拿到主语前面。只有实义动词，才把 do、does 或 did 拿到主语前面，动词用原形。</p>
+<p>为什么和否定用同一个助手？因为句子里能帮忙的词只有那一个。你已经会在它后面加 not，提问时就把它提前，不要再找一个新词。</p>
+<p>be 就是 am、is、are、was、were。You are a student. 你是学生。问：Are you a student? are 从 you 后面挪到 you 前面。</p>
+<p>情态动词是 can、will、should、must 这种词。She can swim. 问：Can she swim? swim 本来就是原形，继续留着。原形是字典里的样子。</p>
+<p>只有实义动词时，先看原句。She lives here. 她住在这里。没有 be，没有情态动词。lives 带 s，主语是她，时间是现在，助手用 does。提问时把 does 拿到最前面，lives 变回 live：Does she live here?</p>
+<p>否定是同一个助手留在中间：She doesn't live here. 疑问是助手拿到句首：Does she live here? live 都是原形。</p>
+<p>回答的时候，你和我要换。问句里的 you 是你，因为提问的人正对着你。你开口回答，说话的人变成你自己，所以用 I，我。Are you hungry? 你饿吗？你饿了就说 Yes, I am. 不说 Yes, you are. 那是在说对方。</p>
+<p>人没有换，词就不要换。Does she live here? 还是在说她。答 Yes, she does. 或 No, she doesn't. 问句用 Does，回答用 does，和问句对齐。does 代替了 live，不用把 lives 再写一遍。</p>
+<p>如果是你问我 Am I late? 我迟到了吗？我回答时，你变成了对方，我说 Yes, you are. 或 No, you aren't. 对着的那个人换了，you 和 I 就换。</p>
+<p>句尾写问号。读的时候，句尾的声音常常往上扬，像在等一个是或不是。</p>
+<h3>跟着做一遍</h3>
+<p>我们从左到右拆这句：Does she live here?</p>
+<p>先看原句 She lives here. 没有 be，也没有 can 这种词。请 does，再把它拿到句首。</p>
+<p>Does：助手，放在最前面。它表示这是问句，而且主语是她。</p>
+<p>she：她。主语。</p>
+<p>live：原形。原来的 lives 把 s 还给了 does。</p>
+<p>here：这里。</p>
+<p>从左到右连起来：她住在这里吗？可以答 Yes, she does. 或 No, she doesn't. 如果妈妈问你 Do you live here? 你要换人，说 Yes, I do.</p>
+<ex en="Does she live here?" zh="她住在这里吗？" tip="Does 拿到句首，live 用原形"/>
+<div class="warn"><p>❌ Does she lives here? 错在 lives 还带着 s。Does 已经表示她，live 要用原形。<br>✅ Does she live here?</p></div>
+<quiz q="Are you hungry? 你确实饿了。怎么答？" opts="Yes, you are.|Yes, I am.|Yes, I are." ans="1" why="问句里是 you。你回答自己，要换成 I。I 后面的 be 用 am。" en="Yes, I am."/>
+<quiz q="Does he like it? 他不喜欢。怎么答？" opts="No, he doesn't.|No, he don't.|Yes, he doesn't." ans="0" why="问句的助手是 does。他不喜欢，用 No，后面用 doesn't，和问句对齐。" en="No, he doesn't."/>
+<quiz q="___ he your brother?" opts="Do|Does|Is" ans="2" why="「是不是」，用 Is。" en="Is he your brother?"/>
+<quiz q="___ your mother work here?" opts="Do|Does|Is" ans="1" why="三单加实义动词，用 Does，work 原形。" en="Does your mother work here?"/>
+<quiz q="Did you ___ my message?" opts="get|got|gets" ans="0" why="Did 后面用原形。" en="Did you get my message?"/>
+<h3>选择疑问句和否定疑问句</h3>
+<div class="note">
+<h3>选择疑问句：A 还是 B</h3>
+<p>Do you want tea or coffee? 不要用 yes / no 回答，要选一个：Tea, please.<br>
+前半句语调往往上扬，or 后面下降。</p>
+<h3>否定疑问句</h3>
+<p>Don't you like coffee? Aren't you coming?<br>
+常表示惊讶：你居然不喜欢？或期待对方同意。</p>
+<p>回答看<b>事实</b>，不看中文的「是的 / 不是」。<br>
+你其实喜欢：Yes, I do.<br>
+你确实不喜欢：No, I don't.<br>
+中文习惯说「是的，我不喜欢」，英语这句要说 No, I don't.</p>
+</div>
+<ex en="Do you want tea or coffee?" zh="你要茶还是咖啡？"/>
+<ex en="Is the meeting on Monday or Tuesday?" zh="会在星期一还是星期二？"/>
+<ex en="Don't you like this song?" zh="你不喜欢这首歌吗？"/>
+<ex en="Aren't you a student?" zh="你不是学生吗？"/>
+<h3>慢慢讲</h3>
+<p>这一课有两种问句。一种请你在两样东西里挑一样。一种用「不」的形式来问，回答时要看事实。</p>
+<p>选择疑问句的中间有 or。or 是或者。Do you want tea or coffee? 你要茶还是咖啡？Is the meeting on Monday or Tuesday? 会在星期一还是星期二？</p>
+<p>规则是：选择疑问句不要用 yes 或 no 回答。你要说出选中的那一个。</p>
+<p>为什么不能只说 yes？yes 只表示同意，可是两样都摆在你面前。对方不知道你选茶还是选咖啡。你要说 Tea, please. 或 Coffee, please. please 是请，让回答有礼貌。</p>
+<p>读的时候，前半句声音常常往上扬，好像还没说完。or 后面声音往下降，表示选择到这里结束。你先记住意思：必须选一个，不能只点头。</p>
+<p>否定疑问句是用否定形式来问。否定就是说不。Don't you like coffee? 你不喜欢咖啡吗？Aren't you coming? 你不来吗？</p>
+<p>这种问句常常带着惊讶。说话的人已经觉得你应该喜欢，或者你应该会来。他用「不」来问，是在等你确认。</p>
+<p>规则是：回答看事实，不看中文「是的，我不」。事实就是真实情况。英语的 Yes 表示这件事是真的。No 表示这件事不是真的。</p>
+<p>朋友问 Don't you like coffee? 你心里确实喜欢咖啡。喜欢是真的，说 Yes, I do. do 和问句里的 do 是同一个助手。助手就是帮忙构成问句的词。Yes, I do. 意思是我确实喜欢。</p>
+<p>你心里确实不喜欢。喜欢不是真的，说 No, I don't. 中文常说「是的，我不喜欢」。那是在同意对方的猜测。英语不跟着这句中文走。如果你说 Yes, I don't，Yes 和 don't 就对着干。Yes 往喜欢那边，don't 往不喜欢那边。</p>
+<p>再看带 be 的。be 就是 am、is、are。Aren't you tired? 你不是累了吗？你确实累，事实是累，说 Yes, I am. 你确实不累，说 No, I'm not. 不说 Yes, I'm not. 那也是 Yes 和 not 对着干。</p>
+<h3>跟着做一遍</h3>
+<p>我们从左到右拆这句：Don't you like this song?</p>
+<p>Don't：do not 缩短后的样子。缩短就是把两个词写成短的一个。助手 do 拿到句首，再加上 not。</p>
+<p>you：你。主语。</p>
+<p>like：原形，喜欢。原形是字典里的样子。</p>
+<p>this song：这首歌。</p>
+<p>从左到右连起来：你不喜欢这首歌吗？这还是在问你喜欢不喜欢，只是用了 Don't 来问。你其实喜欢，说 Yes, I do. 你确实不喜欢，说 No, I don't.</p>
+<ex en="Don't you like this song?" zh="你不喜欢这首歌吗？" tip="回答看你是不是真的喜欢"/>
+<div class="warn"><p>❌ 你不喜欢这首歌，却回答 Yes, I don't. 错在 Yes 表示喜欢是真的，和 don't 对着干。中文「是的，我不喜欢」不能照搬。<br>✅ No, I don't.</p></div>
+<quiz q="Do you want milk or juice? 你要果汁。怎么答？" opts="Yes.|Juice, please.|No, I don't or." ans="1" why="中间有 or，这是选择疑问句。要说出其中一样，不要只说 Yes。" en="Juice, please."/>
+<quiz q="Aren't you a student? 你确实是学生。怎么答？" opts="Yes, I am.|No, I am.|Yes, I'm not." ans="0" why="你是学生，这是事实。用 Yes。Yes 后面说 I am，和事实一致。" en="Yes, I am."/>
+<quiz q="Do you want tea or coffee? 怎么答？" opts="Yes.|Coffee, please.|No, I don't or." ans="1" why="选择疑问句要选出一项。" en="Coffee, please."/>
+<quiz q="Don't you live in Guangzhou? 你确实住在广州。" opts="Yes, I do.|No, I do." ans="0" why="事实是肯定的，用 Yes, I do. 不要按中文说「不，我住」。" en="Yes, I do."/>
+<quiz q="Aren't you tired? 你确实不累。" opts="Yes, I am.|No, I'm not." ans="1" why="事实是否定的，用 No。" en="No, I'm not."/>
+
 `});

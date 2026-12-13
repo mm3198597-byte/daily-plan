@@ -1,40 +1,4 @@
-LESSONS.push({id:'exclam', oldNo:17, part:'第2部分 基本句子', title:'37. 感叹句', body:`
-<div class="note">
-<p>感叹的核心是名词，用 What：What a beautiful day! What nice people!（复数或不可数不加 a）<br>
-感叹的核心是形容词或副词，用 How：How beautiful she is! How fast he runs!</p>
-<p>判断：后面紧挨着的是名词，用 What；是形容词或副词，用 How。</p>
-</div>
-<ex en="What a beautiful day!" zh="多好的一天！"/>
-<ex en="How cute the baby is!" zh="这宝宝多可爱！"/>
-<ex en="What nice weather!" zh="天气真好！" tip="weather 不可数，不加 a"/>
-<ex en="How time flies!" zh="时间过得真快！"/>
-<h3>慢慢讲</h3>
-<p>感叹句把惊讶或赞叹说出来。句尾常用感叹号。英语先看紧跟在开头后面的那个词，再决定用 What 还是 How。</p>
-<p>名词是人或东西的名字，比如 day 天、house 房子、weather 天气、news 消息。形容词用来形容名词，比如 beautiful 美、hot 热、nice 好。副词用来形容动作做得怎样，比如 fast 快。</p>
-<p>规则是：后面紧挨着名词，用 What。后面紧挨着形容词或副词，用 How。不可数名词不加 a。复数名词也不加 a。</p>
-<p>为什么不能只看中文的「多」字？中文「多好的一天」和「多么热」都有「多」。英语不看这个字。你只问：开头后面紧跟着的是名词，还是形容词、副词？</p>
-<p>What a beautiful day! 核心是 day，day 是名词，所以用 What。a 表示一个。beautiful 是形容词，放在 a 和 day 中间，形容这一天很美。house 也能一个一个数，一座大房子说 What a big house!</p>
-<p>不可数就是不能一个一个数。weather 天气，news 消息，都不可数。What nice weather! 天气真好。What good news! 多好的消息。不说 What a nice weather，也不说 What a good news. 因为 a 表示一个，不可数名词没有「一个」。</p>
-<p>people 是很多人，是复数。复数是两个或更多。What nice people! 多好的人们。也不加 a。</p>
-<p>How beautiful she is! beautiful 紧跟在 How 后面，它是形容词，所以用 How。she is 再跟着说是谁。How fast he runs! fast 紧跟在 How 后面，它是副词，形容跑得快。不说 What fast he runs. 也不说 How a beautiful day. How 后面不能紧跟 a。</p>
-<p>还有一句现成的话：How time flies! 时间过得真快。这里 How 后面是 time，不是形容词。它是固定说法，表示事情过得快。你造新句时，仍然看紧挨着的词。名词用 What，形容词或副词用 How。</p>
-<h3>跟着做一遍</h3>
-<p>我们从左到右拆这句：What a beautiful day!</p>
-<p>What：因为核心是名词 day，所以用 What，不用 How。</p>
-<p>a：一个。day 是可数名词的单数，要加 a。单数就是一个。</p>
-<p>beautiful：形容词，漂亮的。它放在 a 和 day 中间，不是紧挨着 What 的那个核心名词。</p>
-<p>day：天。这是名词，所以整句用 What。</p>
-<p>从左到右连起来：多么好的一天。你拉开窗帘，看见太阳，就可以说这一句。不要写成 How a beautiful day.</p>
-<ex en="What a beautiful day!" zh="多么好的一天！" tip="核心名词 day 用 What，单数可数加 a"/>
-<div class="warn"><p>❌ How a beautiful day! 错在核心是名词 day，却用了 How。How 后面要紧跟形容词或副词。<br>✅ What a beautiful day!</p></div>
-<quiz q="天气真好，哪句对？" opts="What nice weather!|What a nice weather!|How a nice weather!" ans="0" why="weather 不可数，用 What，不加 a。" en="What nice weather!"/>
-<quiz q="他跑得真快，哪句对？" opts="What fast he runs!|How fast he runs!|What a fast he runs!" ans="1" why="fast 是副词，紧跟在开头后面，用 How。" en="How fast he runs!"/>
-<quiz q="___ a big house!" opts="What|How" ans="0" why="后面有名词 house。" en="What a big house!"/>
-<quiz q="___ hot it is today!" opts="What|How" ans="1" why="hot 是形容词。" en="How hot it is today!"/>
-<quiz q="___ good news!" opts="What|What a|How a" ans="0" why="news 不可数，What 后面不加 a。" en="What good news!"/>
-`});
-
-LESSONS.push({id:'there', oldNo:18, part:'第2部分 基本句子', title:'38. There be：某地有某物', body:`
+LESSONS.push({id:'there', part:'第2部分 基本句子', title:'18. There be：某地「有」某物', body:`
 <p>「桌上有一本书」不说 The desk has a book. 用 There is / There are。</p>
 <div class="note">
 <p>There + be + 东西 + 地点。<br>
@@ -79,7 +43,7 @@ How many students are there?</p>
 <quiz q="There is some water. 用 no 的否定？" opts="There is no water.|There is not water." ans="0" why="no 直接修饰名词。" en="There is no water."/>
 `});
 
-LESSONS.push({id:'tense', oldNo:19, part:'第3部分 时态', title:'39. 时态地图', body:`
+LESSONS.push({id:'tense', part:'第3部分 时态（动词的时间）', title:'19. 时态是什么？', body:`
 <p>中文靠「昨天、正在、已经」这些词，动词本身常常不变。英语要让动词换衣服。这套衣服就叫时态。</p>
 <div class="note">
 <p>先记两根轴。时间：现在、过去、将来。样子：一般、进行、完成、完成进行。</p>
@@ -117,10 +81,48 @@ LESSONS.push({id:'tense', oldNo:19, part:'第3部分 时态', title:'39. 时态�
 <quiz q="I have eaten. 怎么变否定？" opts="I don't have eaten.|I haven't eaten.|I haven't eat." ans="1" why="have 已经是助手。not 加在 have 后面。eaten 是过去分词，留着。" en="I haven't eaten."/>
 <quiz q="句子里已经有 will。疑问怎么问？" opts="Do you will come?|Will you come?|Will you to come?" ans="1" why="有 will 就动 will，放到主语前面。后面仍是原形。不要再请 do，也不要加 to。" en="Will you come?"/>
 <quiz q="此刻正在吃，公式是哪一个？" opts="主语 + eat|主语 + am/is/are + eating|主语 + did + eaten" ans="1" why="现在进行的助手是 am、is、are，动词用 ing。" en="I am eating."/>
+<h3>看到题目，时态怎么选</h3>
+<p>看到一道题，按黄框里的顺序问自己。</p>
+<div class="note">
+<h3>选时态的顺序</h3>
+<ol class="steps">
+<li data-read="yesterday last night ago"><b>有没有死掉的过去时间？</b><br>yesterday，last，ago，in 2019。有，就用一般过去，不要用现在完成。</li>
+<li data-read="since for already yet"><b>有没有和现在连着？</b><br>since，for，already，yet，ever，never，so far。多半是现在完成。如果强调一直在做，用完成进行。</li>
+<li data-read="now look listen"><b>是不是这一刻？</b><br>now，Look，Listen。现在进行。</li>
+<li data-read="every day always"><b>是不是习惯或事实？</b><br>every day，always。一般现在，注意三单。</li>
+<li data-read="tomorrow next will"><b>是不是将来？</b><br>临时决定、承诺用 will。早就的计划、有迹象用 be going to。</li>
+<li data-read="when I arrived the train had left"><b>过去里还有更早的一件事吗？</b><br>有，更早的用 had done。</li>
+</ol>
+<p>选完时态再做变形：有 be / have / will 就动它。没有就用 do / does / did，动词回原形。过去分词和 ing 留在原处。</p>
+</div>
+<h3>慢慢讲</h3>
+<p>选时态，就是决定动词说明动作在什么时候。不要一上来就背一长串。先问时间，再问样子，最后才给动词换衣服。</p>
+<p>第一步，看有没有已经结束的过去时间。yesterday、last night、ago、in 2019 把事情钉在过去，用一般过去。I saw him yesterday. 昨天看见了他。不要用 have seen 再配 yesterday。</p>
+<p>第二步，看这件事和现在还连不连着。since、for、already、yet、ever、never 常常用现在完成。She has lived here since 2020. 从 2020 年一直住到现在。如果强调一直在做，用 have been doing。助手 have 或 has，加上动词的完成形。过去分词就是完成时和被动里用的那一列。</p>
+<p>第三步，看是不是说话这一刻。now、Look、Listen 用现在进行。主语加上 am、is、are，动词加 ing。Look! The bus is coming. 看，车正在来。</p>
+<p>第四步，看是不是习惯或事实。every day、always 用一般现在。he、she、it 的动词加 s。第五步，看是不是将来。will 常是临时决定，或说说将来的事。已经有打算，或眼前有迹象，用 be going to。两个不要叠在一起。</p>
+<p>第六步，过去里还有没有更早的一件事。有，更早的用 had + 过去分词。By the time we arrived, the film had started. 电影先开始，我们后到。</p>
+<p>选完再变形。句子里已经有 be、have、will，否定和疑问就动那个助手，不要再请一个 do。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。没有这些助手，才用 do、does、did。原形是字典里的样子。请了 do 这一家，动词回到原形。ing 和过去分词留在原处。</p>
+<h3>跟着做一遍</h3>
+<p>空是 I ___ him yesterday. 看见 yesterday，时间已经钉在过去，选 saw。I saw him yesterday. 我昨天看见他了。否定是 I didn't see him yesterday. did 后面，see 回到原形。</p>
+<p>再换一句：She ___ here since 2020. since 把过去和现在连起来，选 has lived。She has lived here since 2020. 否定是 She hasn't lived here since 2020. 动 has，动词的完成形 lived 留着。</p>
+<ex en="She hasn't lived here since 2020." zh="她不是从 2020 年就住在这里。" tip="有 has 就动 has"/>
+<div class="warn">
+<p>❌ We didn't went home last night.<br>
+✅ We didn't go home last night. last night 用一般过去。请了 did 以后，动词回到原形 go。</p>
+</div>
+<quiz q="灯灭的时候，我们正在看电视。哪句对？" opts="We watched TV when the lights went out.|We were watching TV when the lights went out.|We have watched TV when the lights went out." ans="1" why="灯灭是短动作。在那之前正在看，用 were watching。" en="We were watching TV when the lights went out."/>
+<quiz q="By 2030 she ___ here for ten years. 到那时已经住满。" opts="will live|will have lived|lived" ans="1" why="by 加将来的年份，站在那天往回看，用 will have + 过去分词 lived。" en="She will have lived here for ten years."/>
+<quiz q="她从六岁一直学英语，学到现在。" opts="She learns English since six.|She has been learning English since she was six.|She learned English since she was six." ans="1" why="since 连接现在，又强调一直在学，用 has been learning。" en="She has been learning English since she was six."/>
+<quiz q="I ___ him yesterday." opts="have seen|saw|had seen" ans="1" why="yesterday 用一般过去。" en="I saw him yesterday."/>
+<quiz q="She ___ here since 2020." opts="lived|has lived|lives" ans="1" why="since 连接现在。" en="She has lived here since 2020."/>
+<quiz q="Look! The bus ___." opts="comes|is coming|has come" ans="1" why="Look 指此刻。" en="Look! The bus is coming."/>
+<quiz q="By the time we arrived, the film ___." opts="started|had started|has started" ans="1" why="到达之前已经开始。" en="The film had started."/>
+<quiz q="I ___ to call you, but my phone died." opts="was going|will going|am used" ans="0" why="过去没完成的打算：was going to。完整句子是 I was going to call you." en="I was going to call you."/>
 
 `});
 
-LESSONS.push({id:'pres', oldNo:20, part:'第3部分 时态', title:'40. 一般现在时', body:`
+LESSONS.push({id:'pres', part:'第3部分 时态（动词的时间）', title:'20. 一般现在时', body:`
 <div class="note">
 <p>用来讲习惯、事实、现在的喜好，以及时刻表。<br>
 I get up at seven. The sun rises in the east. I like music. The train leaves at eight.</p>
@@ -156,84 +158,4 @@ I get up at seven. The sun rises in the east. I like music. The train leaves at 
 <quiz q="He ___ TV every evening." opts="watch|watches|watching" ans="1" why="三单加习惯，watches。" en="He watches TV every evening."/>
 <quiz q="They live here. 变否定。" opts="They don't live here.|They doesn't live here.|They don't lives here." ans="0" why="they 用 don't，动词原形。" en="They don't live here."/>
 <quiz q="Does she ___ English?" opts="speaks|speak|speaking" ans="1" why="Does 后面原形。" en="Does she speak English?"/>
-`});
-
-LESSONS.push({id:'prog', oldNo:21, part:'第3部分 时态', title:'41. 现在进行时', body:`
-<div class="note">
-<p>说话这一刻正在做，或这一段时间正在做，也可以是已经安排好的近期计划：I'm leaving tomorrow.</p>
-<p>结构：am / is / are + 动词-ing。be 不能省。不说 I reading.</p>
-<p>ing 的拼法：一般加 ing；不发音的 e 去掉：make → making；重读闭音节双写：run → running，swim → swimming；ie 变 y：lie → lying。</p>
-<p>信号：now，right now，Look!，Listen!，at the moment。</p>
-<p>表示状态、不是动作的词，通常不用进行时：like，love，know，understand，want，need，believe。不说 I am knowing. 说 I know.</p>
-</div>
-<div class="remember">否定和疑问动 be，ing 不动：I am not reading. Are you reading? She isn't working.</div>
-<pair y="I am cooking." n="I'm not cooking." q="Are you cooking?" zh="我正在做饭。"/>
-<pair y="The children are swimming." n="The children aren't swimming." q="Are the children swimming?" zh="孩子们在游泳。"/>
-<ex en="Look! It is raining." zh="看！在下雨。"/>
-<ex en="I'm not working today." zh="我今天不上班。"/>
-<h3>慢慢讲</h3>
-<p>现在进行时用来讲说话这一刻正在做的事，或这一段时间正在做的事。时态就是动词说明动作在什么时候。进行就是「正在」。</p>
-<p>什么时候用？旁边有 now、Look、Listen，多半用它。Look! It is raining. 看，雨正在下。这一周正在读一本故事书，也可以说 I am reading a story this week. 已经安排好的近期计划，也可以：I am leaving tomorrow. 明天我要走，票已经定了。</p>
-<p>公式：主语 + 助手 am/is/are + 动词 ing。主语就是谁在做。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。I 用 am。he、she、it 用 is。you、we、they 用 are。原形是字典里的样子，比如 read。read 加上 ing 变成 reading。</p>
-<p>肯定：I am reading. 我正在读。否定：只动助手。I am not reading. She isn't reading. 疑问：把 am、is、are 放到主语前面。Are you reading? Is she reading? 句子里已经有 be，不要再请 do。Do you reading 站不住。Are you read 也站不住，ing 要留着。</p>
-<p>为什么 be 不能丢？ing 只表示「进行」，时间要靠 am、is、are。光说 I reading，句子缺了助手。否定也不要写成 I don't reading。don't 是给没有 be 的句子用的。</p>
-<p>有些词是心里的状态，不是手里的动作，通常不用进行时。like、know、want、need 就是这样。想要水，说 I want water. 这是现在的想法，不是正在做一个动作。</p>
-<p>生活里可以这样用。妈妈在厨房，你问她在做什么。她正在做饭，就是 She is cooking. 你自己没在写作业，就说 I am not doing my homework. 否定只动 am。朋友问 Are you doing your homework? 你回答 No, I am not. 作业这件事如果是天天都做，才改回一般现在。</p>
-<h3>跟着做一遍</h3>
-<p>句子是 She is reading. 她正在读书。助手是 is，动词是 reading。</p>
-<p>变否定：在 is 后面加 not。She is not reading. 也可以说 She isn't reading. reading 不动。意思是她没在读书。变疑问：Is she reading? 她在读书吗？回答 Yes, she is. 或 No, she isn't.</p>
-<ex en="She isn't reading." zh="她没在读书。" tip="否定动 is，ing 留着"/>
-<div class="warn">
-<p>❌ She reading a book.<br>
-✅ She is reading a book. 现在进行不能丢掉助手 is。ing 自己不能当一整句。</p>
-</div>
-<quiz q="Look! The cat ___ on the sofa." opts="sleep|is sleeping|slept" ans="1" why="Look 说明此刻正在睡，要用 is + sleeping。" en="The cat is sleeping on the sofa."/>
-<quiz q="I am cooking. 变疑问。" opts="Do I cooking?|Am I cooking?|Am I cook?" ans="1" why="有 am 就动 am。动词继续用 cooking。不要再请 do。" en="Am I cooking?"/>
-<quiz q="哪句对？" opts="I watching TV.|I am watching TV." ans="1" why="进行时不能丢掉助手 am。" en="I am watching TV."/>
-<quiz q="Listen! Someone ___ at the door." opts="knocks|is knocking|knocked" ans="1" why="Listen 说明此刻正在发生。" en="Listen! Someone is knocking at the door."/>
-<quiz q="write 的 ing？" opts="writeing|writing|writting" ans="1" why="去 e 加 ing。" en="writing"/>
-<quiz q="哪句对？" opts="I am wanting coffee.|I want coffee." ans="1" why="want 不用进行时。" en="I want coffee."/>
-<quiz q="She is reading. 变否定。" opts="She doesn't reading.|She isn't reading.|She isn't read." ans="1" why="否定 be。" en="She isn't reading."/>
-`});
-
-LESSONS.push({id:'past', oldNo:22, part:'第3部分 时态', title:'42. 一般过去时', body:`
-<div class="note">
-<p>过去某个时间发生、已经结束的事。所有人称的实义动词用同一种过去式，不再加三单 s。</p>
-<p>be：am / is → was，are → were。<br>
-否定：wasn't / weren't。实义动词：didn't + 原形。<br>
-疑问：Was / Were…? Did + 主语 + 原形？</p>
-<p>规则动词加 ed：work → worked；e 结尾加 d：live → lived；辅音 + y：study → studied；重读闭音节双写：stop → stopped。</p>
-<p>ed 的读音：t 或 d 后面多一个音节，wanted；清辅音后轻读，worked；其余浊读，played。</p>
-<p>信号：yesterday，last night，two days ago，in 2020，just now。</p>
-<p>不规则动词（go → went，see → saw）在动词表那一课。否定时它们都要回到原形：didn't go，didn't see。</p>
-</div>
-<div class="remember">过去时最容易错的一步：didn't 后面不是过去式。I didn't went 是错的。I didn't go 才对。</div>
-<pair y="I watched a movie." n="I didn't watch a movie." q="Did you watch a movie?" zh="我看了一部电影。"/>
-<pair y="She was sick." n="She wasn't sick." q="Was she sick?" zh="她病了。"/>
-<pair y="They went home." n="They didn't go home." q="Did they go home?" zh="他们回家了。"/>
-<ex en="We went to Beijing two years ago." zh="我们两年前去了北京。"/>
-<ex en="Where were you last weekend?" zh="上周末你在哪？"/>
-<h3>慢慢讲</h3>
-<p>一般过去时用来讲过去某个时间发生、现在已经结束的事。时态就是动词说明动作在什么时候。昨天、上周、刚才，事情做完了，就用它。</p>
-<p>什么时候用？句子里有 yesterday、last night、ago、in 2020，通常用一般过去。We went to Beijing two years ago. 两年前去了北京，那次旅行已经结束。</p>
-<p>be 就是 am、is、are 这一家。过去变成 was 或 were。I、he、she、it 用 was。you、we、they 用 were。was 和 were 自己就是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。否定在后面加 not：wasn't、weren't。疑问把 was、were 放到主语前面：Was she sick? 不要再请 did。</p>
-<p>其他动词，肯定句用过去式。所有人一样，不再加三单的 s。work 变成 worked。go 变成 went。原形是字典里的样子，比如 go、watch。否定和疑问没有现成的 be，才请 did。didn't 和 Did 后面，动词必须回到原形。</p>
-<p>为什么要回到原形？did 已经说明是过去。动词再变成 watched 或 went，时间就变了两次。I watched a movie. 否定是 I didn't watch a movie. 疑问是 Did you watch a movie? 回答 Yes, I did. 或 No, I didn't.</p>
-<p>常见的错是 I didn't went. did 和 went 叠在一起。对的是 I didn't go. be 的句子则不要请 did。She was tired. 否定是 She wasn't tired.</p>
-<p>昨天的事就用它。你去了公园，说 I went to the park yesterday. 你没去，说 I didn't go to the park yesterday. 妈妈问 Did you go to the park yesterday? 你回答 No, I didn't. 问去了没有，用 did，动词 go 保持原形。</p>
-<h3>跟着做一遍</h3>
-<p>句子是 They went home. 他们回家了。went 是 go 的过去式。</p>
-<p>变否定。请 didn't，went 回到原形 go。They didn't go home. 他们没有回家。变疑问。Did they go home? 他们回家了吗？再看 be 的句子：She was sick. 她病了。否定是 She wasn't sick. 疑问是 Was she sick? 这里动 was。</p>
-<ex en="I didn't go to school yesterday." zh="我昨天没去上学。" tip="didn't 后面用原形 go"/>
-<div class="warn">
-<p>❌ I didn't ate the cake.<br>
-✅ I didn't eat the cake. did 已经表示过去。动词用原形 eat，不要再用 ate。</p>
-</div>
-<quiz q="We ___ a film last night." opts="see|saw|seen" ans="1" why="last night 是过去。肯定句用过去式 saw。" en="We saw a film last night."/>
-<quiz q="Did she ___ her homework?" opts="finished|finish|finishes" ans="1" why="Did 后面用原形 finish。" en="Did she finish her homework?"/>
-<quiz q="He was hungry. 变疑问。" opts="Did he was hungry?|Was he hungry?|Did he be hungry?" ans="1" why="was 自己是助手。把它放到主语前面。不要再请 did。" en="Was he hungry?"/>
-<quiz q="I ___ at home yesterday." opts="am|was|were" ans="1" why="I 的过去 be 是 was。" en="I was at home yesterday."/>
-<quiz q="study 的过去式？" opts="studyed|studied|studed" ans="1" why="辅音 + y，变 i 加 ed。" en="studied"/>
-<quiz q="She didn't ___ the email." opts="send|sent|sends" ans="0" why="didn't + 原形。" en="She didn't send the email."/>
-<quiz q="They were late. 变否定。" opts="They didn't were late.|They weren't late." ans="1" why="be 的过去否定是 weren't。" en="They weren't late."/>
 `});

@@ -1,97 +1,3 @@
-LESSONS.push({id:'passive', oldNo:29, part:'第4部分 动词进阶', title:'61. 被动语态', body:`
-<p>主动：我打破了杯子。被动：杯子被打破了。正式的说明、新闻、不知道是谁做的，英语常用被动。</p>
-<div class="note">
-<p>核心：be + 过去分词。原来的宾语变成主语。原来的主语可以放在 by 后面，也可以不说。</p>
-<p>Tom cleans the room. → The room is cleaned by Tom.</p>
-<table>
-<tr><th>时态</th><th>被动</th><th>例子</th></tr>
-<tr><td>一般现在</td><td>am/is/are done</td><td>It is made in China.</td></tr>
-<tr><td>一般过去</td><td>was/were done</td><td>It was made in 2020.</td></tr>
-<tr><td>一般将来</td><td>will be done</td><td>It will be sent tomorrow.</td></tr>
-<tr><td>现在进行</td><td>am/is/are being done</td><td>It is being repaired.</td></tr>
-<tr><td>过去进行</td><td>was/were being done</td><td>It was being repaired.</td></tr>
-<tr><td>现在完成</td><td>have/has been done</td><td>It has been sent.</td></tr>
-<tr><td>过去完成</td><td>had been done</td><td>It had been sent.</td></tr>
-<tr><td>情态</td><td>can/must/should be done</td><td>It must be finished today.</td></tr>
-</table>
-<p>否定加在第一个助手上：isn't made，wasn't sent，won't be sent，hasn't been sent，can't be finished。</p>
-<p>中文常常不说「被」，英语该用仍要用：The book is written in simple English.</p>
-</div>
-<pair y="The room is cleaned every day." n="The room isn't cleaned every day." q="Is the room cleaned every day?" zh="房间每天被打扫。"/>
-<pair y="The letter was sent." n="The letter wasn't sent." q="Was the letter sent?" zh="信寄出了。"/>
-<pair y="The goods have been shipped." n="The goods haven't been shipped." q="Have the goods been shipped?" zh="货已经发出。"/>
-<ex en="English is spoken in many countries." zh="许多国家说英语。"/>
-<ex en="The window was broken by the boy." zh="窗户被那个男孩打破了。"/>
-<ex en="Smoking is not allowed here." zh="这里不许吸烟。"/>
-<ex en="The road is being repaired." zh="路正在修。"/>
-
-<h3>慢慢讲</h3>
-<p>主动句是谁做了什么。I broke the cup. 我打破了杯子。被动句把挨这件事的东西放到前面。The cup was broken. 杯子被打破了。被动语态就是这种「被怎么样」的说法。</p>
-<p>做法记一句：be 加上过去分词。过去分词是动词的完成样子。clean 变成 cleaned。break 的过去分词是 broken。谁做的，可以加 by。by 就是「被谁」。不重要、不知道、或不想说，就把 by 省掉。</p>
-<p>大家关心杯子破了，不关心是谁，就说 The cup was broken. 要说是汤姆，再加 by Tom：The cup was broken by Tom.</p>
-<p>考试常考六种。每种先记一句人话，再记一个小例子。变的是 be 的样子，过去分词留在最后。</p>
-<p>一般现在，说习惯或事实：is done。米饭天天被煮。Rice is cooked every day.</p>
-<ex en="Rice is cooked every day." zh="米饭每天都被煮。" tip="一般现在的被动：is 加过去分词"/>
-<p>一般过去，事情已经过去：was done。信昨天被寄出。The letter was sent yesterday.</p>
-<ex en="The letter was sent yesterday." zh="信昨天寄出了。" tip="一般过去的被动：was 加过去分词"/>
-<p>现在进行，此刻正在被做：is being done。being 表示正在。路正在被修。The road is being repaired. being 不要漏，repaired 也不要写回原形。</p>
-<ex en="The road is being repaired." zh="路正在修。" tip="现在进行的被动：is being 加过去分词"/>
-<p>现在完成，已经做完，而且和现在有关：has been done。been 表示已经。信已经寄出了。The letter has been sent. 不要把 been 写成 being。being 是正在，been 是已经。</p>
-<ex en="The letter has been sent." zh="信已经寄出了。" tip="现在完成的被动：has been 加过去分词"/>
-<p>情态动词表示可以、必须、应该。情态动词就是 can、must、should 这种，后面接原形，本身不加 s。被动是 can be done。作业必须今天做完。The homework must be done today. 先写 be，再写过去分词。</p>
-<ex en="The homework must be done today." zh="作业必须今天做完。" tip="情态动词的被动：must be 加过去分词"/>
-<p>将来，还没做、以后会做：will be done。明天会被寄出。It will be sent tomorrow.</p>
-<ex en="It will be sent tomorrow." zh="它明天会被寄出。" tip="将来的被动：will be 加过去分词"/>
-<p>否定和疑问，动第一个助手。助手就是帮着表示时间的那个词，比如 is、was、has、will、can。isn't made，wasn't sent，hasn't been sent，won't be sent，can't be done。</p>
-<p>中文有时不说「被」，英语该用还是要用。English is spoken here. 这里说英语。没有人当主语，就用被动。</p>
-<h3>跟着做一遍</h3>
-<p>主动句：Tom cleans the room every day. 汤姆每天打扫房间。房间变成主语。每天，是一般现在。be 用 is。clean 的过去分词是 cleaned。要说是谁，再加 by Tom。</p>
-<ex en="The room is cleaned by Tom every day." zh="房间每天由汤姆打扫。" tip="不强调是谁时，by Tom 可以省掉"/>
-<div class="warn">❌ The room cleaned every day.<br>✅ The room is cleaned every day.<br>被动要有 be。这里是一般现在，用 is，再加上过去分词 cleaned。</div>
-<quiz q="路正在被修。" opts="The road is being repaired.|The road is been repaired.|The road is repairing." ans="0" why="此刻正在被做，用 is being 加过去分词。been 是已经，不是正在。" en="The road is being repaired."/>
-<quiz q="信已经寄出了。" opts="The letter has been sent.|The letter has being sent.|The letter has sent." ans="0" why="已经完成的被动，用 has been 加过去分词。" en="The letter has been sent."/>
-<quiz q="窗户必须今天修好。不说是谁修。" opts="The window must be repaired today.|The window must repaired today.|The window must be repair today." ans="0" why="must 后面先加 be，再加过去分词。谁修不重要，就不要 by。" en="The window must be repaired today."/>
-<quiz q="明天会把包裹寄出。" opts="The parcel will be sent tomorrow.|The parcel will sent tomorrow.|The parcel will be send tomorrow." ans="0" why="将来被动是 will be 加过去分词。" en="The parcel will be sent tomorrow."/>
-<quiz q="The letter ___ yesterday." opts="sent|was sent|is sent" ans="1" why="过去的被动：was + 过去分词。" en="The letter was sent yesterday."/>
-<quiz q="The room must ___ today." opts="clean|be cleaned|cleaned" ans="1" why="情态动词的被动：must be done。" en="The room must be cleaned today."/>
-<quiz q="已经修好了？" opts="has been repaired|has repaired|was being repair" ans="0" why="现在完成被动：have been + 过去分词。" en="It has been repaired."/>
-<quiz q="It is made here. 变否定。" opts="It doesn't made here.|It isn't made here." ans="1" why="否定 be。" en="It isn't made here."/>
-`});
-
-LESSONS.push({id:'getpassive', addedAfter:29, part:'第4部分 动词进阶', title:'62. get 被动和 by', body:`
-<div class="note">
-<p>get + 过去分词 也是被动，更口语，常表示状态变化或意外：get hurt 受伤，get lost 迷路，get married 结婚，get paid 领到工资，get stuck 卡住。</p>
-<p>I got hurt in the game. 否定：I didn't get hurt. 疑问：Did you get hurt?<br>
-get 在这里是普通动词，所以用 do / does / did，不像 be 被动那样把 be 提前。</p>
-<p>by 引出动作的执行者。不知道、不重要、或不想说时，就省略 by。<br>
-The song was written by her. 想强调是她写的，才留 by。</p>
-<p>by 和 with 不一样。by 是谁做的。with 是用什么工具：The door was opened with a key.</p>
-</div>
-<pair y="I got paid." n="I didn't get paid." q="Did you get paid?" zh="我领到工资了。"/>
-<ex en="They got married in May." zh="他们五月结了婚。"/>
-<ex en="We got lost in the old town." zh="我们在老城区迷路了。"/>
-<ex en="The cake was cut with a knife." zh="蛋糕是用刀切的。"/>
-
-<h3>慢慢讲</h3>
-<p>get 加上过去分词，也是被动。过去分词是动词的完成样子。这种说法更口语，常用来讲状态变了，或者出了意外。</p>
-<p>get hurt 受伤了。get lost 迷路了。get married 结婚了。get paid 领到工资了。get stuck 卡住了。I got hurt in the game. 我在比赛里受伤了。</p>
-<p>这里的 get 是普通动词，不是 be。普通动词问问题和说不，要请 do、does、did 来帮忙。否定：I didn't get hurt. 疑问：Did you get hurt? 不要说 Got you hurt?</p>
-<p>by 用来回答「谁做的」。The song was written by her. 这首歌是她写的。想让别人知道是她，才留下 by。</p>
-<p>谁做的不重要，就省掉 by。The window was broken. 窗户破了。大家关心窗户，不一定要说是哪个孩子。</p>
-<p>by 和 with 不是一回事。by 是谁做的。with 是用什么工具。The door was opened with a key. 门是用钥匙打开的。钥匙是工具，用 with，不用 by。</p>
-<p>人用 by，工具用 with。The cake was cut by Mom with a knife. 蛋糕是妈妈用刀切的。妈妈是人，刀是工具。</p>
-<p>记的时候可以想一件家里的事。蛋糕是妈妈切的，人用 by。刀是工具，用 with。如果谁切的不重要，就只说蛋糕被切开了，by 整段省掉。</p>
-<h3>跟着做一遍</h3>
-<p>我们说：我没迷路。迷路是 get lost。说「没」，get 是普通动词，用 didn't。get 回到原形。</p>
-<ex en="I didn't get lost." zh="我没迷路。" tip="get 的否定用 didn't，不像 be 那样只加 not"/>
-<div class="warn">❌ The door was opened by a key.<br>✅ The door was opened with a key.<br>钥匙是工具，用 with。by 留给做事的人。</div>
-<quiz q="你受伤了吗？get 这种被动怎么问？" opts="Did you get hurt?|Got you hurt?|Were you get hurt?" ans="0" why="get 是普通动词，疑问用 Did you get。" en="Did you get hurt?"/>
-<quiz q="蛋糕是用刀切的。刀是工具。" opts="The cake was cut with a knife.|The cake was cut by a knife.|The cake was cut by with a knife." ans="0" why="工具用 with。by 是谁做的。" en="The cake was cut with a knife."/>
-<quiz q="窗户破了。谁打破的不重要。" opts="The window was broken.|The window broken.|The window was break." ans="0" why="被动要有 was 和过去分词 broken。谁做的不重要，by 就省掉。" en="The window was broken."/>
-<quiz q="get 被动的疑问？" opts="Got you hurt?|Did you get hurt?" ans="1" why="get 用 do 来提问。" en="Did you get hurt?"/>
-<quiz q="用钥匙打开，工具用？" opts="by a key|with a key" ans="1" why="工具用 with。by 留给做事的人。" en="with a key"/>
-`});
-
 (function () {
   var V = [
     ['be','was / were','been','是'],['have','had','had','有'],['do','did','done','做'],['go','went','gone','去'],
@@ -121,7 +27,7 @@ The song was written by her. 想强调是她写的，才留 by。</p>
     var pp = v[2].replace(' / ', ' or ');
     return '<tr>' + cell('<b>' + v[0] + '</b>', v[0]) + cell(v[1], past) + cell(v[2], pp) + '<td>' + v[3] + '</td></tr>';
   }).join('');
-  LESSONS.push({id:'irregular', oldNo:30, part:'第4部分 动词进阶', title:'63. 不规则动词表', body:`
+  LESSONS.push({id:'irregular', part:'第4部分 动词进阶', title:'30. 不规则动词表（必背）', body:`
 <p>最常用的动词偏偏不规则。点格子里的英文就能听。read 的过去式拼写仍是 read，读音像 red。</p>
 <div class="note">
 <p>① 三个一样：put，cut，let，set，shut，cost，hurt。<br>
@@ -156,7 +62,7 @@ The song was written by her. 想强调是她写的，才留 by。</p>
 `});
 })();
 
-LESSONS.push({id:'todo', oldNo:31, part:'第4部分 动词进阶', title:'64. 不定式 to do', body:`
+LESSONS.push({id:'todo', part:'第4部分 动词进阶', title:'31. 动词不定式：to + 动词原形', body:`
 <p>一个简单句只有一个限定动词。再出现的动词往往变成 to do 或 doing。</p>
 <div class="note">
 <p>to do 常见位置：<br>
@@ -194,9 +100,7 @@ LESSONS.push({id:'todo', oldNo:31, part:'第4部分 动词进阶', title:'64. �
 <quiz q="I hope ___ you again." opts="see|to see|seeing" ans="1" why="hope 接 to do。" en="I hope to see you again."/>
 <quiz q="Let him ___." opts="to come|come|comes" ans="1" why="let 后面原形。" en="Let him come."/>
 <quiz q="叫我别去？" opts="tell me not to go|tell me to not go|tell me don't go" ans="0" why="not 放在 to 前面。" en="Tell me not to go."/>
-`});
-
-LESSONS.push({id:'whtdo', addedAfter:31, part:'第4部分 动词进阶', title:'65. 疑问词加上 to do', body:`
+<h3>疑问词加上 to do</h3>
 <div class="note">
 <p>what / how / where / when / which / who + to do，等于「疑问词 + 主语 + should + 动词原形」的短说法。</p>
 <p>I don’t know what to do. = I don’t know what I should do.</p>
@@ -220,9 +124,8 @@ LESSONS.push({id:'whtdo', addedAfter:31, part:'第4部分 动词进阶', title:'
 <quiz q="我不知道问谁。" opts="I do not know who to ask.|I do not know who to asking.|I do not know who ask." ans="0" why="疑问词加 to，再加原形。" en="I do not know who to ask."/>
 <quiz q="why 的常见写法？" opts="I do not know why to go.|I do not know why I should go." ans="1" why="why 一般不接 to do，把人和 should 写出来。" en="I do not know why I should go."/>
 <quiz q="what to do 的完整意思？" opts="what I did|what I should do|what doing" ans="1" why="to do 里含着「应该做」。" en="what I should do"/>
-`});
 
-LESSONS.push({id:'resultinf', addedAfter:31, part:'第4部分 动词进阶', title:'66. too…to 和 enough to', body:`
+<h3>too…to 和 enough to</h3>
 <div class="note">
 <p>too + 形容词或副词 + to do：太……以至于不能做。The box is too heavy to carry. 箱子太重，搬不动。</p>
 <p>它等于 so...that...can’t。The box is so heavy that I can’t carry it.</p>
@@ -247,9 +150,10 @@ LESSONS.push({id:'resultinf', addedAfter:31, part:'第4部分 动词进阶', tit
 <quiz q="水太烫，不能喝。" opts="The water is too hot to drink.|The water is too hot to drinking.|The water is hot enough to drink." ans="0" why="不能喝，用 too...to，to 后面是原形 drink。hot enough 是够热、可以喝。" en="The water is too hot to drink."/>
 <quiz q="够高，能够到。" opts="tall enough to reach|enough tall to reach|too tall to reach" ans="0" why="enough 在形容词后面。too...to 是不能。" en="tall enough to reach"/>
 <quiz q="too heavy to carry 等于哪句？" opts="so heavy that I can carry it|so heavy that I cannot carry it" ans="1" why="too...to 等于 so...that 加上不能。" en="so heavy that I cannot carry it"/>
+
 `});
 
-LESSONS.push({id:'doing', oldNo:32, part:'第4部分 动词进阶', title:'67. 动名词 doing', body:`
+LESSONS.push({id:'doing', part:'第4部分 动词进阶', title:'32. 动名词：动词-ing 当名词用', body:`
 <div class="note">
 <p>动词加 ing，可以当名词：Swimming is fun. I like reading.</p>
 <p>介词后面的动词用 ing：good at cooking，thank you for coming，before leaving，look forward to hearing from you。这里的 to 是介词。</p>
@@ -289,4 +193,142 @@ regret to say 遗憾地要说。regret doing 后悔做过。</p>
 <quiz q="Do you mind ___ the window?" opts="open|to open|opening" ans="2" why="mind 接 doing。" en="Do you mind opening the window?"/>
 <quiz q="戒烟？" opts="stop to smoke|stop smoking" ans="1" why="停止正在做的事，stop doing。" en="stop smoking"/>
 <quiz q="look forward to 后面？" opts="hear|hearing|to hear" ans="1" why="这个 to 是介词。" en="look forward to hearing"/>
+<h3>to do 还是 doing</h3>
+<p>没有一条万能公式。按动词记，比临时猜快。这一课把最常见的分成两列。</p>
+<div class="note">
+<table>
+<tr><th>接 to do</th><th>接 doing</th></tr>
+<tr><td>want，hope，plan，decide</td><td>enjoy，finish，mind，keep</td></tr>
+<tr><td>agree，promise，refuse，offer</td><td>avoid，suggest，practice，miss</td></tr>
+<tr><td>expect，afford，learn，choose</td><td>consider，imagine，risk，deny</td></tr>
+</table>
+<p>介词后一律 doing。不定式可以表示目的，动名词更像一件事的名字。</p>
+<p>看到 stop，remember，forget，try，regret，先问：事情做了没有？还没做，多半 to do；已经做了或正在做，多半 doing。try 是例外方向：try to do 是努力，try doing 是试验。</p>
+</div>
+<ex en="We decided to leave early." zh="我们决定早点走。"/>
+<ex en="She avoided answering the question." zh="她避开了那个问题。"/>
+<ex en="He stopped to drink some water." zh="他停下来喝了点水。" tip="停下手头的事，去喝水"/>
+<ex en="I regret saying that." zh="我后悔说了那句话。"/>
+
+<h3>慢慢讲</h3>
+<p>没有一条公式能管住所有动词。看到一个新动词，先按它自己的习惯记。这一课把最常见的分成两列，是为了少猜。</p>
+<p>接 to do 的，多半是你对以后的打算：want 想要，hope 希望，plan 计划，decide 决定，agree 同意，promise 答应，refuse 拒绝，offer 主动提出，expect 预计，afford 负担得起，learn 学习，choose 选择。She decided to leave. 她决定离开。</p>
+<p>接 doing 的，多半是把这件事当成一个整体：enjoy 喜欢做，finish 做完，mind 介意，keep 继续，avoid 避开，suggest 建议，practice 练习，miss 怀念，consider 考虑，imagine 想象，risk 冒险，deny 否认。He finished writing. 他写完了。</p>
+<p>介词后面一律 doing。介词是 in、on、at、for、about、without 这类小词。without saying a word 一句话也没说。She left without saying goodbye.</p>
+<p>to do 还可以表示目的，就是「为了去做」。动名词更像这件事的名字。Swimming is good exercise. 游泳是好运动。</p>
+<p>看到 stop、remember、forget、try、regret，先问一句：事情做了没有？还没做，多半用 to do。已经做了，或者正在做，多半用 doing。</p>
+<p>try 的方向要单独记。try to do 是努力做成，常常还没做成。try doing 是试一试这个办法。不要看到 try 就一律写 to。做题时把动词和它后面的 to 或 ing 当成一组来记。</p>
+<p>记的时候可以配一句自己的生活。I want to sleep. 我想睡。I enjoy sleeping. 我喜欢睡觉这件事。want 走 to，enjoy 走 ing。</p>
+<h3>跟着做一遍</h3>
+<p>我们做一句：她拒绝帮忙。拒绝是 refuse。refuse 在 to do 那一列。帮忙是 help。中间加 to。</p>
+<ex en="She refused to help." zh="她拒绝帮忙。" tip="refuse 后面是 to do"/>
+<div class="warn">❌ He enjoys to play football.<br>✅ He enjoys playing football.<br>enjoy 后面接 doing，不接 to do。</div>
+<quiz q="我们决定早点离开。" opts="We decided to leave early.|We decided leaving early.|We decided leave early." ans="0" why="decide 后面接 to do。" en="We decided to leave early."/>
+<quiz q="继续试。keep 后面？" opts="Keep trying.|Keep to try.|Keep try." ans="0" why="keep doing 是继续做。" en="Keep trying."/>
+<quiz q="努力赶上同学。" opts="try to catch up|try catching up|try catch up" ans="0" why="努力做成，用 try to do。try doing 是试着做做看。" en="Try to catch up."/>
+<quiz q="She refused ___." opts="to help|helping|help" ans="0" why="refuse 接 to do。" en="She refused to help."/>
+<quiz q="Keep ___." opts="to try|trying|try" ans="1" why="keep doing 继续做。" en="Keep trying."/>
+<quiz q="努力赶上？" opts="try to catch up|try catching" ans="0" why="努力做成用 try to do。" en="try to catch up"/>
+
+<h3>动词后面接人</h3>
+<div class="note">
+<p>有些动词要先说人，再说那个人做的事。</p>
+<p>人 + to do：ask，tell，want，expect，invite，encourage，allow，warn，teach，advise，remind。<br>
+She asked me to wait. I want you to be honest. They allowed us to leave.</p>
+<p>否定：ask me not to go. not 在 to 前。</p>
+<p>人 + 原形（没有 to）：let，make，have（让某人做）。感官动词 see，hear，watch，notice 看见全过程时也用原形：I saw him leave.<br>
+看见正在进行的一段，用 ing：I saw him leaving.</p>
+<p>help 两种都常见：help me do，help me to do。</p>
+</div>
+<ex en="My boss asked me to call the client." zh="老板让我给客户打电话。"/>
+<ex en="She told me not to be late." zh="她叫我别迟到。"/>
+<ex en="I saw her cross the street." zh="我看见她过了马路。" tip="全过程，用原形"/>
+<ex en="Can you help me carry this?" zh="你能帮我搬这个吗？"/>
+
+<h3>慢慢讲</h3>
+<p>有些动词要先说人，再说那个人做的动作。人是宾语，动作说明要这个人怎样。这种动作有的带 to，有的不带。</p>
+<p>人加 to do，常见这些词：ask 请，tell 叫，want 希望，expect 指望，invite 邀请，encourage 鼓励，allow 允许，warn 警告，teach 教，advise 建议，remind 提醒。She asked me to wait. 她请我等一等。I want you to be honest. 我希望你诚实。</p>
+<p>否定仍是 not to。not 在 to 前面。She told me not to be late. 她叫我别迟到。Warn him not to touch it. 警告他别碰。</p>
+<p>人加原形，中间没有 to。let 让，允许。make 使，迫使，或致使。have 安排某人做。Let me try. 让我试试。The news made her cry. 这消息使她哭了。I'll have my assistant call you. 我让助手给你打电话。</p>
+<p>make 变成被动时要加回 to。主动：The story made me laugh. 被动：I was made to laugh. 我被逗笑了。主动没有 to，被动是 be made to。let 不常说成被动。要说被允许，用 be allowed to。</p>
+<p>感官动词是 see 看见，hear 听见，watch 看，notice 注意到。看见或听见全过程，人后面用原形。I saw her cross the street. 我看见她过了马路，从这边走到那边。</p>
+<p>只看见正在进行的一段，用 ing。I saw him leaving. 我看见他正离开。原形强调整个过程。ing 强调当时正在做。</p>
+<p>help 两种都常见。help me do，help me to do。帮我搬这个：Can you help me carry this? 也可以说 help me to carry this。</p>
+<h3>跟着做一遍</h3>
+<p>我们做一句：我想要你现在回家。want 的习惯是人加 to do。你是 you。回家是 go home。中间要有 to。</p>
+<ex en="I want you to go home now." zh="我想要你现在回家。" tip="want somebody to do"/>
+<div class="warn">❌ The joke made me to laugh.<br>✅ The joke made me laugh.<br>make 加人，再加动词原形，主动句不要 to。被动才说 I was made to laugh。</div>
+<quiz q="老板让我打电话。ask 的句型。" opts="My boss asked me to call.|My boss asked me call.|My boss asked me calling." ans="0" why="ask somebody to do。" en="My boss asked me to call."/>
+<quiz q="我看见他正在离开，只是一段。" opts="I saw him leaving.|I saw him to leave.|I saw him left." ans="0" why="看见正在进行的一段，用 ing。全过程才用原形 leave。" en="I saw him leaving."/>
+<quiz q="被动：孩子们被迫等待。" opts="The children were made to wait.|The children were made wait.|The children were made waiting." ans="0" why="被动里 make 要加 to：be made to do。" en="The children were made to wait."/>
+<quiz q="want 的句型？" opts="want me go|want me to go|want that I go" ans="1" why="want somebody to do。" en="I want you to go."/>
+<quiz q="make 的句型？" opts="make me to laugh|make me laugh" ans="1" why="make somebody do，没有 to。" en="It made me laugh."/>
+<quiz q="警告他别碰？" opts="warn him not to touch it|warn him to not touch it" ans="0" why="not to do。" en="Warn him not to touch it."/>
+
+<h3>使役：make、let、have、get</h3>
+<div class="note">
+<p>让某人做某事：</p>
+<p>make somebody do 迫使，或致使。The news made her cry.<br>
+let somebody do 允许。Let me try.<br>
+have somebody do 安排某人做。I'll have my assistant call you.<br>
+get somebody to do 说服、设法让某人做。注意有 to。I got him to apologize.</p>
+<p>让某事被做（自己不一定动手）：have / get something done。<br>
+I had my hair cut. 我理发了。<br>
+I got my phone repaired. 我把手机拿去修了。<br>
+否定：I didn't have my hair cut. Don't let him go.</p>
+</div>
+<pair y="Let him go." n="Don't let him go." zh="让他走。"/>
+<ex en="She made me laugh." zh="她把我逗笑了。"/>
+<ex en="I got my brother to help me." zh="我让哥哥来帮我了。" tip="get 后面有 to"/>
+<ex en="We had the windows cleaned." zh="我们请人擦了窗。"/>
+<ex en="Where did you get your hair cut?" zh="你在哪儿理的发？"/>
+
+<h3>慢慢讲</h3>
+<p>使役就是让别人去做，或者让某件事发生。这一课的四个词是 make、let、have、get。差别在语气，也在有没有 to。</p>
+<p>make somebody do：迫使，或者致使。后面没有 to。The news made her cry. 消息使她哭了。妈妈说 Make your bed. 把床铺好。这里的 make 不是「制作」那么简单，是「使得」。</p>
+<p>let somebody do：允许。也没有 to。Let me try. 让我试试。Don't let him go. 别让他走。Don't 已经是否定，let 后面仍是原形 go。</p>
+<p>主动句里 make 和 let 都没有 to。可是 make 变成被动，就要加 to。他们让我等：They made me wait. 我被迫等：I was made to wait. 考试就盯这一处。主动 make somebody do。被动 be made to do。</p>
+<p>let 很少变成 be let to。要说被允许，用 be allowed to。I was allowed to go home. 我被允许回家。</p>
+<p>have somebody do：安排某人做，语气比 make 轻，像派一个任务。也没有 to。I'll have my assistant call you. 我让助手给你打个电话。</p>
+<p>get somebody to do：说服，设法让某人答应。这个有 to。I got him to apologize. 我让他道歉了，是我劝成的。get 和 have 不要记反。get 有 to，have 没有。</p>
+<p>还有一种是让某事被做，自己不一定动手。have something done，或 get something done。something 是东西，done 是过去分词，表示这件事被完成。I had my hair cut. 我理发了，是别人剪的。I got my phone repaired. 我把手机拿去修了。</p>
+<p>否定：I didn't have my hair cut. 我没去理发。Don't let him go. 别让他走。didn't 后面 have 用原形，cut 仍是过去分词。</p>
+<h3>跟着做一遍</h3>
+<p>我们做一句被动：老师让我重写，我是被迫的。主动是 The teacher made me rewrite it. 被动把我放到前面，make 变成 was made，后面加 to。</p>
+<ex en="I was made to rewrite it." zh="我被迫把它重写了一遍。" tip="被动里 make 要加 to"/>
+<div class="warn">❌ I was made rewrite it.<br>✅ I was made to rewrite it.<br>主动是 made me rewrite，没有 to。被动必须说 be made to。</div>
+<quiz q="主动：这笑话把我逗笑了。" opts="The joke made me laugh.|The joke made me to laugh.|The joke made me laughing." ans="0" why="主动的 make somebody do，没有 to。" en="The joke made me laugh."/>
+<quiz q="我劝哥哥来帮忙。get 的句型。" opts="I got my brother to help.|I got my brother help.|I got my brother helping." ans="0" why="get somebody to do，这里有 to。" en="I got my brother to help."/>
+<quiz q="请人把车修好了。" opts="I had my car repaired.|I had my car repair.|I had my car to repair." ans="0" why="have something done。车是被修的，用过去分词 repaired。" en="I had my car repaired."/>
+<quiz q="let 的被动，学校里更常怎么说被允许离开？" opts="I was allowed to leave.|I was let to leave.|I was let leave." ans="0" why="let 不常用于被动。被允许用 be allowed to。" en="I was allowed to leave."/>
+<quiz q="get 某人做某事？" opts="get him do it|get him to do it" ans="1" why="get somebody to do。" en="get him to do it"/>
+<quiz q="have 某人做某事？" opts="have him to do it|have him do it" ans="1" why="have somebody do，没有 to。" en="have him do it"/>
+<quiz q="请人修好了车？" opts="I had my car repair.|I had my car repaired." ans="1" why="have something done，用过去分词。" en="I had my car repaired."/>
+
+<h3>看见、听见别人做事</h3>
+<div class="note">
+<p>see、hear、watch、notice、feel 后面：人 + 动词原形，表示看见或听见整个过程。I saw him leave. 我看见他离开了，从开始到走完。</p>
+<p>人 + doing，表示只看见正在进行的一段。I saw him leaving. 我看见他正离开。</p>
+<p>主动句里不要加 to：不说 saw him to leave。</p>
+<p>变成被动，to 要回来：He was seen to leave. 就像 make 的被动是 be made to。</p>
+</div>
+<h3>慢慢讲</h3>
+<p>感官动词是看见、听见、感觉到的动词。see 看见，hear 听见，watch 看着，notice 注意到，feel 感觉到。它们后面可以再接一个人和一个动作。</p>
+<p>人后面用动词原形，是全过程。原形是字典里的样子，没有 to。I saw him cross the road. 我看见他过了马路，从这边走到那边，我都看见了。</p>
+<p>人后面用 doing，是正在做的一段。doing 是动词加 ing。I saw him crossing the road. 我看见他正在过马路，也许我只看了一眼，他还在路中间。</p>
+<p>为什么主动不加 to？因为 see、hear 这几个词把后面的动作直接接上，to 会把动作隔开。I saw him to leave 是错的。使役那一课的 let 和 make，主动也没有 to。</p>
+<p>变成被动，人跑到句首，to 要加回来。He was seen to leave. 有人看见他离开了。was seen 是被看见。to leave 把原形留住。hear 也一样：He was heard to sing. 不说 was heard sing。这和 I was made to wait 是同一条：主动没有 to，被动把 to 请回来。</p>
+<h3>跟着做一遍</h3>
+<p>我们改两句。主动：I saw him leave.</p>
+<p>saw：看见。him：他，宾格。leave：原形，整个离开的过程。没有 to。</p>
+<p>被动：He was seen to leave.</p>
+<p>He：原来的 him 变成主语。was seen：被看见。to leave：to 回来了，leave 仍是原形。</p>
+<p>如果只看见他正走：I saw him leaving. 被动可以说 He was seen leaving.</p>
+<ex en="I saw him leave." zh="我看见他离开了。" tip="全过程，原形，没有 to"/>
+<ex en="He was seen to leave." zh="有人看见他离开了。" tip="被动加 to"/>
+<div class="warn"><p>❌ He was seen leave. 被动里少了 to。<br>✅ He was seen to leave.</p></div>
+<quiz q="我听见她唱完了整首歌。" opts="I heard her to sing.|I heard her sing.|I heard her sang." ans="1" why="全过程用原形，主动不加 to，也不用过去式 sang。" en="I heard her sing."/>
+<quiz q="我看见他正在跑。" opts="I saw him running.|I saw him to run.|I saw him ran." ans="0" why="正在进行的一段用 ing。" en="I saw him running."/>
+<quiz q="被动：有人听见他唱歌。" opts="He was heard sing.|He was heard to sing.|He was heard sang." ans="1" why="被动要把 to 请回来。" en="He was heard to sing."/>
+
 `});

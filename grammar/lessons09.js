@@ -1,4 +1,174 @@
-LESSONS.push({id:'perfect', oldNo:25, part:'第3部分 时态', title:'49. 现在完成时', body:`
+LESSONS.push({id:'future', part:'第3部分 时态（动词的时间）', title:'24. 一般将来时', body:`
+<div class="note">
+<p>will + 动词原形。所有人称一样。I'll = I will。won't = will not。</p>
+<p>常用在：临时决定、预测、承诺。The phone is ringing. I'll get it. 电话响了，我去接。这是说话当下才决定的。</p>
+<p>否定 won't + 原形。疑问 Will you…?<br>
+信号：tomorrow，next week，soon，in two days，tonight。</p>
+<p>时刻表上的将来可以用一般现在：The flight leaves at nine.<br>
+已经约好的近期安排也可以用现在进行：I'm meeting him tomorrow.</p>
+</div>
+<pair y="I will call you." n="I won't call you." q="Will you call me?" zh="我会给你打电话。"/>
+<pair y="She will help us." n="She won't help us." q="Will she help us?" zh="她会帮我们。"/>
+<ex en="It will be sunny tomorrow." zh="明天会晴。"/>
+<ex en="Don't worry. I won't tell anyone." zh="别担心。我不会告诉别人。"/>
+<h3>慢慢讲</h3>
+<p>will 用来讲以后的事。时态就是动词说明动作在什么时候。will 是一个助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。所有人后面都用 will，不加 s。</p>
+<p>什么时候用 will？一是说话这一刻才决定。电话响了，你说 I'll get it. 我去接。这不是上周计划好的。二是说说将来的事，像预测。It will be sunny tomorrow. 明天会晴。三是答应别人。I will help you. 我会帮你。</p>
+<p>公式：主语 + will + 原形。主语就是谁在做。原形是字典里的样子，比如 call、help、visit。肯定：I will call you. 我会给你打电话。否定：只动 will。will not 可以缩成 won't。I won't call you. 我不会打。疑问：把 Will 放到主语前面。Will you call me? 你会打给我吗？不要再请 do。will 后面不加 to，也不加 s。</p>
+<p>will 和 be going to 要分开。will 常是临时决定，或说说将来的事。be going to 是已经有打算，或眼前有迹象。门响了你马上说 I'll open it，用 will。周末去看阿姨，上周就定了，用 I am going to visit my aunt. 天上一堆乌云，用 It is going to rain. 那是迹象。</p>
+<p>为什么否定只动 will？will 已经是助手。再请 don't，就变成 I don't will go，多了一个助手。对的是否定加在 will 后面：I won't go.</p>
+<p>再看两句生活里的话。同学突然把水杯打翻，你说 I'll get a cloth. 这是临时决定，用 will。明天会不会下雨，你说 It will rain tomorrow. 这是说说将来的事，也用 will。如果雨衣昨天就放进书包了，那是已经有打算，改说 I am going to take a raincoat.</p>
+<h3>跟着做一遍</h3>
+<p>句子是 She will help us. 她会帮我们。help 是原形。</p>
+<p>变否定：She will not help us. 口语常说 She won't help us. 她不会帮我们。help 不动。变疑问：Will she help us? 她会帮我们吗？回答 Yes, she will. 或 No, she won't.</p>
+<ex en="I won't forget your book." zh="我不会忘记你的书。" tip="won't 后面仍是原形"/>
+<div class="warn">
+<p>❌ She will helps us.<br>
+✅ She will help us. will 后面永远用原形。不要加 s，也不要加 to。</p>
+</div>
+<quiz q="门铃响了，你临时决定去开门。哪句对？" opts="I'll open the door.|I will to open the door.|I will opens the door." ans="0" why="临时决定用 will。will 后面是原形 open。" en="I'll open the door."/>
+<quiz q="We will stay home. 变否定。" opts="We don't will stay home.|We won't stay home.|We won't stays home." ans="1" why="否定动 will。stay 仍是原形。不要再请 don't。" en="We won't stay home."/>
+<quiz q="看望阿姨的计划上周就定了。更合适的是？" opts="I am going to see my aunt this weekend.|I will see my aunt this weekend." ans="0" why="已经有打算，用 be going to。will 更常是临时决定，或说说将来的事。" en="I am going to see my aunt this weekend."/>
+<quiz q="She will ___ us next week." opts="visit|visits|visited" ans="0" why="will 后面永远原形。" en="She will visit us next week."/>
+<quiz q="I will go. 变否定。" opts="I don't will go.|I won't go.|I willn't go." ans="1" why="will not 的缩写是 won't。" en="I won't go."/>
+<h3>be going to：已经有打算</h3>
+<div class="note">
+<p>be going to + 原形。be 要跟着主语变：I am，she is，they are。</p>
+<p>两处最合适：<br>
+① 早就打算好的计划：I'm going to visit my aunt this weekend.<br>
+② 眼前有迹象：Look at those clouds. It's going to rain.</p>
+<p>对比 will：门响了你说 I'll open it. 这是临时决定，用 will 更自然。周末的旅行上周就定了，用 be going to。</p>
+<p>否定：be + not + going to。I'm not going to tell her.<br>
+疑问：Are you going to leave? 不要说 Do you going to.</p>
+</div>
+<pair y="I am going to study tonight." n="I'm not going to study tonight." q="Are you going to study tonight?" zh="我打算今晚学习。"/>
+<pair y="She is going to move." n="She isn't going to move." q="Is she going to move?" zh="她打算搬家。"/>
+<ex en="Look at the sky. It is going to rain." zh="看天，要下雨了。"/>
+<h3>慢慢讲</h3>
+<p>be going to 用来讲已经有的打算，或眼前看出来的事。时态就是动词说明动作在什么时候。这里的 be 是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。be 就是 am、is、are 这一家。</p>
+<p>什么时候用？一是计划早就定了。I am going to visit my aunt this weekend. 这个周末我打算去看阿姨。二是眼前有迹象。Look at those clouds. It is going to rain. 看那些云，要下雨了。你不是临时决定下雨，是天已经告诉你了。</p>
+<p>公式：主语 + am/is/are + going to + 原形。主语就是谁在做。I 用 am。he、she、it 用 is。you、we、they 用 are。原形是字典里的样子，比如 study、move、rain。going to 这几个字先站住，后面的动词才是要做的事，用原形，不加 s，不加 ing。</p>
+<p>肯定：I am going to study tonight. 我打算今晚学习。否定：只动 be。I am not going to study tonight. 疑问：把 am、is、are 放到主语前面。Are you going to study tonight? 不要再请 do。Do you going to study 少了 be 的问法。</p>
+<p>和 will 的差别要记住。will 常是临时决定，或说说将来的事。电话响了，I'll get it. be going to 是已经有打算，或有迹象。两个不要叠在一起。I will going to study 里又有 will 又有 going to，多了一个助手。</p>
+<p>晚饭很好分。妈妈早上就说今晚吃面条。那是已经有打算：We are going to have noodles tonight. 你看锅里的水开了，面已经在旁边，这是迹象，也可以用 be going to。如果吃饭时爸爸突然说我来洗碗，那是临时决定，他说 I'll wash the dishes.</p>
+<h3>跟着做一遍</h3>
+<p>句子是 She is going to move. 她打算搬家。助手是 is，因为 she。move 是原形。</p>
+<p>变否定：She is not going to move. 也可以说 She isn't going to move. 她不打算搬家。move 不动。变疑问：Is she going to move? 她打算搬家吗？回答 Yes, she is. 或 No, she isn't. 回答里可以只留 be。</p>
+<ex en="We aren't going to swim today." zh="我们今天不打算游泳。" tip="否定动 are"/>
+<div class="warn">
+<p>❌ Do you going to leave?<br>
+✅ Are you going to leave? 助手是 are。疑问把 are 放到前面。不要再请 do。</p>
+</div>
+<quiz q="Look at the clouds. It ___ rain." opts="will going to|is going to|is going to rains" ans="1" why="乌云是迹象，用 is going to。后面 rain 用原形。" en="It is going to rain."/>
+<quiz q="I am going to cook. 变否定。" opts="I don't going to cook.|I'm not going to cook.|I am not going to cooked." ans="1" why="否定加在 am 后面。cook 仍是原形。" en="I'm not going to cook."/>
+<quiz q="上周就定了周六去游泳。更合适的是？" opts="We are going to swim on Saturday.|We will swim on Saturday." ans="0" why="已经有打算，用 be going to。will 更常是临时决定，或说说将来的事。" en="We are going to swim on Saturday."/>
+<quiz q="We ___ going to have a meeting." opts="is|are|will" ans="1" why="be 跟 we，用 are。" en="We are going to have a meeting."/>
+<quiz q="临时决定「我来帮你」更自然的是？" opts="I'll help you.|I'm going to help you." ans="0" why="说话时才决定，用 will。" en="I'll help you."/>
+<quiz q="Are you going to come? 的否定句？" opts="I don't going to come.|I'm not going to come." ans="1" why="否定 be。" en="I'm not going to come."/>
+
+<h3>将来进行时</h3>
+<div class="note">
+<p>will be + 动词-ing。将来某一时刻正在做。</p>
+<p>This time tomorrow, I will be flying to Beijing.<br>
+明天这时候，我正在飞往北京。</p>
+<p>也可以很礼貌地问对方的安排：Will you be using the car tonight?</p>
+<p>否定 won't be doing。疑问 Will you be doing?<br>
+be 不能省，ing 不能变回原形。</p>
+</div>
+<pair y="I will be working." n="I won't be working." q="Will you be working?" zh="我将会正在工作。"/>
+<ex en="This time next week, I will be lying on the beach." zh="下周这个时候我会正躺在海滩上。"/>
+<ex en="Don't call at eight. I'll be having class." zh="八点别打来。我那时在上课。"/>
+<h3>慢慢讲</h3>
+<p>将来进行时用来讲将来某一刻正在做的事。时态就是动词说明动作在什么时候。进行是正在做。这一课把「正在」放到将来。</p>
+<p>什么时候用？this time tomorrow、tomorrow at noon、at eight tonight，这些是将来的一个钟点。那个钟点上动作还在进行。明天中午你在学校吃饭，现在还没到中午，所以不是 I am eating。到了那个钟点你正在吃，说 I will be eating lunch. 也可以很礼貌地问别人的安排：Will you be using the car tonight? 今晚你会用着那辆车吗？</p>
+<p>公式：主语 + will be + 动词 ing。will 和 be 都是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。原形是字典里的样子，比如 work。work 变成 working。肯定：I will be working. 到那时我会正在工作。</p>
+<p>否定：只动 will。I will not be working. 缩写是 I won't be working. be 和 working 都留着。疑问：把 Will 放到主语前面。Will you be working? 不要再请 do。Will you be work 把 ing 弄丢了。I will working 把 be 弄丢了。</p>
+<p>为什么要三个零件？will 表示将来，be + ing 表示正在。少一个，时间或样子就缺了。否定只把 not 放进 will 后面，不要写成 I don't will be working.</p>
+<p>把明天晚上八点想成一个点。那个点上你正在上课，不是已经上完，也不是还没开始。I will be having class at eight tomorrow evening. 你提前告诉同学 I won't be answering the phone. 问句是 Will you be answering the phone? be 和 ing 都要在。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 I will be working. 我到那时会正在工作。</p>
+<p>变否定：I won't be working. 我到那时不会在工作。working 不动，be 也不要丢。变疑问：Will you be working? 你到那时会在工作吗？回答 Yes, I will. 或 No, I won't. 八点别打电话，可以说 Don't call at eight. I will be having class. 八点我正在上课。</p>
+<ex en="I won't be working at eight." zh="八点我不会在工作。" tip="won't 后面仍要 be working"/>
+<div class="warn">
+<p>❌ Tomorrow at noon she will having lunch.<br>
+✅ Tomorrow at noon she will be having lunch. will 和 ing 中间要有 be。</p>
+</div>
+<quiz q="This time tomorrow I ___ on the train." opts="will sit|will be sitting|am sit" ans="1" why="明天这个时刻正在坐着，用 will be + sitting。" en="I will be sitting on the train."/>
+<quiz q="你今晚不会用这辆车。哪句对？" opts="I don't will be using it.|I won't be using it.|I won't be use it." ans="1" why="否定动 will。be using 整段留着。" en="I won't be using it."/>
+<quiz q="哪句对？" opts="I will working at nine.|I will be working at nine." ans="1" why="将来进行不能丢掉 be。" en="I will be working at nine."/>
+<quiz q="Tomorrow at noon she ___ lunch." opts="will have|will be having|is having" ans="1" why="明天中午那个时刻正在吃，用将来进行。" en="She will be having lunch."/>
+<quiz q="won't be 后面？" opts="work|working|worked" ans="1" why="will be doing 的 doing 仍是 ing。" en="I won't be working."/>
+
+<h3>将来完成时</h3>
+<div class="note">
+<p>will have + 过去分词。站在将来的一个点回头看：到那时候已经做完。</p>
+<p>By next June, I will have graduated. 到明年六月，我就已经毕业了。<br>
+信号：by + 将来时间，by the time。</p>
+<p>否定 won't have done。疑问 Will you have finished?</p>
+<p>将来完成进行 will have been doing，表示到将来某时已经持续了一段时间：<br>
+By 2030, I will have been living here for ten years.<br>
+这一行日常较少，认识结构即可。否定 won't have been doing。</p>
+</div>
+<pair y="I will have finished." n="I won't have finished." q="Will you have finished?" zh="我将已经完成。"/>
+<ex en="By Friday we will have shipped the goods." zh="到星期五我们就已经把货发出去了。"/>
+<ex en="By June she will have been teaching for twenty years." zh="到六月她教书就满二十年了。"/>
+<h3>慢慢讲</h3>
+<p>将来完成时是站在将来的一个点往回看：到那时候，事情已经做完。时态就是动词说明动作在什么时候。完成就是「已经」。这一课的「已经」在将来。</p>
+<p>什么时候用？by next June、by Friday、by 8 p.m. 这些是一个将来的截止点。晚上八点前作业要做完。现在还是下午。你说 By 8 p.m. I will have finished my homework. 到晚上八点，作业已经做完了。不是说明天才开始写，是说到了那个点，写完这件事已经发生。</p>
+<p>公式：主语 + will have + 过去分词。will 和 have 是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。过去分词是完成时和被动里用的那一列，比如 finished。原形是字典里的样子，比如 finish。肯定：I will have finished. 到那时我将已经做完。</p>
+<p>否定：只动 will。I won't have finished. have finished 留着。疑问：Will you have finished? 不要再请 do。Will you have finish 把过去分词退回了原形。I will finished 把助手 have 丢掉了。</p>
+<p>还有一个亲戚，叫将来完成进行。公式是 will have been + 动词 ing。到将来某时，这件事已经一直做了一段时间。By 2030, I will have been living here for ten years. 到 2030 年，我住在这里就满十年了。日常较少说，先认识结构。否定仍是只动 will：I won't have been living here.</p>
+<p>常见的错是 have 和动词变两次，或者少了 have。助手 have 负责「完成」，动词用过去分词那一列。不要再加 did，也不要用原形顶替过去分词。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 I will have finished. 到那时候我将已经做完。</p>
+<p>变否定：I won't have finished. 到那时我还不会做完。变疑问：Will you have finished? 到那时你做完了吗？回答 Yes, I will. 或 No, I won't. 货的例子可以说 By Friday we will have shipped the goods. 到星期五，货已经发出去了。</p>
+<ex en="I won't have finished by eight." zh="到八点我还不会做完。" tip="not 加在 will 后面"/>
+<div class="warn">
+<p>❌ By Friday I will finished the work.<br>
+✅ By Friday I will have finished the work. will 和过去分词中间要有助手 have。</p>
+</div>
+<quiz q="By next Monday she ___ school." opts="will leave|will have left|will have leave" ans="1" why="by 加上将来的日子，用 will have + 过去分词 left。" en="She will have left school."/>
+<quiz q="到那时你还没吃完。哪句对？" opts="I don't have eaten.|I won't have eaten.|I won't have eat." ans="1" why="否定动 will。have eaten 留着。eaten 是过去分词。" en="I won't have eaten."/>
+<quiz q="哪句对？" opts="I will have did it.|I will have done it." ans="1" why="have 后面用过去分词 done。不要再加 did。不要变两次。" en="I will have done it."/>
+<quiz q="By 8 p.m. I ___ the report." opts="will finish only if not yet a deadline view|will have finished|have finished yesterday" ans="1" why="by + 将来时间，用将来完成。" en="I will have finished the report."/>
+<quiz q="will have 后面用？" opts="原形 finish|过去分词 finished" ans="1" why="have + 过去分词。" en="will have finished"/>
+
+<h3>过去将来时</h3>
+<div class="note">
+<p>站在过去说「当时看来将要发生」。两种常见形式：would + 原形，或 was / were going to + 原形。</p>
+<p>He said he would come. 他说他会来。<br>
+I was going to call you, but I forgot. 我本来要打给你，可是忘了。</p>
+<p>否定 wouldn't + 原形，或 wasn't / weren't going to。</p>
+<p>间接引语里，will 通常变成 would。这是过去将来最常见的入口。</p>
+</div>
+<pair y="He said he would come." n="He said he wouldn't come." q="Did he say he would come?" zh="他说他会来。"/>
+<pair y="I was going to leave." n="I wasn't going to leave." zh="我当时打算离开。"/>
+<ex en="She told me she would send the file." zh="她告诉我她会把文件发来。"/>
+<ex en="We were going to take a walk, but it rained." zh="我们本来要去散步，可是下雨了。"/>
+<h3>慢慢讲</h3>
+<p>过去将来时是站在过去说：当时看来，以后会发生。时态就是动词说明动作在什么时候。事情的「以后」不是从今天看，是从昨天看。</p>
+<p>什么时候用？别人当时说了一句将来的话，你现在转述。他说「我会来」。你转述：He said he would come. 他说他会来。said 已经是过去，will 要改成 would。还有一种：当时打算做，后来没做成。I was going to call you, but I forgot. 我本来要打给你，可是忘了。</p>
+<p>第一种公式：主语 + would + 原形。would 是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。would 也算这一家，是 will 的过去。原形是字典里的样子，比如 come、send。肯定：He said he would come. 否定：只动 would。He said he wouldn't come. 他不会来。would 后面仍是原形，不要写成 would came。</p>
+<p>第二种公式：主语 + was/were + going to + 原形。I、he、she、it 用 was。you、we、they 用 were。否定：wasn't 或 weren't going to。I wasn't going to leave. 我当时不打算离开。已经有 was，不要再请 did。</p>
+<p>为什么转述要改 will？你站在现在讲昨天的话。昨天的「将要」要用 would，这样听的人才知道那是当时的将来。常见的错是 He said he will help，will 没改。另一个错是 I will going to call，will 和 going to 叠在一起。过去的计划用 was going to 或 were going to。</p>
+<p>转述要像讲故事。昨天老师说我会检查作业。你今天告诉妈妈：The teacher said she would check our homework. would 后面是原形 check。如果你们本来要去操场，后来下雨了：We were going to play outside, but it rained. 玩没玩成，打算留在过去。</p>
+<h3>跟着做一遍</h3>
+<p>句子是 She told me she would send the file. 她告诉我她会把文件发来。would 后面是原形 send。</p>
+<p>如果她当时不肯发，否定是 She told me she wouldn't send the file. 再看没做成的计划：We were going to take a walk, but it rained. 我们本来要散步，可是下雨了。否定那个计划：I wasn't going to leave. leave 仍是原形。</p>
+<ex en="She said she would wait for me." zh="她说她会等我。" tip="would 后面用原形 wait"/>
+<div class="warn">
+<p>❌ He said he will come.<br>
+✅ He said he would come. said 是过去。转述将来的事，will 改成 would，后面仍是原形。</p>
+</div>
+<quiz q="She said, I will call you. 转述？" opts="She said she will call me.|She said she would call me.|She said she would called me." ans="1" why="said 后面，will 变成 would。call 用原形。" en="She said she would call me."/>
+<quiz q="I was going to stay. 变否定。" opts="I didn't was going to stay.|I wasn't going to stay.|I wasn't going to stayed." ans="1" why="动 was，后面加 not。stay 仍是原形。" en="I wasn't going to stay."/>
+<quiz q="哪句对？" opts="I will going to call you.|I was going to call you." ans="1" why="当时的打算用 was going to。不要把 will 和 going to 叠在一起。" en="I was going to call you."/>
+<quiz q="He said, I will help. 转述？" opts="He said he will help.|He said he would help." ans="1" why="said 是过去，will 退成 would。" en="He said he would help."/>
+<quiz q="本来要，但没做成，很自然的是？" opts="I was going to call, but I forgot.|I will going to call you." ans="0" why="过去的计划用 was going to。" en="I was going to call, but I forgot."/>
+
+`});
+
+LESSONS.push({id:'perfect', part:'第3部分 时态（动词的时间）', title:'25. 现在完成时', body:`
 <p>过去发生的事，和现在还有关系。这是中国学生觉得难、其实用途很集中的时态。</p>
 <div class="note">
 <p>结构：have / has + 过去分词。I have，she has。<br>
@@ -43,7 +213,7 @@ LESSONS.push({id:'perfect', oldNo:25, part:'第3部分 时态', title:'49. 现�
 <quiz q="Have you ___ the keys?" opts="see|saw|seen" ans="2" why="have + 过去分词 seen。" en="Have you seen the keys?"/>
 `});
 
-LESSONS.push({id:'pastperf', oldNo:26, part:'第3部分 时态', title:'50. 过去完成时', body:`
+LESSONS.push({id:'pastperf', part:'第3部分 时态（动词的时间）', title:'26. 过去完成时', body:`
 <div class="note">
 <p>两件事都在过去，更早的那件用 had + 过去分词。所有人称都是 had。</p>
 <p>When I got to the station, the train had left.<br>
@@ -76,9 +246,7 @@ LESSONS.push({id:'pastperf', oldNo:26, part:'第3部分 时态', title:'50. 过�
 <quiz q="哪句对？" opts="She didn't had left.|She hadn't left." ans="1" why="had 已经是助手。not 加在 had 后面。不要再请 did。" en="She hadn't left."/>
 <quiz q="I realized I ___ my phone at home." opts="leave|had left|have left" ans="1" why="落在家里发生在「意识到」之前。" en="I realized I had left my phone at home."/>
 <quiz q="had left 的否定？" opts="hadn't left|didn't had left|hadn't leave" ans="0" why="not 加在 had 后，分词不变。" en="hadn't left"/>
-`});
-
-LESSONS.push({id:'pastperfprog', addedAfter:26, part:'第3部分 时态', title:'51. 过去完成进行时', body:`
+<h3>过去完成进行时</h3>
 <div class="note">
 <p>had been + 动词-ing。站在过去的一个点往回看：在那之前一直在做。</p>
 <p>I had been waiting for an hour when he finally arrived.<br>
@@ -109,123 +277,5 @@ LESSONS.push({id:'pastperfprog', addedAfter:26, part:'第3部分 时态', title:
 <quiz q="哪句对？" opts="I had been cook for an hour.|I had been cooking for an hour." ans="1" why="been 后面用 cooking，不用原形 cook。" en="I had been cooking for an hour."/>
 <quiz q="When I met her, she ___ for the bus for twenty minutes." opts="waited|had been waiting|has been waiting" ans="1" why="见面是过去，等待在那之前持续。" en="She had been waiting for the bus."/>
 <quiz q="否定 had been raining？" opts="hadn't been raining|hadn't raining|didn't had been raining" ans="0" why="not 跟在 had 后面。" en="It hadn't been raining."/>
-`});
 
-LESSONS.push({id:'perfprog', oldNo:27, part:'第3部分 时态', title:'52. 现在完成进行时', body:`
-<div class="note">
-<p>have / has been + 动词-ing。<br>
-从过去一直做到现在，而且还在做，或刚刚还在做，强调「一直」。</p>
-<p>I have been waiting for two hours. 等了两小时，还在等。<br>
-对比：I have waited. 更强调等过这件事，不强调过程还在继续。</p>
-<p>否定：haven't / hasn't been doing。疑问：Have you been doing?<br>
-been 不要丢掉，ing 也不要变回原形。</p>
-<p>状态动词仍通常不用：I have known her for years. 不说 I have been knowing her.</p>
-<p>信号：for，since，all day，all morning，lately。</p>
-</div>
-<pair y="I have been learning English." n="I haven't been learning English." q="Have you been learning English?" zh="我一直在学英语。"/>
-<pair y="It has been raining." n="It hasn't been raining." q="Has it been raining?" zh="雨一直在下。"/>
-<ex en="She has been writing since eight o'clock." zh="她从八点起一直在写。"/>
-<ex en="How long have you been waiting?" zh="你等了多久了？"/>
-<h3>慢慢讲</h3>
-<p>现在完成进行时用来讲：从过去一直做到现在，而且还在做，或刚刚还在做。时态就是动词说明动作在什么时候。这里强调「一直」。</p>
-<p>什么时候用？for two hours、since eight、all day、all morning。I have been waiting for two hours. 我等了两个小时，人还在等。问多久了，常说 How long have you been waiting? 你等了多久了？对比 I have waited，那句更像「等过了」，不强调过程还在继续。</p>
-<p>公式：主语 + have/has been + 动词 ing。have、has、been 是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。I、you、we、they 用 have。he、she、it 用 has。原形是字典里的样子，比如 learn。learn 变成 learning。肯定：I have been learning English. 我一直在学英语。</p>
-<p>否定：只动 have 或 has。I haven't been learning English. been learning 留着。疑问：Have you been learning English? Has it been raining? 不要再请 do。Do you have been learning 多了一个助手。been 不能丢，ing 不能变回原形。</p>
-<p>心里的状态通常不用进行。认识一个人很多年，说 I have known her for years. know 的完成形是过去分词 known。过去分词是完成时和被动里用的那一列。真正手里在做的动作，才用 been + ing。</p>
-<p>常见的错是 I have been wait，或者 I haven't sleeping，been 丢了，或者 I don't have been sleeping，多请了 don't。</p>
-<p>作业可以这样说。你从七点开始写，现在还在写。I have been doing my homework since seven. 妈妈问你写了多久，你人还坐在桌前。如果中间去玩了，没有一直写，就说 I haven't been doing my homework. been doing 留着，not 加在 have 后面。人还在做，才用这个时态。已经停了很久，就改用现在完成，不再强调一直。</p>
-<h3>跟着做一遍</h3>
-<p>句子是 It has been raining. 雨一直在下。it 用 has。</p>
-<p>变否定：It hasn't been raining. 雨没有一直在下。变疑问：Has it been raining? 雨一直在下吗？回答 Yes, it has. 或 No, it hasn't. 她从八点起一直在写：She has been writing since eight o'clock. since 后面是起点，八点。</p>
-<ex en="I haven't been sleeping." zh="我没有一直在睡。" tip="not 加在 have 后面"/>
-<div class="warn">
-<p>❌ I have been wait for you.<br>
-✅ I have been waiting for you. been 后面是 waiting，不是原形 wait。</p>
-</div>
-<quiz q="她从早上一直在画画，现在还在画。" opts="She paints all morning.|She has been painting all morning.|She has been paint all morning." ans="1" why="一直做到现在，用 has been + painting。" en="She has been painting all morning."/>
-<quiz q="我没有一直在哭。哪句对？" opts="I don't have been crying.|I haven't been crying.|I haven't crying." ans="1" why="not 加在 have 后面。been crying 留着。不要再请 do。" en="I haven't been crying."/>
-<quiz q="认识她很多年，哪句对？" opts="I have been knowing her for years.|I have known her for years." ans="1" why="know 是心里的状态。用 have + 过去分词 known。" en="I have known her for years."/>
-<quiz q="He ___ for you since 9.（一直在等）" opts="waits|has been waiting|has waited for a habit only" ans="1" why="从 9 点持续到现在还在等，用完成进行。" en="He has been waiting for you since 9."/>
-<quiz q="否定 I have been sleeping.？" opts="I haven't been sleeping.|I haven't sleeping.|I don't have been sleeping." ans="0" why="not 加在 have 后面，been sleeping 保留。" en="I haven't been sleeping."/>
-`});
-
-LESSONS.push({id:'usedto', addedAfter:27, part:'第3部分 时态', title:'53. used to 和 be used to', body:`
-<div class="note">
-<p><b>used to + 原形</b>：过去常常，现在不是了。I used to live here. 我以前住这儿（现在不住了）。</p>
-<p>否定：didn't use to。疑问：Did you use to…?<br>
-use 在 did 后面用原形，没有 d。肯定句才是 used to。<br>
-也可以说 never used to：I never used to like coffee.</p>
-<p><b>be used to + 名词或 ing</b>：习惯了。I am used to getting up early. 我习惯早起。<br>
-这里的 to 是介词，后面不是原形。</p>
-<p><b>get used to + ing</b>：渐渐习惯。You will get used to the weather.</p>
-<p>三句不要混：<br>
-I used to get up early. 过去常早起。<br>
-I am used to getting up early. 现在习惯早起。<br>
-I am used to get up early. 这句是错的。</p>
-</div>
-<pair y="I used to smoke." n="I didn't use to smoke." q="Did you use to smoke?" zh="我以前抽烟。"/>
-<pair y="I am used to the heat." n="I'm not used to the heat." q="Are you used to the heat?" zh="我习惯这种热。"/>
-<ex en="She is used to working at night." zh="她习惯晚上工作。"/>
-<ex en="He got used to living alone." zh="他渐渐习惯了一个人住。"/>
-<h3>慢慢讲</h3>
-<p>used to 用来讲过去常常做、现在不做了的事。时态就是动词说明动作在什么时候。这一课的时间是「以前那样，现在不是了」。它不是正在，也不是已经做完。</p>
-<p>什么时候用？你以前住在这里，现在搬走了。I used to live here. 我以前住这儿。你以前天天喝牛奶，现在不喝了，也可以用它。肯定句里是 used，有 d。</p>
-<p>公式：主语 + used to + 原形。原形是字典里的样子，比如 live、smoke、like。否定和疑问要请 did。did 是助手。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。请了 did，use 回到原形，不能再带 d。I didn't use to smoke. Did you use to smoke? 这和 didn't went 是同一类：助手已经表示过去，动词不要再变一次。</p>
-<p>还有两个长得像、意思不同的说法。be used to 是「习惯了」，后面接名词或 ing。I am used to getting up early. 我习惯早起。这里的 to 后面不是原形。否定动 be：I am not used to the heat. 我不习惯这种热。疑问：Are you used to the heat? get used to 是「渐渐习惯」。He got used to living alone. 他渐渐习惯了一个人住。</p>
-<p>三句分开记。I used to get up early. 过去常早起，现在不常了。I am used to getting up early. 我现在习惯早起。be used to 后面用 getting，不用原形 get。</p>
-<p>再分清两句家里的话。你以前害怕黑，现在不怕了：I used to be afraid of the dark. 如果你现在已经习惯早起，用 be used to getting up。前一句是过去的习惯，后一句是现在习惯了。否定过去的习惯，说 I didn't use to be afraid of dogs. use 不加 d。</p>
-<h3>跟着做一遍</h3>
-<p>句子是 I used to smoke. 我以前抽烟，现在不抽了。</p>
-<p>变否定：I didn't use to smoke. use 没有 d。我以前不抽烟。变疑问：Did you use to smoke? 你以前抽烟吗？再看「习惯了」：I am used to the heat. 否定是 I am not used to the heat. 这句动的是 am，不是 did。</p>
-<ex en="She didn't use to like fish." zh="她以前不喜欢鱼。" tip="did 后面用原形 use"/>
-<div class="warn">
-<p>❌ I am used to get up early.<br>
-✅ I am used to getting up early. 表示现在习惯了，be used to 后面用 getting，不用原形 get。</p>
-</div>
-<quiz q="她以前住在乡下，现在不住了。" opts="She used to live in the country.|She is used to live in the country.|She used to living in the country." ans="0" why="过去常常、现在不了，用 used to + 原形 live。" en="She used to live in the country."/>
-<quiz q="Did he use to ___ late?" opts="stayed|stay|staying" ans="1" why="Did 后面，use 和后面的动词都用原形。stay 不加 ed。" en="Did he use to stay late?"/>
-<quiz q="I used to drink milk. 变否定。" opts="I didn't used to drink milk.|I didn't use to drink milk.|I wasn't use to drink milk." ans="1" why="didn't 后面 use 用原形，不加 d。" en="I didn't use to drink milk."/>
-<quiz q="过去常常、现在不了？" opts="I am used to live here.|I used to live here." ans="1" why="used to + 原形。" en="I used to live here."/>
-<quiz q="Did you use to… 里的 use？" opts="used|use" ans="1" why="did 后面动词原形，不加 d。" en="Did you use to"/>
-<quiz q="习惯早起？" opts="I am used to get up early.|I am used to getting up early." ans="1" why="be used to 后面接 ing。" en="I am used to getting up early."/>
-`});
-
-LESSONS.push({id:'tensechoice', addedAfter:27, part:'第3部分 时态', title:'54. 时态怎么选', body:`
-<p>看到一道题，按黄框里的顺序问自己。</p>
-<div class="note">
-<h3>选时态的顺序</h3>
-<ol class="steps">
-<li data-read="yesterday last night ago"><b>有没有死掉的过去时间？</b><br>yesterday，last，ago，in 2019。有，就用一般过去，不要用现在完成。</li>
-<li data-read="since for already yet"><b>有没有和现在连着？</b><br>since，for，already，yet，ever，never，so far。多半是现在完成。如果强调一直在做，用完成进行。</li>
-<li data-read="now look listen"><b>是不是这一刻？</b><br>now，Look，Listen。现在进行。</li>
-<li data-read="every day always"><b>是不是习惯或事实？</b><br>every day，always。一般现在，注意三单。</li>
-<li data-read="tomorrow next will"><b>是不是将来？</b><br>临时决定、承诺用 will。早就的计划、有迹象用 be going to。</li>
-<li data-read="when I arrived the train had left"><b>过去里还有更早的一件事吗？</b><br>有，更早的用 had done。</li>
-</ol>
-<p>选完时态再做变形：有 be / have / will 就动它。没有就用 do / does / did，动词回原形。过去分词和 ing 留在原处。</p>
-</div>
-<h3>慢慢讲</h3>
-<p>选时态，就是决定动词说明动作在什么时候。不要一上来就背一长串。先问时间，再问样子，最后才给动词换衣服。</p>
-<p>第一步，看有没有已经结束的过去时间。yesterday、last night、ago、in 2019 把事情钉在过去，用一般过去。I saw him yesterday. 昨天看见了他。不要用 have seen 再配 yesterday。</p>
-<p>第二步，看这件事和现在还连不连着。since、for、already、yet、ever、never 常常用现在完成。She has lived here since 2020. 从 2020 年一直住到现在。如果强调一直在做，用 have been doing。助手 have 或 has，加上动词的完成形。过去分词就是完成时和被动里用的那一列。</p>
-<p>第三步，看是不是说话这一刻。now、Look、Listen 用现在进行。主语加上 am、is、are，动词加 ing。Look! The bus is coming. 看，车正在来。</p>
-<p>第四步，看是不是习惯或事实。every day、always 用一般现在。he、she、it 的动词加 s。第五步，看是不是将来。will 常是临时决定，或说说将来的事。已经有打算，或眼前有迹象，用 be going to。两个不要叠在一起。</p>
-<p>第六步，过去里还有没有更早的一件事。有，更早的用 had + 过去分词。By the time we arrived, the film had started. 电影先开始，我们后到。</p>
-<p>选完再变形。句子里已经有 be、have、will，否定和疑问就动那个助手，不要再请一个 do。助手是帮忙的小词，如 am/is/are、do/does/did、have/has、will。没有这些助手，才用 do、does、did。原形是字典里的样子。请了 do 这一家，动词回到原形。ing 和过去分词留在原处。</p>
-<h3>跟着做一遍</h3>
-<p>空是 I ___ him yesterday. 看见 yesterday，时间已经钉在过去，选 saw。I saw him yesterday. 我昨天看见他了。否定是 I didn't see him yesterday. did 后面，see 回到原形。</p>
-<p>再换一句：She ___ here since 2020. since 把过去和现在连起来，选 has lived。She has lived here since 2020. 否定是 She hasn't lived here since 2020. 动 has，动词的完成形 lived 留着。</p>
-<ex en="She hasn't lived here since 2020." zh="她不是从 2020 年就住在这里。" tip="有 has 就动 has"/>
-<div class="warn">
-<p>❌ We didn't went home last night.<br>
-✅ We didn't go home last night. last night 用一般过去。请了 did 以后，动词回到原形 go。</p>
-</div>
-<quiz q="灯灭的时候，我们正在看电视。哪句对？" opts="We watched TV when the lights went out.|We were watching TV when the lights went out.|We have watched TV when the lights went out." ans="1" why="灯灭是短动作。在那之前正在看，用 were watching。" en="We were watching TV when the lights went out."/>
-<quiz q="By 2030 she ___ here for ten years. 到那时已经住满。" opts="will live|will have lived|lived" ans="1" why="by 加将来的年份，站在那天往回看，用 will have + 过去分词 lived。" en="She will have lived here for ten years."/>
-<quiz q="她从六岁一直学英语，学到现在。" opts="She learns English since six.|She has been learning English since she was six.|She learned English since she was six." ans="1" why="since 连接现在，又强调一直在学，用 has been learning。" en="She has been learning English since she was six."/>
-<quiz q="I ___ him yesterday." opts="have seen|saw|had seen" ans="1" why="yesterday 用一般过去。" en="I saw him yesterday."/>
-<quiz q="She ___ here since 2020." opts="lived|has lived|lives" ans="1" why="since 连接现在。" en="She has lived here since 2020."/>
-<quiz q="Look! The bus ___." opts="comes|is coming|has come" ans="1" why="Look 指此刻。" en="Look! The bus is coming."/>
-<quiz q="By the time we arrived, the film ___." opts="started|had started|has started" ans="1" why="到达之前已经开始。" en="The film had started."/>
-<quiz q="I ___ to call you, but my phone died." opts="was going|will going|am used" ans="0" why="过去没完成的打算：was going to。完整句子是 I was going to call you." en="I was going to call you."/>
 `});
